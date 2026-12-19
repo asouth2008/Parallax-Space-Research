@@ -1,0 +1,14 @@
+{
+  "Parallax.html": {
+    "sha256": "a81346ff591fa7b00b80906dc77846deebe1a5a449c172dc1e1476726dc48fc7",
+    "bytes": 70970493
+  },
+  "Sky-data.zip": {
+    "sha256": "0d30d28771bd310da0088288b7a0bdf9febda077286838a1626e55c358c0e4c1",
+    "bytes": 460390928
+  },
+  "Sky-research.zip": {
+    "sha256": "6ed7c5817ed911aae00f7a10b8cfc9400c1159802be7b584bc4a97254a4dbd18",
+    "bytes": 534415020
+  }
+}
