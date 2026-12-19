@@ -1,7 +1,10 @@
 # Parallax v22 research snapshot
 
-This folder publishes the unpacked v22 analysis code in `methods/`, original method notes, exact companion artifact digests, and the original archive member inventories. It does **not** yet host the measured data, SQLite database, image assets, or finished HTML viewer. The inventories are not data files.
+- The unpacked research archive, including the SQLite database, is still being transferred.
+- [observation-catalogs/](observation-catalogs/) contains the unpacked Roman detection archive. Its manifest identifies the individual catalogs and original data sources.
+- [methods/](methods/) is a convenient source-code index copied from the research archive. The full directory layout for reproduction is under `research/`.
+- [ARTIFACTS.json](ARTIFACTS.json) records size and SHA-256 for the original offline atlas and archives. The inventories retain the original file paths, sizes, and CRCs.
 
-The code here retains the original research phase folder layout. Paths under `methods/` correspond to names inside `Sky-research.zip`. The archived v22 viewer reads `Sky-data.zip` at its original byte offsets. Do not recompress or repack that ZIP when opening it in the viewer.
+Start with the [observation archive manifest](observation-catalogs/manifest.csv). Open [the v22 offline viewer](../../parallax/Parallax.html). For the Roman Observations panel, use the **original Sky-data.zip**, or reconstruct identical bytes from the repository root with `python3 parallax/tools/rebuild_sky_data.py dist/Sky-data.zip`. An arbitrarily re-zipped folder will not work because the viewer uses fixed offsets.
 
-Mission and catalog credit is described in [source rules](../SOURCES.md). The copied fflate implementation retains its MIT notice in `methods/cosmos/vista/`. Parallax's code license does not cover externally sourced material.
+Mission and catalog credit is described in [source rules](../SOURCES.md) and in the archive reference files. Apache 2.0 applies to the original Parallax code only, not third-party observations, papers, software, or images.

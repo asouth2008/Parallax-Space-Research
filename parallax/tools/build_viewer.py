@@ -28,39 +28,49 @@ def sha256_file(handle):
 
 def main():
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("archive", type=Path, help="Local v22 Sky-research.zip")
+    parser.add_argument("archive", type=Path, nargs="?", help="Local v22 Sky-research.zip")
+    parser.add_argument("--unpacked", type=Path, help="Root of the unpacked v22 research archive")
     parser.add_argument("-o", "--output", type=Path, default=Path("dist/Parallax.html"))
     args = parser.parse_args()
+    if (args.archive is None) == (args.unpacked is None):
+        parser.error("choose exactly one of a local archive or --unpacked")
     if args.output.exists():
         parser.error(f"refusing to overwrite {args.output}")
-    with args.archive.open("rb") as handle:
-        if sha256_file(handle) != ARCHIVE_SHA256:
-            parser.error("archive does not match the pinned v22 snapshot")
-        handle.seek(0)
-        with TemporaryDirectory(prefix="parallax-build-") as temp:
-            root = Path(temp)
-            cosmos = root / "cosmos"
-            shutil.copytree(SOURCE, cosmos)
-            # Only viewer assets are needed. Leave the database and catalogs alone.
-            with ZipFile(handle) as archive:
-                for entry in archive.infolist():
-                    name = PurePosixPath(entry.filename)
-                    if name.parts[:2] != ("cosmos", "assets") or entry.is_dir():
-                        continue
-                    if ".." in name.parts or "\\" in entry.filename:
-                        raise ValueError(f"invalid asset path: {entry.filename}")
-                    archive.extract(entry, root)
-            subprocess.run([sys.executable, "make.py"], cwd=cosmos, check=True)
-            viewer = root / "Parallax.html"
-            actual = digest(viewer)
-            args.output.parent.mkdir(parents=True, exist_ok=True)
-            with args.output.open("xb") as output, viewer.open("rb") as built:
-                shutil.copyfileobj(built, output)
-            print(f"{actual}  {args.output}")
-            if actual == VIEWER_SHA256:
-                print("Matches the archived v22 viewer byte for byte.")
-            else:
-                print("Differs from the archived v22 viewer. Source edits or runtime differences can change the hash.")
+    with TemporaryDirectory(prefix="parallax-build-") as temp:
+        root = Path(temp)
+        cosmos = root / "cosmos"
+        shutil.copytree(SOURCE, cosmos)
+        if args.unpacked:
+            assets = args.unpacked / "cosmos" / "assets"
+            if not assets.is_dir():
+                parser.error("the input must contain cosmos/assets")
+            if any(path.is_symlink() for path in assets.rglob("*")):
+                parser.error("viewer assets must not contain symbolic links")
+            shutil.copytree(assets, cosmos / "assets")
+        else:
+            with args.archive.open("rb") as handle:
+                if sha256_file(handle) != ARCHIVE_SHA256:
+                    parser.error("archive does not match the pinned v22 snapshot")
+                handle.seek(0)
+                with ZipFile(handle) as archive:
+                    for entry in archive.infolist():
+                        name = PurePosixPath(entry.filename)
+                        if name.parts[:2] != ("cosmos", "assets") or entry.is_dir():
+                            continue
+                        if ".." in name.parts or "\\" in entry.filename:
+                            raise ValueError(f"invalid asset path: {entry.filename}")
+                        archive.extract(entry, root)
+        subprocess.run([sys.executable, "make.py"], cwd=cosmos, check=True)
+        viewer = root / "Parallax.html"
+        actual = digest(viewer)
+        args.output.parent.mkdir(parents=True, exist_ok=True)
+        with args.output.open("xb") as output, viewer.open("rb") as built:
+            shutil.copyfileobj(built, output)
+        print(f"{actual}  {args.output}")
+        if actual == VIEWER_SHA256:
+            print("Matches the archived v22 viewer byte for byte.")
+        else:
+            print("Differs from the archived v22 viewer. Source edits or runtime differences can change the hash.")
 
 
 if __name__ == "__main__":

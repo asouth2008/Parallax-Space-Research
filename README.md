@@ -9,7 +9,7 @@ Created and maintained by **Aaron South**. Parallax is an exploratory atlas that
 - [Source credit and reuse](research-data/SOURCES.md) explains which material comes from which provider. Parallax is an independent project, not a NASA, ESA, or STScI product.
 - [How to cite Parallax](CITATION.cff) and [how to contribute](CONTRIBUTING.md).
 
-The two project folders are [parallax/](parallax/) (viewer and build tools) and [research-data/](research-data/) (research methods and data). The current GitHub version does not yet contain the full research archive, observation data, or ready-to-open viewer. Follow the source terms before redistributing any of them. A candidate in Parallax is not a confirmed discovery.
+The two project folders are [parallax/](parallax/) (viewer and build tools) and [research-data/](research-data/) (research methods and data). Open or download the [offline v22 atlas](parallax/Parallax.html). The full Roman observation catalogs are in [research-data/v22/](research-data/v22/). The separate research archive and database are still being transferred. See that folder for the original archive format, checksums, and data credit. Follow the source terms before redistributing any of them. A candidate in Parallax is not a confirmed discovery.
 
 ## License
 

@@ -1,0 +1,1 @@
+The first 363 entries retain the original byte offsets. Entries 363 to 413 add Orion and COSMOS in the same format. See manifest.csv for selection and hashes. Repeated detections are not unique sources. NASA / STScI / Caltech-IPAC, Roman WFI via MAST.
