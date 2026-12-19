@@ -1,5 +1,9 @@
 # Parallax research data
 
+## December 2026 · v25
+
+[View six studies](v25/FIGURES.md) · [Methods and checks](v25/) · [Measurements](v25/photometry.csv) · [Products](v25/products.csv) · [SQLite](v25/sky.sqlite) · [Checksums](v25/RELEASE.json)
+
 ## December 2026 · v24
 
 [Start with the figures](v24/FIGURES.md) · [Research ledger and rebuild](v24/) · [69 products with exact timestamps and SHA-256](v24/products.csv) · [Database](v24/sky.sqlite) · [Checksums](v24/RELEASE.json)

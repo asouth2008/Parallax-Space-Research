@@ -1,5 +1,9 @@
 # Follow the evidence
 
+## New in v25 · December 19
+
+[AT 2026anyj and SN 2026ahvu](v25/FIGURES.md#two-objects-in-the-ngc-1433-field) · [AT 2026aobq](v25/FIGURES.md#an-apparent-rise-near-a-bright-star) · [Candidate on three detectors](v25/FIGURES.md#one-sky-position-on-three-detectors) · [Pegasus W](v25/FIGURES.md#pegasus-w) · [Skyfire lines](v25/FIGURES.md#skyfire) · [Products](v25/products.csv)
+
 ## New in v24 · December 19
 
 [Roman F129 candidate and detector test](v24/FIGURES.md#one-dip-three-detector-frames) · [Two sides of NGC 5195](v24/FIGURES.md#opposite-sides-of-ngc-5195) · [Antennae and R136](v24/FIGURES.md#scale-and-coverage) · [Webb and Gaia](v24/FIGURES.md#webb-and-gaia) · [Access limits and null results](v24/README.md) · [Exact inputs](v24/products.csv)

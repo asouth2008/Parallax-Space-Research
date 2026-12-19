@@ -1,5 +1,7 @@
 # Parallax atlas
 
+[Download Parallax v25](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v25-data/Parallax-v25.html). Open it locally and choose **Field research** to blink the Roman images, move the selection window or follow an oxygen line into the early universe. [Studies and rebuild](../research-data/v25/) · [New source files](v25/) · [Earlier v24](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v24-data)
+
 [Download Parallax v24](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v24-data/Parallax-v24.html) and open it locally. Select **Field research → The Antennae** to change the smoothing scale, or **A Roman dip** for the repeat sequence. [Eight studies and rebuild instructions](../research-data/v24/) · [Source overlay](v24/) · [Earlier v23 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v23-data)
 
 [Open Parallax v23](Parallax-v23.html) locally. [See the six new studies, sources and rebuild](../research-data/v23/). The added source files are in [v23](v23/). The original Roman data ZIP still works unchanged.
