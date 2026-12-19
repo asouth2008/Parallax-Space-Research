@@ -1,0 +1,55 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - {name: intentType, datatype: string}
+# - {name: obs_collection, datatype: string}
+# - {name: provenance_name, datatype: string}
+# - {name: instrument_name, datatype: string}
+# - {name: project, datatype: string}
+# - {name: filters, datatype: string}
+# - {name: wave_region, datatype: string}
+# - {name: target_name, datatype: string}
+# - {name: target_classification, datatype: string}
+# - {name: obs_id, datatype: string}
+# - {name: s_ra, datatype: float64}
+# - {name: s_dec, datatype: float64}
+# - {name: dataproduct_type, datatype: string}
+# - {name: proposal_pi, datatype: string}
+# - {name: calib_level, datatype: int64}
+# - {name: t_min, datatype: float64}
+# - {name: t_max, datatype: float64}
+# - {name: t_exptime, datatype: float64}
+# - {name: wavelength_region, datatype: string}
+# - {name: em_min, datatype: float64}
+# - {name: em_max, datatype: float64}
+# - {name: obs_title, datatype: string}
+# - {name: t_obs_release, datatype: float64}
+# - {name: proposal_id, datatype: string}
+# - {name: proposal_type, datatype: string}
+# - {name: sequence_number, datatype: int64}
+# - {name: s_region, datatype: string}
+# - {name: jpegURL, datatype: string}
+# - {name: dataURL, datatype: string}
+# - {name: dataRights, datatype: string}
+# - {name: mtFlag, datatype: bool}
+# - {name: srcDen, datatype: float64}
+# - {name: obsid, datatype: string}
+# - {name: objID, datatype: string}
+# - {name: wave_min, datatype: float64}
+# - {name: wave_max, datatype: float64}
+# - {name: objID1, datatype: string}
+# - {name: distance, datatype: float64}
+# schema: astropy-2.0
+intentType obs_collection provenance_name instrument_name project filters wave_region target_name target_classification obs_id s_ra s_dec dataproduct_type proposal_pi calib_level t_min t_max t_exptime wavelength_region em_min em_max obs_title t_obs_release proposal_id proposal_type sequence_number s_region jpegURL dataURL dataRights mtFlag srcDen obsid objID wave_min wave_max objID1 distance
+science JWST APT NIRCAM/IMAGE JWST F115W;F356W INFRARED M31-BULGE-PHAT-BRICK-01-EAST "" jw12720001001_xx105_00001_nircam 10.72767125 41.26025277777778 image "Nataf, David Moise" -1 nan nan 128.841 INFRARED 1013.0000000000001 3980.0 "Measuring Andromedas Alpha-Element Enrichment in 100,000 Red Giants" nan 12720 GO 5 "POLYGON 10.69061166203 41.29356861647 10.77058809025 41.23255525899 10.7358819891 41.20714342103 10.65685776843 41.26735824221" "" "" PUBLIC False nan 434566642 1176148178 1013.0000000000001 3980.0 1176148178 0.0
+science JWST APT NIRCAM/IMAGE JWST F115W;F356W INFRARED M31-BULGE-PHAT-BRICK-01-EAST "" jw12720001001_xx108_00004_nircam 10.72767125 41.26025277777778 image "Nataf, David Moise" -1 nan nan 128.841 INFRARED 1013.0000000000001 3980.0 "Measuring Andromedas Alpha-Element Enrichment in 100,000 Red Giants" nan 12720 GO 8 "POLYGON 10.69054495174 41.29373664471 10.77052164795 41.2327233333 10.73581548347 41.20731147537 10.65679099807 41.26752625094" "" "" PUBLIC False nan 434566667 1176148214 1013.0000000000001 3980.0 1176148214 0.0
+science JWST APT NIRCAM/IMAGE JWST F090W;F460M INFRARED M31-BULGE-PHAT-BRICK-01-EAST "" jw12720001001_xx103_00003_nircam 10.72767125 41.26025277777778 image "Nataf, David Moise" -1 nan nan 1159.571 INFRARED 795.0 4747.0 "Measuring Andromedas Alpha-Element Enrichment in 100,000 Red Giants" nan 12720 GO 3 "POLYGON 10.69046651366 41.29362756961 10.77044314964 41.23261431249 10.7357370735 41.20720243101 10.65671264788 41.26741715295" "" "" PUBLIC False nan 434566637 1176148167 795.0 4747.0 1176148167 0.0
+science JWST APT NIRCAM/IMAGE JWST F162M_F150W2;F300M INFRARED M31-BULGE-PHAT-BRICK-01-EAST "" jw12720001001_xx10a_00002_nircam 10.72767125 41.26025277777778 image "Nataf, David Moise" -1 nan nan 311.366 INFRARED 2829.0 3155.0 "Measuring Andromedas Alpha-Element Enrichment in 100,000 Red Giants" nan 12720 GO 10 "POLYGON 10.69069012648 41.29367767186 10.77066661486 41.23266426007 10.73596042538 41.20725244567 10.65693614497 41.2674673205" "" "" PUBLIC False nan 434566681 1176148231 2829.0 3155.0 1176148231 0.0
+science JWST APT NIRCAM/IMAGE JWST F162M_F150W2;F300M INFRARED M31-BULGE-PHAT-BRICK-01-EAST "" jw12720001001_xx10b_00003_nircam 10.72767125 41.26025277777778 image "Nataf, David Moise" -1 nan nan 311.366 INFRARED 2829.0 3155.0 "Measuring Andromedas Alpha-Element Enrichment in 100,000 Red Giants" nan 12720 GO 11 "POLYGON 10.69046651366 41.29362756961 10.77044314964 41.23261431249 10.7357370735 41.20720243101 10.65671264788 41.26741715295" "" "" PUBLIC False nan 434566685 1176148238 2829.0 3155.0 1176148238 0.0
+science JWST APT NIRCAM/IMAGE JWST F115W;F356W INFRARED M31-BULGE-PHAT-BRICK-01-EAST "" jw12720001001_xx107_00003_nircam 10.72767125 41.26025277777778 image "Nataf, David Moise" -1 nan nan 128.841 INFRARED 1013.0000000000001 3980.0 "Measuring Andromedas Alpha-Element Enrichment in 100,000 Red Giants" nan 12720 GO 7 "POLYGON 10.69046651366 41.29362756961 10.77044314964 41.23261431249 10.7357370735 41.20720243101 10.65671264788 41.26741715295" "" "" PUBLIC False nan 434566657 1176148200 1013.0000000000001 3980.0 1176148200 0.0
+science JWST APT NIRCAM/IMAGE JWST F090W;F460M INFRARED M31-BULGE-PHAT-BRICK-01-EAST "" jw12720001001_xx104_00004_nircam 10.72767125 41.26025277777778 image "Nataf, David Moise" -1 nan nan 1159.571 INFRARED 795.0 4747.0 "Measuring Andromedas Alpha-Element Enrichment in 100,000 Red Giants" nan 12720 GO 4 "POLYGON 10.69054495174 41.29373664471 10.77052164795 41.2327233333 10.73581548347 41.20731147537 10.65679099807 41.26752625094" "" "" PUBLIC False nan 434566638 1176148171 795.0 4747.0 1176148171 0.0
+science JWST APT NIRCAM/IMAGE JWST F090W;F460M INFRARED M31-BULGE-PHAT-BRICK-01-EAST "" jw12720001001_xx102_00002_nircam 10.72767125 41.26025277777778 image "Nataf, David Moise" -1 nan nan 1159.571 INFRARED 795.0 4747.0 "Measuring Andromedas Alpha-Element Enrichment in 100,000 Red Giants" nan 12720 GO 2 "POLYGON 10.69069012648 41.29367767186 10.77066661486 41.23266426007 10.73596042538 41.20725244567 10.65693614497 41.2674673205" "" "" PUBLIC False nan 434566636 1176148164 795.0 4747.0 1176148164 0.0
+science JWST APT NIRCAM/IMAGE JWST F115W;F356W INFRARED M31-BULGE-PHAT-BRICK-01-EAST "" jw12720001001_xx106_00002_nircam 10.72767125 41.26025277777778 image "Nataf, David Moise" -1 nan nan 128.841 INFRARED 1013.0000000000001 3980.0 "Measuring Andromedas Alpha-Element Enrichment in 100,000 Red Giants" nan 12720 GO 6 "POLYGON 10.69069012648 41.29367767186 10.77066661486 41.23266426007 10.73596042538 41.20725244567 10.65693614497 41.2674673205" "" "" PUBLIC False nan 434566653 1176148189 1013.0000000000001 3980.0 1176148189 0.0
+science JWST APT NIRCAM/IMAGE JWST F162M_F150W2;F300M INFRARED M31-BULGE-PHAT-BRICK-01-EAST "" jw12720001001_xx109_00001_nircam 10.72767125 41.26025277777778 image "Nataf, David Moise" -1 nan nan 311.366 INFRARED 2829.0 3155.0 "Measuring Andromedas Alpha-Element Enrichment in 100,000 Red Giants" nan 12720 GO 9 "POLYGON 10.69061166203 41.29356861647 10.77058809025 41.23255525899 10.7358819891 41.20714342103 10.65685776843 41.26735824221" "" "" PUBLIC False nan 434566672 1176148220 2829.0 3155.0 1176148220 0.0
+science JWST APT NIRCAM/IMAGE JWST F090W;F460M INFRARED M31-BULGE-PHAT-BRICK-01-EAST "" jw12720001001_xx101_00001_nircam 10.72767125 41.26025277777778 image "Nataf, David Moise" -1 nan nan 1159.571 INFRARED 795.0 4747.0 "Measuring Andromedas Alpha-Element Enrichment in 100,000 Red Giants" nan 12720 GO 1 "POLYGON 10.69061166203 41.29356861647 10.77058809025 41.23255525899 10.7358819891 41.20714342103 10.65685776843 41.26735824221" "" "" PUBLIC False nan 434566635 1176148158 795.0 4747.0 1176148158 0.0
+science JWST APT NIRCAM/IMAGE JWST F162M_F150W2;F300M INFRARED M31-BULGE-PHAT-BRICK-01-EAST "" jw12720001001_xx10c_00004_nircam 10.72767125 41.26025277777778 image "Nataf, David Moise" -1 nan nan 311.366 INFRARED 2829.0 3155.0 "Measuring Andromedas Alpha-Element Enrichment in 100,000 Red Giants" nan 12720 GO 12 "POLYGON 10.69054495174 41.29373664471 10.77052164795 41.2327233333 10.73581548347 41.20731147537 10.65679099807 41.26752625094" "" "" PUBLIC False nan 434566695 1176148251 2829.0 3155.0 1176148251 0.0

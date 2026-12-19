@@ -1,0 +1,52 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T01:01:15 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T01:01:15	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II/348/vvv2&-c=266.534282%20-28.702446&-c.rs=3&-out.add=_r&-sort=_r	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	MaxTuples=50000	
+#INFO	-c=266.534282-28.702446,rs=3.	
+#Constraint -sort=_r
+
+#RESOURCE=yCat_2348
+#Name: II/348
+#Title: VISTA Variable in the Via Lactea Survey DR2 (Minniti+, 2017)
+#INFO	ivoid=ivo://cds.vizier/ii/348	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/348	    IVOID of underlying data collection
+#INFO	creator=Minniti D.	    First author or institution
+#INFO	cites=bibcode:2017yCat.2348....0M	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2017	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/348	    Dataset landing page
+#INFO	publication_date=2025-02-07	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_348_vvv2:
+#Name: II/348/vvv2
+#Title: VVV catalog DR2 (2015-08-19)
+#Column	_r	(F5.3)	Distance from center (266.534282-28.702446)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	RAJ2000	(F10.6)	Celestial Right Ascension (J2000) (RA2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	Celestial Declination (J2000) (DEC2000)	[ucd=pos.eq.dec;meta.main]
+#Column	iauname	(a24)	Unique identifier in IAU naming convention, VVV JHHMMSS.ss+DDMMSS.ss (IAUNAME)	[ucd=meta.id]
+#Column	mClass	(I2)	[-3-1] Class flag, 1|0|-1|-2|-3|-9=gal|noise|star|probStar| probGal|saturated (MERGEDCLASS)	[ucd=meta.code]
+#Column	Zmag3	(F6.3)	? Default source Z aperture corrected mag 2.0 arcsec diam (ZAPERMAG3)	[ucd=phot.mag;em.opt.I]
+#Column	e_Zmag3	(F10.3)	? Error ind default source Z mag 2.0 arcsec diam (ZAPERMAG3ERR)	[ucd=stat.error;phot.mag]
+#Column	Zperrbits	(I8)	additional WFAU post-processing error bits in Z (ZPPERRBITS) (2)	[ucd=meta.code]
+#Column	Ymag3	(F7.3)	? Default source Y aperture corrected mag 2.0 arcsec aperture diameter (YAPERMAG3)	[ucd=phot.mag;em.IR.J]
+#Column	e_Ymag3	(F8.3)	? Error in default source Y mag 2.0 arcsec aperture diameter (YAPERMAG3ERR)	[ucd=stat.error]
+#Column	Yperrbits	(I8)	additional WFAU post-processing error bits in Y (YPPERRBITS) (2)	[ucd=meta.code]
+#Column	Jmag3	(F7.3)	? Default source J aperture corrected mag 2.0 arcsec diameter (JAPERMAG3)	[ucd=phot.mag;em.IR.J]
+#Column	e_Jmag3	(F9.3)	? Error in default source J mag 2.0 arcsec diameter (JAPERMAG3ERR)	[ucd=stat.error;phot.mag]
+#Column	Jperrbits	(I8)	additional WFAU post-processing error bits in J (JPPERRBITS)	[ucd=meta.code]
+#Column	Hmag3	(F7.3)	? Default source H aperture corrected mag 2.0 arcsec diameter (HAPERMAG3)	[ucd=phot.mag;em.IR.H]
+#Column	e_Hmag3	(F8.3)	? Error in default source H mag 2.0 arcsec diameter (HAPERMAG3ERR)	[ucd=stat.error;phot.mag]
+#Column	Hperrbits	(I8)	additional WFAU post-processing error bits in H (HPPERRBITS)	[ucd=meta.code]
+#Column	Ksmag3	(F7.3)	[-18.4/27.2]? Default source Ks aperture corrected mag 2.0" diameter (KSAPERMAG3)	[ucd=phot.mag;em.IR.K]
+#Column	e_Ksmag3	(F8.3)	[0/1361]? Error ind default source Ks mag 2.0 arcsec diameter (KSAPERMAG3ERR)	[ucd=stat.error;phot.mag]
+#Column	Ksperrbits	(I8)	Additional WFAU post-processing error bits in Ks (KSPPERRBITS)	[ucd=meta.code]

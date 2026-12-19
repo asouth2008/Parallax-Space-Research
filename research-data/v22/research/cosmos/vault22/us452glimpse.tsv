@@ -1,0 +1,49 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T01:01:23 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T01:01:23	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II/293/glimpse&-c=266.835797%20-28.376672&-c.rs=3&-out.add=_r&-sort=_r	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	MaxTuples=50000	
+#INFO	-c=266.835797-28.376672,rs=3.	
+#Constraint -sort=_r
+
+#RESOURCE=yCat_2293
+#Name: II/293
+#Title: GLIMPSE Source Catalog (I + II + 3D) (IPAC 2008)
+#INFO	ivoid=ivo://cds.vizier/ii/293	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/293	    IVOID of underlying data collection
+#INFO	creator=Spitzer Science Center	    First author or institution
+#INFO	cites=bibcode:2009yCat.2293....0S	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2009	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/293	    Dataset landing page
+#INFO	publication_date=2024-09-30	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_293_glimpse:
+#Name: II/293/glimpse
+#Title: GLIMPSE sources in Galactic Center
+#Column	_r	(F5.3)	Distance from center (266.835797-28.376672)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	GLIMPSE	(a17)	[G+.0-9-] Source name (GLLL.llll+BB.bbbb)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F10.6)	Right ascension J2000, degrees	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	Declination J2000, degrees	[ucd=pos.eq.dec;meta.main]
+#Column	C	(A1)	[CA] High-reliability sources are marked 'C' (Catalog part, with S/N>5).	[ucd=meta.code.qual]
+#Column	2MASS	(a16)	2MASS-PSC name JHHMMSSss+DDMMSSs (Cat. II/246)	[ucd=meta.id.cross]
+#Column	Jmag	(F6.3)	? 2MASS-PSC J-band magnitude (1.25um)	[ucd=phot.mag;em.IR.J]
+#Column	Hmag	(F6.3)	? 2MASS-PSC H-band magnitude (1.65um)	[ucd=phot.mag;em.IR.H]
+#Column	Kmag	(F6.3)	? 2MASS-PSC Ks-band magnitude (2.17um)	[ucd=phot.mag;em.IR.K]
+#Column	3.6mag	(F6.3)	? 3.6um IRAC (Band 1) magnitude	[ucd=phot.mag;em.IR.3-4um]
+#Column	e_3.6mag	(F6.3)	? 1-{sigma} error on 3.6mag	[ucd=stat.error]
+#Column	4.5mag	(F6.3)	? 4.5um IRAC (Band 2) magnitude	[ucd=phot.mag;em.IR.4-8um]
+#Column	e_4.5mag	(F6.3)	? 1-{sigma} error on 4.5mag	[ucd=stat.error]
+#Column	5.8mag	(F6.3)	? 5.8um IRAC (Band 1) magnitude	[ucd=phot.flux.density;em.IR.4-8um]
+#Column	e_5.8mag	(F6.3)	? 1-{sigma} error on 5.8mag	[ucd=stat.error]
+#Column	8.0mag	(F6.3)	? 8.0um IRAC (Band 1) magnitude	[ucd=phot.flux.density;em.IR.8-15um]
+#Column	e_8.0mag	(F6.3)	? 1-{sigma} error on 8.0mag	[ucd=stat.error]

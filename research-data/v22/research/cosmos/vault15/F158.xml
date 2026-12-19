@@ -1,0 +1,505 @@
+<?xml version="1.0"?>
+<VOTABLE version="1.1" xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <INFO name="QUERY_STATUS" value="OK"/>
+  <RESOURCE type="results">
+    <TABLE utype="photdm:PhotometryFilter.transmissionCurve.spectrum">
+    <PARAM name="FilterProfileService" value="ivo://svo/fps" ucd="meta.ref.ivorn" utype="PhotometryFilter.fpsIdentifier" datatype="char" arraysize="*"/>
+    <PARAM name="filterID" value="Roman/WFI.F158" ucd="meta.ref.ivoid" utype="photdm:PhotometryFilter.identifier" datatype="char" arraysize="*"/>
+    <PARAM name="WavelengthUnit" value="Angstrom" ucd="meta.unit" utype="PhotometryFilter.SpectralAxis.unit" datatype="char" arraysize="*"/>
+    <PARAM name="WavelengthUCD" value="em.wl" ucd="meta.ucd" utype="PhotometryFilter.SpectralAxis.UCD" datatype="char" arraysize="*"/>
+    <PARAM name="Description" value="Roman WFI F158 filter eff. area." ucd="meta.note" utype="photdm:PhotometryFilter.description" datatype="char" arraysize="*"/>
+    <PARAM name="PhotSystem" value="WFI" utype="photdm:PhotometricSystem.description" datatype="char" arraysize="*">
+       <DESCRIPTION>Photometric system</DESCRIPTION>
+    </PARAM>
+    <PARAM name="DetectorType" value="1" ucd="meta.code" utype="photdm:PhotometricSystem.detectorType" datatype="char" arraysize="*">
+       <DESCRIPTION>Detector type. 0:Energy counter, 1:Photon counter.</DESCRIPTION>
+    </PARAM>
+    <PARAM name="Instrument" value="WFI" ucd="instr" datatype="char" arraysize="*">
+       <DESCRIPTION>Instrument</DESCRIPTION>
+    </PARAM>
+    <PARAM name="Facility" value="Roman" ucd="instr.obsty" datatype="char" arraysize="*">
+       <DESCRIPTION>Observational facility</DESCRIPTION>
+    </PARAM>
+    <PARAM name="ProfileReference" value="https://roman.gsfc.nasa.gov/science/WFI_technical.html" datatype="char" arraysize="*"/>
+    <PARAM name="Description" value="Roman WFI F158 filter eff. area." ucd="meta.note" utype="photdm:PhotometryFilter.description" datatype="char" arraysize="*"/>
+    <PARAM name="components" value="Filter + CCD + Instrument" datatype="char" arraysize="*">
+       <DESCRIPTION>Transmission components</DESCRIPTION>
+    </PARAM>
+    <PARAM name="WavelengthRef" value="15748.671962049" unit="Angstrom" ucd="em.wl;meta.main" utype="photdm:PhotometryFilter.spectralLocation.value" datatype="double" >
+       <DESCRIPTION>Reference wavelength. Defined as the same than the pivot wavelength.</DESCRIPTION>
+    </PARAM>
+    <PARAM name="WavelengthMean" value="15875.367455828" unit="Angstrom" ucd="em.wl" datatype="double" >
+       <DESCRIPTION>Mean wavelength. Defined as integ[x*filter(x) dx]/integ[filter(x) dx]</DESCRIPTION>
+    </PARAM>
+    <PARAM name="WavelengthEff" value="15577.828223326" unit="Angstrom" ucd="em.wl.effective" datatype="double" >
+       <DESCRIPTION>Effective wavelength. Defined as integ[x*filter(x)*vega(x) dx]/integ[filter(x)*vega(x) dx]</DESCRIPTION>
+    </PARAM>
+    <PARAM name="WavelengthMin" value="13310.971410775" unit="Angstrom" ucd="em.wl;stat.min" utype="photdm:PhotometryFilter.bandwidth.start.value" datatype="double" >
+       <DESCRIPTION>Minimum filter wavelength. Defined as the first lambda value with a transmission at least 1% of maximum transmission</DESCRIPTION>
+    </PARAM>
+    <PARAM name="WavelengthMax" value="18389.024294528" unit="Angstrom" ucd="em.wl;stat.max" utype="photdm:PhotometryFilter.bandwidth.stop.value" datatype="double" >
+       <DESCRIPTION>Maximum filter wavelength. Defined as the last lambda value with a transmission at least 1% of maximum transmission</DESCRIPTION>
+    </PARAM>
+    <PARAM name="WidthEff" value="3546.7199751599" unit="Angstrom" ucd="instr.bandwidth" utype="photdm:PhotometryFilter.bandwidth.extent.value" datatype="double" >
+       <DESCRIPTION>Effective width. Defined as integ[x*filter(x) dx].\nEquivalent to the horizontal size of a rectangle with height equal to maximum transmission and with the same area that the one covered by the filter transmission curve.</DESCRIPTION>
+    </PARAM>
+    <PARAM name="WavelengthCen" value="15805.017939591" unit="Angstrom" ucd="em.wl" datatype="double" >
+       <DESCRIPTION>Central wavelength. Defined as the central wavelength between the two points defining FWMH</DESCRIPTION>
+    </PARAM>
+    <PARAM name="WavelengthPivot" value="15748.671962049" unit="Angstrom" ucd="em.wl" datatype="double" >
+       <DESCRIPTION>Peak wavelength. Defined as sqrt{integ[x*filter(x) dx]/integ[filter(x) dx/x]}</DESCRIPTION>
+    </PARAM>
+    <PARAM name="WavelengthPeak" value="17200" unit="Angstrom" ucd="em.wl" datatype="double" >
+       <DESCRIPTION>Peak wavelength. Defined as the lambda value with larger transmission</DESCRIPTION>
+    </PARAM>
+    <PARAM name="WavelengthPhot" value="15662.621105483" unit="Angstrom" ucd="em.wl" datatype="double" >
+       <DESCRIPTION>Photon distribution based effective wavelength. Defined as integ[x^2*filter(x)*vega(x) dx]/integ[x*filter(x)*vega(x) dx]</DESCRIPTION>
+    </PARAM>
+    <PARAM name="FWHM" value="3888.1066332524" unit="Angstrom" ucd="instr.bandwidth" datatype="double" >
+       <DESCRIPTION>Full width at half maximum. Defined as the difference between the two wavelengths for which filter transmission is half maximum</DESCRIPTION>
+    </PARAM>
+    <PARAM name="Fsun" value="25.419266898268" unit="erg/cm2/s/A" ucd="phot.flux.density" datatype="double" >
+       <DESCRIPTION>Sun flux</DESCRIPTION>
+    </PARAM>
+    <PARAM name="PhotCalID" value="Roman/WFI.F158/Vega" ucd="meta.id" utype="photdm:PhotCal.identifier" datatype="char" arraysize="*"/>
+    <PARAM name="MagSys" value="Vega" ucd="meta.code" utype="photdm:PhotCal.MagnitudeSystem.type" datatype="char" arraysize="*"/>
+    <PARAM name="ZeroPoint" value="1091.9559690465" unit="Jy" ucd="phot.flux.density" utype="photdm:PhotCal.zeroPoint.flux.value" datatype="double" />
+    <PARAM name="ZeroPointUnit" value="Jy" ucd="meta.unit" utype="photdm:PhotCal.ZeroPoint.flux.unitexpression" datatype="char" arraysize="*"/>
+    <PARAM name="ZeroPointType" value="Pogson" ucd="meta.code" utype="photdm:PhotCal.ZeroPoint.type" datatype="char" arraysize="*"/>
+      <FIELD name="Wavelength" utype="spec:Data.SpectralAxis.Value" ucd="em.wl" unit="Angstrom" datatype="double"/>
+      <FIELD name="Transmission" utype="spec:Data.FluxAxis.Value" ucd="phys.transmission" unit="m2" datatype="double"/>
+      <DATA>
+        <TABLEDATA>
+          <TR>
+            <TD>13200.000000</TD>
+            <TD>0.0003</TD>
+          </TR>
+          <TR>
+            <TD>13250.000000</TD>
+            <TD>0.0009</TD>
+          </TR>
+          <TR>
+            <TD>13300.000000</TD>
+            <TD>0.0028</TD>
+          </TR>
+          <TR>
+            <TD>13350.000000</TD>
+            <TD>0.0076</TD>
+          </TR>
+          <TR>
+            <TD>13400.000000</TD>
+            <TD>0.0189</TD>
+          </TR>
+          <TR>
+            <TD>13450.000000</TD>
+            <TD>0.043</TD>
+          </TR>
+          <TR>
+            <TD>13500.000000</TD>
+            <TD>0.0901</TD>
+          </TR>
+          <TR>
+            <TD>13550.000000</TD>
+            <TD>0.1733</TD>
+          </TR>
+          <TR>
+            <TD>13600.000000</TD>
+            <TD>0.3074</TD>
+          </TR>
+          <TR>
+            <TD>13650.000000</TD>
+            <TD>0.5037</TD>
+          </TR>
+          <TR>
+            <TD>13700.000000</TD>
+            <TD>0.7654</TD>
+          </TR>
+          <TR>
+            <TD>13750.000000</TD>
+            <TD>1.0825</TD>
+          </TR>
+          <TR>
+            <TD>13800.000000</TD>
+            <TD>1.4311</TD>
+          </TR>
+          <TR>
+            <TD>13850.000000</TD>
+            <TD>1.7816</TD>
+          </TR>
+          <TR>
+            <TD>13900.000000</TD>
+            <TD>2.1002</TD>
+          </TR>
+          <TR>
+            <TD>13950.000000</TD>
+            <TD>2.3636</TD>
+          </TR>
+          <TR>
+            <TD>14000.000000</TD>
+            <TD>2.5617</TD>
+          </TR>
+          <TR>
+            <TD>14050.000000</TD>
+            <TD>2.696</TD>
+          </TR>
+          <TR>
+            <TD>14100.000000</TD>
+            <TD>2.7789</TD>
+          </TR>
+          <TR>
+            <TD>14150.000000</TD>
+            <TD>2.8255</TD>
+          </TR>
+          <TR>
+            <TD>14200.000000</TD>
+            <TD>2.8505</TD>
+          </TR>
+          <TR>
+            <TD>14250.000000</TD>
+            <TD>2.8644</TD>
+          </TR>
+          <TR>
+            <TD>14300.000000</TD>
+            <TD>2.8702</TD>
+          </TR>
+          <TR>
+            <TD>14350.000000</TD>
+            <TD>2.8739</TD>
+          </TR>
+          <TR>
+            <TD>14400.000000</TD>
+            <TD>2.8746</TD>
+          </TR>
+          <TR>
+            <TD>14450.000000</TD>
+            <TD>2.8735</TD>
+          </TR>
+          <TR>
+            <TD>14500.000000</TD>
+            <TD>2.8742</TD>
+          </TR>
+          <TR>
+            <TD>14550.000000</TD>
+            <TD>2.8755</TD>
+          </TR>
+          <TR>
+            <TD>14600.000000</TD>
+            <TD>2.8764</TD>
+          </TR>
+          <TR>
+            <TD>14650.000000</TD>
+            <TD>2.877</TD>
+          </TR>
+          <TR>
+            <TD>14700.000000</TD>
+            <TD>2.8776</TD>
+          </TR>
+          <TR>
+            <TD>14750.000000</TD>
+            <TD>2.8792</TD>
+          </TR>
+          <TR>
+            <TD>14800.000000</TD>
+            <TD>2.8792</TD>
+          </TR>
+          <TR>
+            <TD>14850.000000</TD>
+            <TD>2.8808</TD>
+          </TR>
+          <TR>
+            <TD>14900.000000</TD>
+            <TD>2.8812</TD>
+          </TR>
+          <TR>
+            <TD>14950.000000</TD>
+            <TD>2.8831</TD>
+          </TR>
+          <TR>
+            <TD>15000.000000</TD>
+            <TD>2.8837</TD>
+          </TR>
+          <TR>
+            <TD>15050.000000</TD>
+            <TD>2.8841</TD>
+          </TR>
+          <TR>
+            <TD>15100.000000</TD>
+            <TD>2.8863</TD>
+          </TR>
+          <TR>
+            <TD>15150.000000</TD>
+            <TD>2.8878</TD>
+          </TR>
+          <TR>
+            <TD>15200.000000</TD>
+            <TD>2.8894</TD>
+          </TR>
+          <TR>
+            <TD>15250.000000</TD>
+            <TD>2.892</TD>
+          </TR>
+          <TR>
+            <TD>15300.000000</TD>
+            <TD>2.8928</TD>
+          </TR>
+          <TR>
+            <TD>15350.000000</TD>
+            <TD>2.8954</TD>
+          </TR>
+          <TR>
+            <TD>15400.000000</TD>
+            <TD>2.898</TD>
+          </TR>
+          <TR>
+            <TD>15450.000000</TD>
+            <TD>2.8999</TD>
+          </TR>
+          <TR>
+            <TD>15500.000000</TD>
+            <TD>2.9019</TD>
+          </TR>
+          <TR>
+            <TD>15550.000000</TD>
+            <TD>2.9034</TD>
+          </TR>
+          <TR>
+            <TD>15600.000000</TD>
+            <TD>2.9049</TD>
+          </TR>
+          <TR>
+            <TD>15650.000000</TD>
+            <TD>2.9058</TD>
+          </TR>
+          <TR>
+            <TD>15700.000000</TD>
+            <TD>2.9081</TD>
+          </TR>
+          <TR>
+            <TD>15750.000000</TD>
+            <TD>2.9092</TD>
+          </TR>
+          <TR>
+            <TD>15800.000000</TD>
+            <TD>2.9104</TD>
+          </TR>
+          <TR>
+            <TD>15850.000000</TD>
+            <TD>2.9125</TD>
+          </TR>
+          <TR>
+            <TD>15900.000000</TD>
+            <TD>2.915</TD>
+          </TR>
+          <TR>
+            <TD>15950.000000</TD>
+            <TD>2.9182</TD>
+          </TR>
+          <TR>
+            <TD>16000.000000</TD>
+            <TD>2.9222</TD>
+          </TR>
+          <TR>
+            <TD>16050.000000</TD>
+            <TD>2.9261</TD>
+          </TR>
+          <TR>
+            <TD>16100.000000</TD>
+            <TD>2.9304</TD>
+          </TR>
+          <TR>
+            <TD>16150.000000</TD>
+            <TD>2.9342</TD>
+          </TR>
+          <TR>
+            <TD>16200.000000</TD>
+            <TD>2.9383</TD>
+          </TR>
+          <TR>
+            <TD>16250.000000</TD>
+            <TD>2.9439</TD>
+          </TR>
+          <TR>
+            <TD>16300.000000</TD>
+            <TD>2.9496</TD>
+          </TR>
+          <TR>
+            <TD>16350.000000</TD>
+            <TD>2.9537</TD>
+          </TR>
+          <TR>
+            <TD>16400.000000</TD>
+            <TD>2.9576</TD>
+          </TR>
+          <TR>
+            <TD>16450.000000</TD>
+            <TD>2.9612</TD>
+          </TR>
+          <TR>
+            <TD>16500.000000</TD>
+            <TD>2.9645</TD>
+          </TR>
+          <TR>
+            <TD>16550.000000</TD>
+            <TD>2.9686</TD>
+          </TR>
+          <TR>
+            <TD>16600.000000</TD>
+            <TD>2.9705</TD>
+          </TR>
+          <TR>
+            <TD>16650.000000</TD>
+            <TD>2.9739</TD>
+          </TR>
+          <TR>
+            <TD>16700.000000</TD>
+            <TD>2.977</TD>
+          </TR>
+          <TR>
+            <TD>16750.000000</TD>
+            <TD>2.9784</TD>
+          </TR>
+          <TR>
+            <TD>16800.000000</TD>
+            <TD>2.9797</TD>
+          </TR>
+          <TR>
+            <TD>16850.000000</TD>
+            <TD>2.9823</TD>
+          </TR>
+          <TR>
+            <TD>16900.000000</TD>
+            <TD>2.9834</TD>
+          </TR>
+          <TR>
+            <TD>16950.000000</TD>
+            <TD>2.9842</TD>
+          </TR>
+          <TR>
+            <TD>17000.000000</TD>
+            <TD>2.9867</TD>
+          </TR>
+          <TR>
+            <TD>17050.000000</TD>
+            <TD>2.9887</TD>
+          </TR>
+          <TR>
+            <TD>17100.000000</TD>
+            <TD>2.9898</TD>
+          </TR>
+          <TR>
+            <TD>17150.000000</TD>
+            <TD>2.9882</TD>
+          </TR>
+          <TR>
+            <TD>17200.000000</TD>
+            <TD>2.9844</TD>
+          </TR>
+          <TR>
+            <TD>17250.000000</TD>
+            <TD>2.9728</TD>
+          </TR>
+          <TR>
+            <TD>17300.000000</TD>
+            <TD>2.9506</TD>
+          </TR>
+          <TR>
+            <TD>17350.000000</TD>
+            <TD>2.9131</TD>
+          </TR>
+          <TR>
+            <TD>17400.000000</TD>
+            <TD>2.8528</TD>
+          </TR>
+          <TR>
+            <TD>17450.000000</TD>
+            <TD>2.7614</TD>
+          </TR>
+          <TR>
+            <TD>17500.000000</TD>
+            <TD>2.6346</TD>
+          </TR>
+          <TR>
+            <TD>17550.000000</TD>
+            <TD>2.4642</TD>
+          </TR>
+          <TR>
+            <TD>17600.000000</TD>
+            <TD>2.2535</TD>
+          </TR>
+          <TR>
+            <TD>17650.000000</TD>
+            <TD>2.0045</TD>
+          </TR>
+          <TR>
+            <TD>17700.000000</TD>
+            <TD>1.7289</TD>
+          </TR>
+          <TR>
+            <TD>17750.000000</TD>
+            <TD>1.4407</TD>
+          </TR>
+          <TR>
+            <TD>17800.000000</TD>
+            <TD>1.1564</TD>
+          </TR>
+          <TR>
+            <TD>17850.000000</TD>
+            <TD>0.8922</TD>
+          </TR>
+          <TR>
+            <TD>17900.000000</TD>
+            <TD>0.6592</TD>
+          </TR>
+          <TR>
+            <TD>17950.000000</TD>
+            <TD>0.4659</TD>
+          </TR>
+          <TR>
+            <TD>18000.000000</TD>
+            <TD>0.3142</TD>
+          </TR>
+          <TR>
+            <TD>18050.000000</TD>
+            <TD>0.2021</TD>
+          </TR>
+          <TR>
+            <TD>18100.000000</TD>
+            <TD>0.1238</TD>
+          </TR>
+          <TR>
+            <TD>18150.000000</TD>
+            <TD>0.0721</TD>
+          </TR>
+          <TR>
+            <TD>18200.000000</TD>
+            <TD>0.0399</TD>
+          </TR>
+          <TR>
+            <TD>18250.000000</TD>
+            <TD>0.021</TD>
+          </TR>
+          <TR>
+            <TD>18300.000000</TD>
+            <TD>0.0105</TD>
+          </TR>
+          <TR>
+            <TD>18350.000000</TD>
+            <TD>0.0049</TD>
+          </TR>
+          <TR>
+            <TD>18400.000000</TD>
+            <TD>0.0022</TD>
+          </TR>
+          <TR>
+            <TD>18450.000000</TD>
+            <TD>0.0009</TD>
+          </TR>
+          <TR>
+            <TD>18500.000000</TD>
+            <TD>0.0004</TD>
+          </TR>
+        </TABLEDATA>
+      </DATA>
+    </TABLE>
+  </RESOURCE>
+</VOTABLE>

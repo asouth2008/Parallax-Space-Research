@@ -1,0 +1,12 @@
+table_name,column_name,description
+cosmos2020f,lp_zbest,"LePhare photo-z (=lp_zPDF if galaxy, NaN if X-ray source or masked)"
+cosmos2020f,lp_type,"LePhare type (0: galaxy, 1: star, 2: Xray sour., -9: failure in fit)"
+cosmos2020f,lp_zpdf,"LePhare photo-z using the galaxy templ., median of likelihood distr."
+cosmos2020f,lp_mods,LePhare best fit template number in the star library
+cosmos2020f,lp_chis,LePhare reduced chi2 for the best fit with the star library
+cosmos2020c,lp_zbest,"LePhare photo-z (=lp_zPDF if galaxy, NaN if X-ray source or masked)"
+cosmos2020c,lp_type,"LePhare type (0: galaxy, 1: star, 2: Xray sour., -9: failure in fit)"
+cosmos2020c,lp_zpdf,"LePhare photo-z using the galaxy templ., median of likelihood distr."
+cosmos2020c,lp_mods,LePhare best fit template number in the star library
+cosmos2020c,lp_chis,LePhare reduced chi2 for the best fit with the star library
+cosmos2015,type,"Type: 0 = galaxy, 1 = star, 2 = X-ray source"

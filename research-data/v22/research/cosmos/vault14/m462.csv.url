@@ -1,0 +1,1 @@
+https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+100+target_name%2Cdp_id%2Cobs_collection%2Cdataproduct_type%2Caccess_url%2Caccess_estsize+FROM+ivoa.ObsCore+WHERE+instrument_name%3D%27MUSE%27+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2C55.531962317451374%2C-47.20758140542192%29%2Cs_region%29

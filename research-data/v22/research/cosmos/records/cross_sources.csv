@@ -1,0 +1,6 @@
+file,sha256,url
+dr17.fits,a03e4a685e17520c86305bfa37d76d51a387e4291a145211baa4774ec2a63400,https://data.sdss.org/sas/dr17/eboss/spectro/redux/v5_13_2/spectra/lite/4766/spec-4766-55677-0170.fits
+dr16.fits,107304d01e4304869942aae20f9a0840091d8fe7ad89341d59cd9376d615a43d,https://data.sdss.org/sas/dr16/eboss/spectro/redux/v5_13_0/spectra/lite/4766/spec-4766-55677-0170.fits
+dr12.fits,1a9e46211eba20595de0d3efeaffa172b1574f89046f613739f54ff663948986,https://data.sdss.org/sas/dr12/boss/spectro/redux/v5_7_0/spectra/4766/spec-4766-55677-0170.fits
+qso.tsv,060aa530369ed0675513b177f4a54283d751c9ff5eeb5736d0a53740496f238b,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/289/dr16q&-out.all&-c=175.984812%20%2B2.998551&-c.rs=2
+jupiter.txt,d7c0bf95d310da7d5d0962da1bb3e6f2e3f913c6a96be0d1512224acd0bd07d3,https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27599%27&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%272027-12-07+04%3A00%27&STOP_TIME=%272027-12-07+07%3A00%27&STEP_SIZE=%271+m%27&QUANTITIES=%271%2C13%2C14%2C20%2C21%2C23%27&ANG_FORMAT=%27DEG%27&EXTRA_PREC=%27YES%27&CSV_FORMAT=%27YES%27

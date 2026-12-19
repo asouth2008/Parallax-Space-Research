@@ -1,0 +1,1 @@
+https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+count%28%2A%29+as+n+from+transitspec&format=csv

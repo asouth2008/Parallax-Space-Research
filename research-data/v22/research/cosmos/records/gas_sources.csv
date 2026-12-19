@@ -1,0 +1,4 @@
+file,url,sha256
+1433.fits,https://archive.stsci.edu/hlsps/phangs-jwst/v1p1/ngc1433/hlsp_phangs-jwst_jwst_miri_ngc1433_f770w_v1p1_img.fits,aa8313ffeccd349ed3e5849980d344d3021f42308129f0a53ae05de42969d0bc
+gas.csv,https://archive.eso.org/tap_cat/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+%2A+FROM+safcat.PHANGS_DR1_NebCat+WHERE+GAL_NAME+IN+%28%27NGC0628%27%2C%27NGC1433%27%29,98feb6dea6558fac1303cf10f6024f68201e238a78fdb1b48e8da7155d9c20e1
+muse.pdf,https://www.eso.org/rm/api/v1/public/releaseDescriptions/235,119ad30ca4fc20d8189b21c4d263b971e31a6a2ef2ba5210904e75664fbb0448

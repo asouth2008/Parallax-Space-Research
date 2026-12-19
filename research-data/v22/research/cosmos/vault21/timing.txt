@@ -1,0 +1,4500 @@
+PSRJ     J0002+6216                    cwp+17 
+RAJ      00:02:58.17              2    cwp+17
+DECJ     +62:16:09.4              1    cwp+17
+PMRA     32.5                     6    bst+23
+PMDEC    -13.7                    6    bst+23
+DM       218.6                    6    wcp+18
+F0       8.66824782740            10   cwp+17
+PEPOCH   55806                         cwp+17
+F1       -4.48354E-13             5    cwp+17
+PX       0.6                      5    bst+23
+ASSOC    GRS:4FGL_J0002.8+6217[aab+22],XRS:1XSPS_J000257.6+621609[wcp+18]
+@
+PSRJ     J0023+0923                    hrm+11 
+RAJ      00:23:16.88027           1    bbc+24
+DECJ     +09:23:23.8902           5    bbc+24
+PMRA     -11.00                   7    bbc+24
+PMDEC    -8.80                    10   bbc+24
+DM       14.326553                4    bbc+24
+F0       327.8470205611185        4    aab+21a
+PEPOCH   56845.0                       aab+21a
+F1       -1.227834E-15            15   aab+21a
+PX       0.55                     13   aab+21a
+ASSOC    GRS:4FGL_J0023.4+0920[aab+22],OPT:[bvr+13],GRS:3FGL_J0023.4+0923[bbc+24]
+@
+PSRJ     J0024-7204C 
+RAJ      00:23:50.3546            1    frk+17
+DECJ     -72:04:31.5048           4    frk+17
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.5909                  3    apr+23
+F0       173.708218965958         4    frk+17
+PEPOCH   51600                         frk+17
+F1       1.50421E-15              6    frk+17
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104),XRS:[bgh+06]
+@
+PSRJ     J0024-7204D 
+RAJ      00:24:13.88092           6    frk+17
+DECJ     -72:04:43.8524           2    frk+17
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.7412                  3    apr+23
+F0       186.651669856731         3    frk+17
+PEPOCH   51600                         frk+17
+F1       1.1922E-16               3    frk+17
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104),XRS:[bgh+06]
+@
+PSRJ     J0024-7204E 
+RAJ      00:24:11.10528           5    frk+17
+DECJ     -72:05:20.1492           2    frk+17
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.2396                  2    apr+23
+F0       282.779107035000         3    frk+17
+PEPOCH   51600                         frk+17
+F1       -7.87728E-15             4    frk+17
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104),XRS:[bgh+06]
+@
+PSRJ     J0024-7204F 
+RAJ      00:24:03.85547           10    frk+17
+DECJ     -72:04:42.8183           2    frk+17
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.3841                  3    apr+23
+F0       381.158663656311         5    frk+17
+PEPOCH   51600                         frk+17
+F1       -9.37110E-15             10   frk+17
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104),XRS:[bgh+06]
+@
+PSRJ     J0024-7204G 
+RAJ      00:24:07.9603            1    frk+17
+DECJ     -72:04:39.7030           5    frk+17
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.4343                  2    apr+23
+F0       247.501525096385         8    frk+17
+PEPOCH   51600                         frk+17
+F1       2.58250E-15              10   frk+17
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104),XRS:[bgh+06]
+@
+PSRJ     J0024-7204H 
+RAJ      00:24:06.7032            2    frk+17
+DECJ     -72:04:06.8067           6    frk+17
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.3750                  9    apr+23
+F0       311.493417844230         10   frk+17
+PEPOCH   51600                         frk+17
+F1       1.7750E-16               10   frk+17
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104),XRS:[bgh+06]
+@
+PSRJ     J0024-7204I 
+RAJ      00:24:07.9347            2    frk+17
+DECJ     -72:04:39.6815           7    frk+17
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.4303                  3    apr+23
+F0       286.944699530490         10   frk+17
+PEPOCH   51600                         frk+17
+F1       3.7771E-15               2    frk+17
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104),XRS:[bgh+06]
+@
+PSRJ     J0024-7204J 
+RAJ      00:23:59.4077            1    frk+17
+DECJ     -72:03:58.7908           5    frk+17
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.5937                  5    apr+23
+F0       476.046858440610         10   frk+17
+PEPOCH   51600                         frk+17
+F1       2.2190E-15               2    frk+17
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104),XRS:[bgh+06]
+@
+PSRJ     J0024-7204L 
+RAJ      00:24:03.7721            3    frk+17
+DECJ     -72:04:56.923            2    frk+17
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.3986                  6    apr+23
+F0       230.08774629142          2    frk+17
+PEPOCH   51600                         frk+17
+F1       6.4611E-15               2    frk+17
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104),XRS:[bgh+06]
+@
+PSRJ     J0024-7204M 
+RAJ      00:23:54.4899            3    frk+17
+DECJ     -72:05:30.756            2    frk+17
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.426                   3    apr+23
+F0       271.98722878874          2    frk+17
+PEPOCH   51600                         frk+17
+F1       2.8421E-15               4    frk+17
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104),XRS:[bgh+06]
+@
+PSRJ     J0024-7204N 
+RAJ      00:24:09.1880            2    frk+17
+DECJ     -72:04:28.8907           7    frk+17
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.5568                  2    apr+23
+F0       327.444318617390         10   frk+17
+PEPOCH   51600                         frk+17
+F1       2.3435E-15               2    frk+17
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104),XRS:[bgh+06]
+@
+PSRJ     J0024-7204O                   clf+00 
+RAJ      00:24:04.65254           6    frk+17
+DECJ     -72:04:53.7670           2    frk+17
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.35800                 10   apr+23
+F0       378.308788360098         6    frk+17
+PEPOCH   51600                         frk+17
+F1       -4.34352E-15             8    frk+17
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104),XRS:[bgh+06]
+@
+PSRJ     J0024-7204P                   clf+00 
+RAJ      00:24:20                 29    rft+16
+DECJ     -72:04:10                62    rft+16
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.29                    3    rft+16
+F0       274.49748                2    rft+16
+PEPOCH   51000                         rft+16
+F1       -5.0E-14                 30   rft+16
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104)
+@
+PSRJ     J0024-7204Q                   clf+00 
+RAJ      00:24:16.4909            1    frk+17
+DECJ     -72:04:25.1644           6    frk+17
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.2794                  9    apr+23
+F0       247.943237418920         9    frk+17
+PEPOCH   51600                         frk+17
+F1       -2.0907E-15              2    frk+17
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104),XRS:[bgh+06],OPT:[rvh+15]
+@
+PSRJ     J0024-7204R                   clf+00 
+RAJ      00:24:07.5851            2    frk+17
+DECJ     -72:04:50.3954           5    frk+17
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.36100                 8    apr+23
+F0       287.318119469300         10   frk+17
+PEPOCH   51600                         frk+17
+F1       -1.22467E-14             2    frk+17
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104),XRS:[bgh+06]
+@
+PSRJ     J0024-7204S                   clf+00 
+RAJ      00:24:03.9794            1    frk+17
+DECJ     -72:04:42.3530           4    frk+17
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.381790                10   apr+23
+F0       353.306209385356         9    frk+17
+PEPOCH   51600                         frk+17
+F1       1.504660E-14             10   frk+17
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104),XRS:[bhc+17],OPT:[rvh+15]
+@
+PSRJ     J0024-7204T                   clf+00 
+RAJ      00:24:08.5491            5    frk+17
+DECJ     -72:04:38.932            3    frk+17
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.421                   4    apr+23
+F0       131.77869947406          2    frk+17
+PEPOCH   51600                         frk+17
+F1       -5.1021E-15              2    frk+17
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104),XRS:[bgh+06],OPT:[cpf+15]
+@
+PSRJ     J0024-7204U                   clf+00 
+RAJ      00:24:09.8366            1    frk+17
+DECJ     -72:03:59.6882           4    frk+17
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.3400                  10   apr+23
+F0       230.264772211776         6    frk+17
+PEPOCH   51600                         frk+17
+F1       -5.04916E-15             9    frk+17
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104),XRS:[bgh+06],OPT:[cpf+15]
+@
+PSRJ     J0024-7204V                   clf+00 
+RAJ      00:24:05.67                   mam+06
+DECJ     -72:04:52.62                  mam+06
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.105                        rft+16
+F0       207.892963               3    rft+16
+PEPOCH   51000                         rft+16
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104)
+@
+PSRJ     J0024-7204W                   clf+00 
+RAJ      00:24:06.058             1    rft+16
+DECJ     -72:04:49.088            2    rft+16
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.370                   4    apr+23
+F0       425.10779625320          5    rft+16
+PEPOCH   50000                         rft+16
+F1       1.56415E-14              2    rft+16
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104),XRS:[bgh+06]
+@
+PSRJ     J0024-7204X                   fre08 
+RAJ      00:24:22.38565           9    rft+16
+DECJ     -72:01:17.4414           7    rft+16
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.538                   2    apr+23
+F0       209.576694635350         2    rft+16
+PEPOCH   54000                         rft+16
+F1       -8.0646E-16              3    rft+16
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104)
+@
+PSRJ     J0024-7204Y                   frk+17 
+RAJ      00:24:01.4026            1    frk+17
+DECJ     -72:04:41.8363           4    frk+17
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.475                   3    apr+23
+F0       455.237178432410         10   frk+17
+PEPOCH   51600                         frk+17
+F1       7.2891E-15               2    frk+17
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104),OPT:[cpf+15]
+@
+PSRJ     J0024-7204Z                   frk+17 
+RAJ      00:24:06.041             2    frk+17
+DECJ     -72:05:01.480            6    frk+17
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.45                    4    frk+17
+F0       219.56560603460          10   frk+17
+PEPOCH   51600                         frk+17
+F1       2.19E-16                 3    frk+17
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104),XRS:[bhc+17]
+@
+PSRJ     J0024-7204aa                  phl+16 
+RAJ      00:24:05.67                   mam+06
+DECJ     -72:04:52.62                  mam+06
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.921                   2    apr+23
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104),XRS:[bhc+17]
+@
+PSRJ     J0024-7204ab                  phl+16 
+RAJ      00:24:08.1615            5    frk+17
+DECJ     -72:04:47.602            2    frk+17
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.3256                  5    apr+23
+F0       269.93179806134          4    frk+17
+PEPOCH   51600                         frk+17
+F1       -7.155E-16               6    frk+17
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104),XRS:[bhc+17]
+@
+PSRJ     J0024-7204ac                  rgf+21 
+RAJ      00:24:05.67                   har10a
+DECJ     -72:04:52.6                   har10a
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.46                         rgf+21
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104)
+@
+PSRJ     J0024-7204ad                  rgf+21 
+RAJ      00:24:05.67                   har10a
+DECJ     -72:04:52.6                   har10a
+PMRA     5.25                     3    vb21 
+PMDEC    -2.55                    3    vb21 
+DM       24.41                         rgf+21
+PX       0.232                    9    vb21 
+ASSOC    GC:47Tuc(NGC104)
+@
+PSRJ     J0030+0451                    lzb+00 
+PMRA     -6.15                    5    dds+23
+PMDEC    0.37                     14   dds+23
+DM       4.33235                  4    xjx+25
+F0       205.530695938456         2    abb+23
+PEPOCH   55000                         abb+23
+F1       -4.29770E-16             10   abb+23
+PX       3.04                     5    dds+23
+ASSOC    GRS:4FGL_J0030.4+0451[aab+22]
+@
+PSRJ     J0034-0721 
+RAJ      00:34:08.8703            1    cbv+09
+DECJ     -07:21:53.409            2    cbv+09
+PMRA     10.37                    8    cbv+09
+PMDEC    -11.13                   16   cbv+09
+DM       10.922                   6    srb+15
+F0       1.0605004987209          19   hlk+04
+PEPOCH   46635.0                       hlk+04
+F1       -4.59098E-16             7    hlk+04
+PX       0.93                     8    cbv+09
+@
+PSRJ     J0040+5716 
+RAJ      00:40:32.3899            1    dgb+19
+DECJ     +57:16:24.833            1    dgb+19
+PMRA     12.39                    5    dgb+19
+PMDEC    -5.40                    10   dgb+19
+DM       92.515                   3    bkk+16
+F0       0.8942741320036          10   hlk+04
+PEPOCH   49667.0                       hlk+04
+F1       -2.302390E-15            9    hlk+04
+PX       0.11                     4    dgb+19
+@
+PSRJ     J0055+5117 
+RAJ      00:55:45.3981            1    dgb+19
+DECJ     +51:17:24.601            1    dgb+19
+PMRA     10.47                    7    dgb+19
+PMDEC    -17.40                   10   dgb+19
+DM       44.013                   3    bkk+16
+F0       0.4727749811340          8    hlk+04
+PEPOCH   49664.0                       hlk+04
+F1       -2.131817E-15            8    hlk+04
+PX       0.35                     6    dgb+19
+@
+PSRJ     J0102+6537 
+RAJ      01:02:32.9914            1    dgb+19
+DECJ     +65:37:13.416            1    dgb+19
+PMRA     9.24                     7    dgb+19
+PMDEC    1.77                     15   dgb+19
+DM       65.853                   16   hlk+04
+F0       0.595534363281           4    hlk+04
+PEPOCH   49675.0                       hlk+04
+F1       -2.11198E-15             3    hlk+04
+PX       0.40                     4    dgb+19
+@
+PSRJ     J0108+6608 
+RAJ      01:08:22.5049            3    dgb+19
+DECJ     +66:08:34.499            1    dgb+19
+PMRA     -32.75                   3    dgb+19
+PMDEC    35.15                    4    dgb+19
+DM       30.5482                  14   bkk+16
+F0       0.7790225779             3    hlk+04
+PEPOCH   50011.0                       hlk+04
+F1       -7.9203E-15              18   hlk+04
+PX       0.47                     3    dgb+19
+@
+PSRJ     J0108-1431                    tnj+94 
+RAJ      01:08:08.347016          88    dtbr09
+DECJ     -14:31:50.1871           11    dtbr09
+PMRA     75                       3    dtbr09
+PMDEC    -152.5                   17   dtbr09
+DM       1.99                     3    kjk+24
+F0       1.23829100810            3    hlk+04
+PEPOCH   50889.0                       hlk+04
+F1       -1.1813E-16              18   hlk+04
+PX       4.2                      14   dtbr09
+@
+PSRJ     J0125-2327                    mbc+19 
+RAJ      01:25:01.074328          5    cpb+23
+DECJ     -23:27:08.1349           1    cpb+23
+PMRA     37.14                    8    cpb+23
+PMDEC    10.5                     2    cpb+23
+DM       9.5974                   3    sbm+22
+F0       272.0810884849520        10   cpb+23
+PEPOCH   59043                         cpb+23
+F1       -1.36330E-15             10   cpb+23
+PX       0.84                     11   sbf+24
+@
+PSRJ     J0139+5814 
+RAJ      01:39:19.7401            12    cbv+09
+DECJ     +58:14:31.819            17    cbv+09
+PMRA     -19.11                   7    cbv+09
+PMDEC    -16.60                   7    cbv+09
+DM       73.8114                  8    bkk+16
+F0       3.6703897382             2    hlk+04
+PEPOCH   49289.0                       hlk+04
+F1       -1.443051E-13            15   hlk+04
+PX       0.37                     4    cbv+09
+ASSOC    GRS:[saa+23]
+@
+PSRJ     J0147+5922 
+RAJ      01:47:44.6434            1    dgb+19
+DECJ     +59:22:03.284            1    dgb+19
+PMRA     -6.39                    9    dgb+19
+PMDEC    3.80                     8    dgb+19
+DM       40.111                   3    hlk+04
+F0       5.093688844679           4    ywml10
+PEPOCH   54011                         ywml10
+F1       -6.6619E-15              2    ywml10
+PX       0.47                     7    dgb+19
+@
+PSRJ     J0151-0635 
+RAJ      01:51:22.7179            2    dgb+19
+DECJ     -06:35:02.987            2    dgb+19
+PMRA     10.70                    10   dgb+19
+PMDEC    -5.38                    7    dgb+19
+DM       25.49                    3    kjk+24
+F0       0.682750190448           3    hlk+04
+PEPOCH   49347.0                       hlk+04
+F1       -2.06313E-16             19   hlk+04
+PX       0.23                     9    dgb+19
+@
+PSRJ     J0152-1637 
+RAJ      01:52:10.8539            1    dgb+19
+DECJ     -16:37:53.641            2    dgb+19
+PMRA     0.8                      2    dgb+19
+PMDEC    -31.3                    4    dgb+19
+DM       11.92577                 4    srb+15
+F0       1.2008526831899          18   hlk+04
+PEPOCH   48227.0                       hlk+04
+F1       -1.873510E-15            8    hlk+04
+PX       0.5                      2    dgb+19
+@
+PSRJ     J0157+6212 
+RAJ      01:57:49.9434            1    dgb+19
+DECJ     +62:12:26.648            1    dgb+19
+PMRA     1.57                     6    dgb+19
+PMDEC    44.80                    4    dgb+19
+DM       30.21                    3    hlk+04
+F0       0.425216180759           11   hlk+04
+PEPOCH   49709.0                       hlk+04
+F1       -3.415937E-14            9    hlk+04
+PX       0.56                     3    dgb+19
+@
+PSRJ     J0212+5321                    pbhg23 
+RAJ      02:12:10.47274                pbhg23
+DECJ     53:21:38.8110                 pbhg23
+PMRA     -2.63                    3    pbhg23
+PMDEC    2.04                     3    pbhg23
+DM       25.7                          pbhg23
+PX       1.16                     3    pbhg23
+ASSOC    GRS:3FGL_J0212.5+5320[pbhg23]
+@
+PSRJ     J0218+4232                    nbf+95 
+RAJ      02:18:06.358569          4    dyc+14
+DECJ     +42:32:17.37515          8    dyc+14
+PMRA     5.35                     5    dyc+14
+PMDEC    -3.74                    12   dyc+14
+DM       61.252                   5    hlk+04
+PEPOCH   55000                         dcl+16
+PX       0.16                     9    dyc+14
+ASSOC    GRS:4FGL_J0218.1+4232[aab+22]
+@
+PSRJ     J0323+3944 
+RAJ      03:23:26.6619            1    dgb+19
+DECJ     +39:44:52.403            1    dgb+19
+PMRA     26.50                    5    dgb+19
+PMDEC    -30.77                   2    dgb+19
+DM       26.1898                  10   bkk+16
+F0       0.3298074763345          10   hlk+04
+PEPOCH   49290.0                       hlk+04
+F1       -6.9138E-17              7    hlk+04
+PX       1.05                     4    dgb+19
+@
+PSRJ     J0332+5434 
+RAJ      03:32:59.4096            1    dgb+19
+DECJ     +54:34:43.329            1    dgb+19
+PMRA     16.97                    3    dgb+19
+PMDEC    -10.37                   5    dgb+19
+DM       26.76410                 10   hsh+12
+F0       1.399541538720           6    hlk+04
+PEPOCH   46473.0                       hlk+04
+F1       -4.011970E-15            14   hlk+04
+PX       0.59                     2    dgb+19
+@
+PSRJ     J0335+4555 
+RAJ      03:35:16.6416            1    dgb+19
+DECJ     +45:55:53.452            1    dgb+19
+PMRA     -3.66                    5    dgb+19
+PMDEC    -0.08                    12   dgb+19
+DM       47.1457                  3    bkk+16
+F0       3.7147027882896          17   hlk+04
+PEPOCH   49912.0                       hlk+04
+F1       -1.01429E-16             13   hlk+04
+PX       0.41                     2    dgb+19
+@
+PSRJ     J0337+1715                    rsa+14 
+RAJ      03:37:43.82589           13    rsa+14
+DECJ     +17:15:14.828            2    rsa+14
+PMRA     4.8                      5    jkc+18
+PMDEC    -4.4                     5    jkc+18
+DM       21.3162                  3    rsa+14
+F0       365.953363096            11   rsa+14
+PEPOCH   55920.0                       rsa+14
+F1       -2.3658E-15              12   rsa+14
+PX       0.7                      3    jkc+18
+ASSOC    OPT:[rsa+14],XRS:[ska+16]
+@
+PSRJ     J0340+4130                    wmg+22 
+RAJ      03:40:23.288229          6    bbc+24
+DECJ     +41:30:45.2892           1    bbc+24
+PMRA     -0.77                    5    bbc+24
+PMDEC    -3.10                    10   bbc+24
+DM       49.57583                 3    bbc+24
+F0       303.0909794113198        15   abb+18
+PEPOCH   56675.0                       abb+18
+F1       -6.4737E-16              11   abb+18
+PX       0.7                      4    abb+18
+ASSOC    GRS:4FGL_J0340.3+4130[aab+22],GRS:3FGL_J0340.3+4130[bbc+24]
+@
+PSRJ     J0357+5236 
+RAJ      03:57:44.8403            2    dgb+19
+DECJ     +52:36:57.493            1    dgb+19
+PMRA     13.88                    9    dgb+19
+PMDEC    -10.61                   8    dgb+19
+DM       103.706                  4    hlk+04
+F0       5.075366707885           7    hlk+04
+PEPOCH   49912.0                       hlk+04
+F1       -1.227674E-14            6    hlk+04
+PX       0.28                     5    dgb+19
+@
+PSRJ     J0358+5413 
+RAJ      03:58:53.7238            2    lwy+16
+DECJ     +54:13:13.784            3    lwy+16
+PMRA     9.3                      5    lwy+16
+PMDEC    8.3                      8    lwy+16
+DM       57.1420                  3    js06 
+F0       6.3945110925             3    lwy+16
+PEPOCH   54096                         lwy+16
+F1       -1.79709E-13             2    lwy+16
+PX       0.91                     16   ccv+04
+ASSOC    XRS:PWN[mvk+06]
+@
+PSRJ     J0406+6138 
+RAJ      04:06:30.0806            2    dgb+19
+DECJ     +61:38:41.408            1    dgb+19
+PMRA     12.40                    10   dgb+19
+PMDEC    22.74                    8    dgb+19
+DM       65.405                   4    bkk+16
+F0       1.681870311647           2    ywml10
+PEPOCH   53784                         ywml10
+F1       -1.576474E-14            8    ywml10
+PX       0.22                     5    dgb+19
+@
+PSRJ     J0437-4715                    jlh+93 
+RAJ      04:37:15.9284039         2    rbs+24
+DECJ     -47:15:09.303707         2    rbs+24
+PMRA     121.4429                 5    rbs+24
+PMDEC    -71.4715                 5    rbs+24
+DM       2.64539                  3    rbs+24
+F0       173.6879456649435        2    rbs+24
+PEPOCH   55486                         rbs+24
+F1       -1.7283626E-15           13   rbs+24
+PX       6.43                     4    rbs+24
+ASSOC    GRS:4FGL_J0437.2-4715[aab+22],OPT:[bbm+95]
+@
+PSRJ     J0452-1759 
+RAJ      04:52:34.1057            1    cbv+09
+DECJ     -17:59:23.371            2    cbv+09
+PMRA     11.5                     9    jbv+19
+PMDEC    6                        2    jbv+19
+DM       39.903                   3    hlk+04
+F0       1.821695294426           7    hlk+04
+PEPOCH   49289.0                       hlk+04
+F1       -1.909211E-14            5    hlk+04
+PX       0.6                      14   cbv+09
+@
+PSRJ     J0454+5543 
+RAJ      04:54:07.7506            1    cbv+09
+DECJ     +55:43:41.437            2    cbv+09
+PMRA     53.34                    6    cbv+09
+PMDEC    -17.56                   14   cbv+09
+DM       14.59002                 15   bkk+16
+F0       2.93487997706            8    hlk+04
+PEPOCH   49910.0                       hlk+04
+F1       -2.04336E-14             6    hlk+04
+PX       0.84                     5    cbv+09
+@
+PSRJ     J0514-4002A                   fgri04 
+RAJ      05:14:06.69271           20    rfgr19
+DECJ     -40:02:48.8930           19    rfgr19
+PMRA     2.15                     3    vb21 
+PMDEC    -0.65                    3    vb21 
+DM       52.1402                  4    rfgr19
+F0       200.37770740535          10   rfgr19
+PEPOCH   58030                         rfgr19
+F1       -2.8E-17                 5    rfgr19
+PX       0.088                    11   vb21 
+ASSOC    GC:NGC1851[fgri04]
+@
+PSRJ     J0514-4002B                   rfg+22 
+RAJ      05:14:06.73              8    rfg+22
+DECJ     -40:02:47.9              6    rfg+22
+PMRA     2.15                     3    vb21 
+PMDEC    -0.65                    3    vb21 
+DM       52.076                   3    rfg+22
+PX       0.088                    11   vb21 
+ASSOC    GC:NGC1851[rfg+22]
+@
+PSRJ     J0514-4002C                   rfg+22 
+RAJ      05:14:06.69              4    rfg+22
+DECJ     -40:02:49.4              3    rfg+22
+PMRA     2.15                     3    vb21 
+PMDEC    -0.65                    3    vb21 
+DM       52.053                   5    rfg+22
+PX       0.088                    11   vb21 
+ASSOC    GC:NGC1851[rfg+22]
+@
+PSRJ     J0514-4002D                   rfg+22 
+RAJ      05:14:06.73              5    rfg+22
+DECJ     -40:02:48.2              5    rfg+22
+PMRA     2.15                     3    vb21 
+PMDEC    -0.65                    3    vb21 
+DM       52.219                   5    rfg+22
+PX       0.088                    11   vb21 
+ASSOC    GC:NGC1851[rfg+22]
+@
+PSRJ     J0514-4002E                   rfg+22 
+RAJ      05:28:14.73709           17    bdf+24
+DECJ     -40:02:48.0556           14    bdf+24
+PMRA     2.15                     3    vb21 
+PMDEC    -0.65                    3    vb21 
+DM       51.9306                  6    bdf+24
+F0       178.7007498973           9    bdf+24
+PEPOCH   59400                         bdf+24
+F1       7.3E-26                  22   bdf+24
+PX       0.088                    11   vb21 
+ASSOC    GC:NGC1851[rfg+22]
+@
+PSRJ     J0514-4002F                   rfg+22 
+RAJ      05:14:06.7               1    rfg+22
+DECJ     -40:02:48.5              8    rfg+22
+PMRA     2.15                     3    vb21 
+PMDEC    -0.65                    3    vb21 
+DM       51.620                   9    rfg+22
+PX       0.088                    11   vb21 
+ASSOC    GC:NGC1851[rfg+22]
+@
+PSRJ     J0514-4002G                   rfg+22 
+RAJ      05:14:06.63              5    rfg+22
+DECJ     -40:02:48.1              4    rfg+22
+PMRA     2.15                     3    vb21 
+PMDEC    -0.65                    3    vb21 
+DM       50.959                   3    rfg+22
+PX       0.088                    11   vb21 
+ASSOC    GC:NGC1851[rfg+22]
+@
+PSRJ     J0514-4002H                   rfg+22 
+RAJ      05:14:06.6               1    rfg+22
+DECJ     -40:02:48                1    rfg+22
+PMRA     2.15                     3    vb21 
+PMDEC    -0.65                    3    vb21 
+DM       52.226                   6    rfg+22
+PX       0.088                    11   vb21 
+ASSOC    GC:NGC1851[rfg+22]
+@
+PSRJ     J0514-4002I                   rfg+22 
+RAJ      05:14:06.75              7    rfg+22
+DECJ     -40:02:48.2              6    rfg+22
+PMRA     2.15                     3    vb21 
+PMDEC    -0.65                    3    vb21 
+DM       52.58                    3    rfg+22
+PX       0.088                    11   vb21 
+ASSOC    GC:NGC1851[rfg+22]
+@
+PSRJ     J0514-4002J                   rfg+22 
+RAJ      05:14:06.7               2    rfg+22
+DECJ     -40:02:48                2    rfg+22
+PMRA     2.15                     3    vb21 
+PMDEC    -0.65                    3    vb21 
+DM       52.017                   7    rfg+22
+PX       0.088                    11   vb21 
+ASSOC    GC:NGC1851[rfg+22]
+@
+PSRJ     J0514-4002K                   rfg+22 
+RAJ      05:14:06.8               2    rfg+22
+DECJ     -40:02:48                2    rfg+22
+PMRA     2.15                     3    vb21 
+PMDEC    -0.65                    3    vb21 
+DM       51.928                   2    rfg+22
+PX       0.088                    11   vb21 
+ASSOC    GC:NGC1851[rfg+22]
+@
+PSRJ     J0514-4002L                   rfg+22 
+RAJ      05:14:06.8               1    rfg+22
+DECJ     -40:02:48.0              8    rfg+22
+PMRA     2.15                     3    vb21 
+PMDEC    -0.65                    3    vb21 
+DM       51.245                   3    rfg+22
+PX       0.088                    11   vb21 
+ASSOC    GC:NGC1851[rfg+22]
+@
+PSRJ     J0514-4002M                   rfg+22 
+RAJ      05:14:06.8               25    rfg+22
+DECJ     -40:02:48                28    rfg+22
+PMRA     2.15                     3    vb21 
+PMDEC    -0.65                    3    vb21 
+DM       51.678                   14   rfg+22
+PX       0.088                    11   vb21 
+ASSOC    GC:NGC1851[rfg+22]
+@
+PSRJ     J0514-4002N                   rfg+22 
+RAJ      05:14:06.7               1    rfg+22
+DECJ     -40:02:47                1    rfg+22
+PMRA     2.15                     3    vb21 
+PMDEC    -0.65                    3    vb21 
+DM       51.068                   4    rfg+22
+PX       0.088                    11   vb21 
+ASSOC    GC:NGC1851[rfg+22]
+@
+PSRJ     J0534+2200 
+RAJ      05:34:31.93357           7    lvk+23
+DECJ     22:00:52.1927            10    lvk+23
+PMRA     -11.34                   6    lvk+23
+PMDEC    2.65                     14   lvk+23
+DM       56.7712                  3    bkk+16
+F0       29.9469230               10   ljg+15
+PEPOCH   48442.5                       ljg+15
+F1       -3.77535E-10             2    ljg+15
+PX       0.53                     6    lvk+23
+ASSOC    GRS:4FGL_J0534.5+2200[aab+22],SNR:Crab[ccl+69],PWN:Crab[ccl+69],GRS:HESS_J0534+220[aab+06b]
+@
+PSRJ     J0538+2817                    fcwa95 
+RAJ      05:38:25.0572            1    cbv+09
+DECJ     +28:17:09.161            2    cbv+09
+PMRA     -23.57                   10   cbv+09
+PMDEC    52.87                    10   cbv+09
+DM       39.5700                  10   lwf+04
+F0       6.985276348019           5    klh+03
+PEPOCH   51086.0                       klh+03
+F1       -1.7904753E-13           6    klh+03
+PX       0.72                     12   cbv+09
+ASSOC    SNR:S147[acj+96]
+@
+PSRJ     J0601-0527 
+RAJ      06:01:58.9752            2    dgb+19
+DECJ     -05:27:50.871            4    dgb+19
+PMRA     -7.36                    7    dgb+19
+PMDEC    -15.24                   9    dgb+19
+DM       80.538                   5    hlk+04
+F0       2.525449143310           3    hlk+04
+PEPOCH   49379.0                       hlk+04
+F1       -8.30464E-15             3    hlk+04
+PX       0.48                     4    dgb+19
+@
+PSRJ     J0610-2100                    bjd+06 
+RAJ      06:10:13.596735          7    vbc+22
+DECJ     -21:00:27.89913          11    vbc+22
+PMRA     9.11                     3    vbc+22
+PMDEC    16.45                    3    vbc+22
+DM       60.6722                  11   vbc+22
+F0       258.978475098116         6    vbc+22
+PEPOCH   55699                         vbc+22
+F1       -8.26744E-16             7    vbc+22
+PX       0.72                     11   dds+23
+ASSOC    GRS:4FGL_J0610.2-2100[aab+22],OPT:[pmd+12]
+@
+PSRJ     J0613-0200                    lnl+95 
+RAJ      06:13:43.975688          1    abb+23
+DECJ     -02:00:47.22541          4    abb+23
+PMRA     1.837                    2    abb+23
+PMDEC    -10.359                  6    abb+23
+DM       38.78188                 11   xjx+25
+F0       326.6005620234831        4    abb+23
+PEPOCH   55000                         abb+23
+F1       -1.023017E-15            8    abb+23
+PX       1.00                     5    abb+23
+ASSOC    GRS:4FGL_J0613.7-0201[aab+22]
+@
+PSRJ     J0614+2229 
+RAJ      06:14:17.0058            1    dgb+19
+DECJ     +22:29:56.848            1    dgb+19
+PMRA     -0.24                    4    dgb+19
+PMDEC    -1.25                    4    dgb+19
+DM       96.91                    4    pkj+13
+F0       2.9854313983             14   hlk+04
+PEPOCH   49674.0                       hlk+04
+F1       -5.29861E-13             10   hlk+04
+PX       0.28                     3    dgb+19
+@
+PSRJ     J0614-3329                    rrc+11 
+RAJ      06:14:10.34823           2    cpb+23
+DECJ     -33:29:54.1312           2    cpb+23
+PMRA     0.58                     9    gsl+16
+PMDEC    -1.92                    12   gsl+16
+DM       37.05245                 14   sbm+22
+F0       317.594454701573         4    cpb+23
+PEPOCH   59039                         cpb+23
+F1       -1.7570E-15              4    cpb+23
+PX       1.5                      4    sbf+24
+ASSOC    GRS:4FGL_J0614.1-3329[aab+22]
+@
+PSRJ     J0621+1002                    cnst96 
+RAJ      06:21:22.11436           3    dcl+16
+DECJ     +10:02:38.7352           15    dcl+16
+PMRA     3.27                     9    dds+23
+PMDEC    -1.1                     3    dds+23
+DM       36.5619                  3    xjx+25
+PEPOCH   55000                         dcl+16
+PX       0.74                     14   dds+23
+@
+PSRJ     J0629+2415 
+RAJ      06:29:05.7273            1    dgb+19
+DECJ     +24:15:41.546            1    dgb+19
+PMRA     3.56                     12   dgb+19
+PMDEC    -4.68                    8    dgb+19
+DM       84.176                   5    bkk+16
+F0       2.098095022707           15   hlk+04
+PEPOCH   49438.0                       hlk+04
+F1       -8.78519E-15             12   hlk+04
+PX       0.32                     5    dgb+19
+@
+PSRJ     J0630-2834 
+RAJ      06:30:49.404393          43    dtbr09
+DECJ     -28:34:42.77881          37    dtbr09
+PMRA     -46.3                    10   dtbr09
+PMDEC    21.3                     6    dtbr09
+DM       34.4250                  10   srb+15
+F0       0.803583001146           4    kjk+24
+PEPOCH   59400                         kjk+24
+F1       -4.59962E-15             13   hlk+04
+PX       3.0                      5    dtbr09
+ASSOC    XRS:RX_J0630.8-2834[bjk+05]
+@
+PSRJ     J0633+1746                    hh92 
+RAJ      06:33:54.1530            28    clm+98
+DECJ     +17:46:12.909            40    clm+98
+PMRA     138                      4    cbmt96
+PMDEC    97                       4    cbmt96
+DM       2.89                     2    mmtl15
+F0       4.21763962354            4    jh05 
+PEPOCH   50497.72                      jh05 
+F1       -1.951552E-13            9    jh05 
+PX       6.4                      18   cbmt96
+ASSOC    GRS:4FGL_J0633.9+1746[aab+22],XRS:1E0630+178
+@
+PSRJ     J0636+5128                    slr+14 
+RAJ      06:36:04.84705           3    flm+23
+DECJ     +51:28:59.9658           6    flm+23
+PMRA     1.1                      4    flm+23
+PMDEC    -4.4                     7    flm+23
+DM       11.10857                 6    xjx+25
+F0       348.559226341740         4    saa+23
+PEPOCH   56000                         saa+23
+F1       -4.19033E-16             15   saa+23
+PX       1.4                      3    aab+21a
+ASSOC    XRS:[ska+16],GRS:[sbc+19]
+@
+PSRJ     J0636-3044                    mbc+19 
+RAJ      06:37:09                      mbc+19
+DECJ     -30:50:42                     mbc+19
+DM       15.4589                  4    sbm+22
+PEPOCH   55738                         mbc+19
+PX       4.3                      7    sbf+24
+@
+PSRJ     J0645+5158                    slr+14 
+RAJ      06:45:59.082669          3    aks+26
+DECJ     51:58:14.88593           5    aks+26
+PMRA     1.516                    11   aks+26
+PMDEC    -7.465                   17   aks+26
+DM       18.25136                 12   xjx+25
+F0       112.94972319066427       13   aab+21a
+PEPOCH   56809.0                       aab+21a
+F1       -6.2782E-17              5    aab+21a
+PX       0.82                     17   aab+21a
+ASSOC    XRS:[ska+16]
+@
+PSRJ     J0659+1414 
+RAJ      06:59:48.196             3    jbv+19
+DECJ     +14:14:19.4              3    jbv+19
+PMRA     44.1                     7    btgg03
+PMDEC    -2.4                     3    btgg03
+DM       13.95                    3    kjk+24
+F0       2.59788422918            2    jbv+19
+PEPOCH   57600                         jbv+19
+F1       -3.707985E-13            8    jbv+19
+PX       3.5                      4    btgg03
+ASSOC    GRS:4FGL_J0659.7+1416[aab+22],SNR:Monogem_Ring[tbb+03]
+@
+PSRJ     J0720-3125                    hmb+97 
+RAJ      07:20:24.9620            9    kva07
+DECJ     -31:25:50.083            11    kva07
+PMRA     -93.9                    12   kva07
+PMDEC    52.8                     13   kva07
+PEPOCH   53010.26                      kv05 
+PX       2.8                      9    kva07
+ASSOC    XRS:RX_J0720.4-3125,OPT:[kva07]
+@
+PSRJ     J0729-1836 
+RAJ      07:29:32.3369            1    dgb+19
+DECJ     -18:36:42.244            2    dgb+19
+PMRA     -13.06                   11   dgb+19
+PMDEC    13.3                     5    dgb+19
+DM       61.225                   3    kjk+24
+F0       1.96010709456            9    kjk+24
+PEPOCH   59400                         kjk+24
+F1       -7.28382E-14             7    hlk+04
+PX       0.50                     9    dgb+19
+@
+PSRJ     J0737-3039A                   bdp+03 
+RAJ      07:37:51.248419          26    dbt09
+DECJ     -30:39:40.71431          10    dbt09
+PMRA     -3.8                     7    dbt09
+PMDEC    2.1                      3    dbt09
+DM       48.916                   2    sbm+22
+F0       44.054069392744          2    ksm+06
+PEPOCH   53156.0                       ksm+06
+F1       -3.41560E-15             10   ksm+06
+PX       0.87                     14   dbt09
+@
+PSRJ     J0737-3039B                   lbk+04 
+RAJ      07:37:51.248419          26    dbt09
+DECJ     -30:39:40.71431          10    dbt09
+PMRA     -3.8                     7    dbt09
+PMDEC    2.1                      3    dbt09
+DM       48.920                   5    ksm+06
+F0       0.360560355060           10   ksm+06
+PEPOCH   53156.0                       ksm+06
+F1       -1.160E-16               10   ksm+06
+PX       0.87                     14   dbt09
+@
+PSRJ     J0740+6620                    slr+14 
+DM       14.961790                10   cfr+20
+F0       346.5319964932129        6    cfr+20
+PEPOCH   57551                         cfr+20
+F1       -1.46389E-15             2    cfr+20
+PX       0.5                      3    cfr+20
+ASSOC    GRS:4FGL_J0741.0+6618[aab+22]
+@
+PSRJ     J0751+1807                    lzc95 
+RAJ      07:51:09.155329          6    abb+23
+DECJ     +18:07:38.4858           5    abb+23
+PMRA     -2.700                   10   abb+23
+PMDEC    -13.27                   7    abb+23
+DM       30.24106                 4    xjx+25
+F0       287.4578539951060        10   abb+23
+PEPOCH   55000                         abb+23
+F1       -6.43455E-16             6    abb+23
+PX       0.85                     4    abb+23
+ASSOC    GRS:4FGL_J0751.2+1808[aab+22]
+@
+PSRJ     J0814+7429 
+RAJ      08:14:59.50              2    hlk+04
+DECJ     74:29:05.70              11    hlk+04
+PMRA     24.02                    9    bbgt02
+PMDEC    -44.0                    4    bbgt02
+DM       5.7507                   5    bkk+16
+F0       0.7738491923691          13   hlk+04
+PEPOCH   49162.0                       hlk+04
+F1       -1.00674E-16             8    hlk+04
+PX       2.31                     4    bbgt02
+@
+PSRJ     J0820-1350 
+RAJ      08:20:26.3817            1    cbv+09
+DECJ     -13:50:55.859            2    cbv+09
+PMRA     21.64                    9    cbv+09
+PMDEC    -39.44                   5    cbv+09
+DM       40.938                   3    hlk+04
+F0       0.8076699283629          5    hlk+04
+PEPOCH   48904.0                       hlk+04
+F1       -1.373272E-15            4    hlk+04
+PX       0.51                     4    cbv+09
+@
+PSRJ     J0823+0159 
+RAJ      08:23:09.7651            1    dgb+19
+DECJ     +01:59:12.469            1    dgb+19
+PMRA     -4.0                     2    dgb+19
+PMDEC    0.1                      3    dgb+19
+DM       23.727                   6    hlk+04
+F0       1.1562393852218          11   hlk+04
+PEPOCH   49281.0                       hlk+04
+F1       -1.39772E-16             8    hlk+04
+PX       0.40                     10   dgb+19
+@
+PSRJ     J0826+2637 
+RAJ      08:26:51.5068            1    dgb+19
+DECJ     +26:37:21.297            1    dgb+19
+PMRA     63.000                   10   dgb+19
+PMDEC    -96.75                   7    dgb+19
+DM       19.47633                 18   bkk+16
+F0       1.88444396743            9    hlk+04
+PEPOCH   46450.0                       hlk+04
+F1       -6.0700E-15              3    hlk+04
+PX       2.010                    10   dgb+19
+@
+PSRJ     J0835-4510 
+RAJ      08:35:20.61149           2    dlrm03
+DECJ     -45:10:34.8751           3    dlrm03
+PMRA     -49.68                   6    dlrm03
+PMDEC    29.90                    10   dlrm03
+DM       67.771                   9    sjd+21
+F0       11.1946499395            5    dml02
+PEPOCH   51559.319                     dml02
+F1       -1.5666E-11              2    dml02
+PX       3.5                      2    dlrm03
+ASSOC    GRS:4FGL_J0835.3-4510[aab+22],SNR:Vela,GRS:HESS_J0835-455[aab+06c]
+@
+PSRJ     J0837-2454                    bbj+11 
+RAJ      08:37:57.748             2    hpd+24
+DECJ     -24:54:29.7              1    hpd+24
+PMRA     1.2                      6    hpd+24
+PMDEC    -3.1                     15   hpd+24
+DM       143.10                   10   pbh+21
+F0       1.588788773              2    hpd+24
+PEPOCH   55588.628331                  hpd+24
+F1       -8.80136E-13             5    hpd+24
+PX       0.6                      3    hpd+24
+@
+PSRJ     J0838-2827                    tcb+24 
+RAJ      08:38:50.41814           1    tcb+24
+DECJ     -28:27:56.9729           3    tcb+24
+PMRA     1.5                      3    tcb+24
+PMDEC    -12.3                    3    tcb+24
+DM       80.656                        tcb+24
+F0       276.59755044807          9    tcb+24
+PEPOCH   57388                         tcb+24
+F1       -7.980E-16               10   tcb+24
+PX       0.4                      4    tcb+24
+ASSOC    GRS:4FGL_J0838.7-2827[tcb+24]
+@
+PSRJ     J0900-3144                    bjd+06 
+RAJ      09:00:43.953105          8    abb+23
+DECJ     -31:44:30.8950           1    abb+23
+PMRA     -1.03                    2    abb+23
+PMDEC    1.99                     2    abb+23
+DM       75.6866                  3    cae+25
+F0       90.0118419193540         10   abb+23
+PEPOCH   55000                         abb+23
+F1       -3.96012E-16             7    abb+23
+PX       0.8                      5    dcl+16
+@
+PSRJ     J0922+0638 
+RAJ      09:22:14.022             4    hlk+04
+DECJ     06:38:23.30              17    hlk+04
+PMRA     18.8                     9    bfg+03
+PMDEC    86.4                     7    bfg+03
+DM       27.2986                  5    srb+15
+F0       2.322167512743           7    kjk+24
+PEPOCH   59400                         kjk+24
+F1       -7.3965E-14              4    kjk+24
+PX       0.83                     13   ccl+01
+ASSOC    GRS:4FGL_J0922.3+0644[aab+22],XRS:[pb15]
+@
+PSRJ     J0931-1902                    abb+15 
+DM       41.4900                  5    sbm+22
+F0       215.6088104676294        9    aab+21a
+PEPOCH   57136.0                       aab+21a
+F1       -1.6868E-16              6    aab+21a
+PX       0.7                      7    aab+21a
+ASSOC    GRS:4FGL_J0931.2-1906[aab+22]
+@
+PSRJ     J0953+0755 
+RAJ      09:53:09.3097            19    hlk+04
+DECJ     07:55:35.75              8    hlk+04
+PMRA     -2.09                    8    bbgt02
+PMDEC    29.46                    7    bbgt02
+DM       2.96927                  8    srb+15
+F0       3.951547269235           5    kjk+24
+PEPOCH   59400                         kjk+24
+F1       -3.58762E-15             4    hlk+04
+PX       3.82                     7    bbgt02
+@
+PSRJ     J0955-3947                    tcb+24 
+RAJ      09:55:27.808690          6    tcb+24
+DECJ     -39:47:52.2931           1    tcb+24
+PMRA     -9.00                    10   tcb+24
+PMDEC    6.10                     10   tcb+24
+DM       130.711                       tcb+24
+F0       494.38228117783          3    tcb+24
+PEPOCH   57388                         tcb+24
+F1       -9.3203E-15              2    tcb+24
+PX       0.27                     13   tcb+24
+ASSOC    GRS:4FGL_J0955.3-3949[tcb+24]
+@
+PSRJ     J1012+5307                    nll+95 
+RAJ      10:12:33.437537          2    abb+23
+DECJ     53:07:02.18562           2    aks+26
+PMRA     2.624                    3    abb+23
+PMDEC    -25.487                  4    abb+23
+DM       9.02113                  5    xjx+25
+F0       190.2678344415654        2    abb+23
+PEPOCH   55000                         abb+23
+F1       -6.20041E-16             2    abb+23
+PX       1.17                     2    ddf+20
+ASSOC    OPT:[cgk98]
+@
+PSRJ     J1012-4235                    ckr+15 
+RAJ      10:12:12.9388541         46    gfw+24
+DECJ     -42:35:53.403185         58    gfw+24
+PMRA     -4.09                    5    gfw+24
+PMDEC    5.15                     6    gfw+24
+DM       71.65084                 8    gfw+24
+F0       322.461932664884         3    gfw+24
+PEPOCH   59111.238529                  gfw+24
+F1       -6.8062E-16              8    gfw+24
+PX       0.8                      5    gfw+24
+ASSOC    GRS:4FGL_J1012.1-4235[aab+22]
+@
+PSRJ     J1017-7156                    kjb+12 
+DM       94.21473                 10   sbm+22
+F0       427.6219050534547        8    rsc+21
+PEPOCH   56813                         rsc+21
+F1       -4.04830E-16             10   rsc+21
+PX       0.6                      6    rsc+21
+@
+PSRJ     J1022+1001                    cnst96 
+DM       10.2550                  8    sbm+22
+F0       60.7794479478993         2    rsc+21
+PEPOCH   55636                         rsc+21
+F1       -1.600940E-16            10   abb+23
+PX       1.16                     8    abb+23
+@
+PSRJ     J1023+0038                    asr+09 
+RAJ      10:23:47.68720           3    dab+12
+DECJ     +00:38:40.8455           5    dab+12
+PMRA     4.76                     3    dab+12
+PMDEC    -17.34                   4    dab+12
+DM       14.325                   10   asr+09
+F0       592.42145906986          10   akh+13
+PEPOCH   54906                         akh+13
+F1       -2.432E-15               3    akh+13
+PX       0.73                     3    dab+12
+ASSOC    OPT:AY_Sex[asr+09],XRS:[akb+10]
+@
+PSRJ     J1024-0719                    bjb+97 
+RAJ      10:24:38.675394          3    abb+23
+DECJ     -07:19:19.43377          8    abb+23
+PMRA     -35.277                  5    abb+23
+PMDEC    -48.230                  10   abb+23
+DM       6.48699                  6    xjx+25
+F0       193.7156834116254        7    rsc+21
+PEPOCH   55614                         rsc+21
+F1       -6.96131E-16             7    rsc+21
+PX       1.01                     4    abb+23
+ASSOC    GRS:4FGL_J1024.5-0719[aab+22],OPT:2MASS_10243869-0719190[kkn+16]
+@
+PSRJ     J1036-4353                    cbb+23 
+RAJ      10:36:30.21513           1    gvb+23
+DECJ     -43:53:08.7252           2    gvb+23
+PMRA     -11.6                    3    bnc+24
+PMDEC    2.9                      3    bnc+24
+DM       61.119                   3    bnc+24
+F0       595.1998208151           4    bnc+24
+PEPOCH   59646.78438                   bnc+24
+F1       -2.26E-15                3    bnc+24
+PX       0.4                      4    bnc+24
+@
+PSRJ     J1045-4509                    bhl+94 
+DM       58.1106                  6    sbm+22
+F0       133.7931495240541        7    rsc+21
+PEPOCH   55627                         rsc+21
+F1       -3.16197E-16             8    rsc+21
+PX       1.7                      7    rsc+21
+@
+PSRJ     J1125+7819                    slr+14 
+DM       12.027127                     aab+21a
+F0       238.004053174088         3    aab+21a
+PEPOCH   57277.0                       aab+21a
+F1       -3.9329E-16              17   aab+21a
+PX       -0.7                     35   aab+21a
+@
+PSRJ     J1125-6014                    fsk+04 
+DM       52.92972                 4    sbm+22
+F0       380.173093964712         2    rsc+21
+PEPOCH   55976                         rsc+21
+F1       -5.39294E-16             18   rsc+21
+PX       0.6                      3    rsc+21
+ASSOC    GRS:4FGL_J1126.4-6011[aab+22]
+@
+PSRJ     J1136+1551 
+RAJ      11:36:03.1198            1    dgb+19
+DECJ     +15:51:14.183            1    dgb+19
+PMRA     -73.77                   2    dgb+19
+PMDEC    366.58                   6    dgb+19
+DM       4.8407                   4    bkk+16
+F0       0.8418094604365          9    kjk+24
+PEPOCH   59400                         kjk+24
+F1       -2.645977E-15            6    hlk+04
+PX       2.69                     2    dgb+19
+ASSOC    XRS:[kpg06a]
+@
+PSRJ     J1216-6410                    fsk+04 
+RAJ      12:16:07.321166          14    cae+25
+DECJ     -64:10:09.16646          10    cae+25
+PMRA     -7.87                    8    cae+25
+PMDEC    2.57                     8    cae+25
+DM       47.39301                 15   cae+25
+F0       282.535701428469         7    cae+25
+PEPOCH   59143                         cae+25
+F1       -1.276E-16               4    cae+25
+PX       1.1                      5    cae+25
+@
+PSRJ     J1227-4853                    rrb+15 
+RAJ      12:27:58.724             1    rrb+15
+DECJ     -48:53:42.741            3    rrb+15
+PMRA     -18.7                    2    jkc+18
+PMDEC    7.39                     11   jkc+18
+DM       43.4235                  7    rrb+15
+F0       592.987773605            4    rrb+15
+PEPOCH   56707.9764                    rrb+15
+F1       -3.9E-15                 4    rrb+15
+PX       0.62                     16   jkc+18
+ASSOC    GRS:4FGL_J1228.0-4853[aab+22],XRS:XSS_J12270-4859[rbr14]
+@
+PSRJ     J1231-1411                    rrc+11 
+RAJ      12:31:11.284205          14    ckr+26
+DECJ     -14:11:43.59624          36    ckr+26
+PMRA     -61.63                   4    ckr+26
+PMDEC    6.90                     9    ckr+26
+DM       8.0884                   4    sbm+22
+F0       271.453019265084         2    ckr+26
+PEPOCH   57494.619010                  ckr+26
+F1       -1.66710E-15             3    ckr+26
+PX       1.7                      3    ckr+26
+ASSOC    GRS:4FGL_J1231.1-1412[aab+22]
+@
+PSRJ     J1239+2453 
+RAJ      12:39:40.4614            12    hlk+04
+DECJ     24:53:49.29              2    hlk+04
+PMRA     -104.5                   11   bfg+03
+PMDEC    49.4                     14   bfg+03
+DM       9.2516                   6    bkk+16
+F0       0.7233539359980          5    hlk+04
+PEPOCH   46531.0                       hlk+04
+F1       -5.023367E-16            15   hlk+04
+PX       1.16                     8    bbgt02
+@
+PSRJ     J1257-1027 
+RAJ      12:57:04.7625            2    dgb+19
+DECJ     -10:27:05.551            2    dgb+19
+PMRA     -7.15                    12   dgb+19
+PMDEC    12.08                    11   dgb+19
+DM       29.634                   9    hlk+04
+F0       1.6199369334860          4    kjk+24
+PEPOCH   59400                         kjk+24
+F1       -9.51798E-16             16   hlk+04
+PX       0.13                     8    dgb+19
+@
+PSRJ     J1300+1240 
+RAJ      13:00:03.5767            1    kw03 
+DECJ     +12:40:56.4721           3    kw03 
+PMRA     45.50                    5    kw03 
+PMDEC    -84.70                   7    kw03 
+DM       10.16550                 3    kw03 
+PEPOCH   49750.0                       kw03 
+PX       1.41                     8    ysy+13
+ASSOC    XRS:[pkgw07]
+@
+PSRJ     J1302-6350 
+RAJ      13:02:47.638337          12    mds+18
+DECJ     -63:50:08.62859          8    mds+18
+PMRA     -7.01                    3    mds+18
+PMDEC    -0.53                    3    mds+18
+DM       146.730                  10   pkj+13
+F0       20.93692420              15   sjm14
+PEPOCH   50357                         sjm14
+F1       -9.989E-13               5    sjm14
+PX       0.38                     5    mds+18
+@
+PSRJ     J1312+1810A 
+RAJ      13:12:55.2                    har10a
+DECJ     +18:10:05                     har10a
+PMRA     -0.13                    3    vb21 
+PMDEC    -1.33                    3    vb21 
+DM       24.0                     15   kapw91
+PEPOCH   47060.7                       kapw91
+PX       0.067                    11   vb21 
+ASSOC    GC:M53(NGC5024)
+@
+PSRJ     J1312+1810B                   pqm+21 
+RAJ      13:12:54.7219            1    lpz+23
+DECJ     +18:10:03.231            3    lpz+23
+PMRA     -0.13                    3    vb21 
+PMDEC    -1.33                    3    vb21 
+DM       25.9600                  10   lpz+23
+F0       160.19831544487          2    lpz+23
+PEPOCH   59477.1528                    lpz+23
+F1       4.480E-16                10   lpz+23
+PX       0.067                    11   vb21 
+ASSOC    GC:M53(NGC5024)[pqm+21]
+@
+PSRJ     J1312+1810C                   pqm+21 
+RAJ      13:12:55.6624            3    lpz+23
+DECJ     +18:10:09.549            9    lpz+23
+PMRA     -0.13                    3    vb21 
+PMDEC    -1.33                    3    vb21 
+DM       26.194                   6    lpz+23
+F0       79.77612072867           4    lpz+23
+PEPOCH   59477.1528                    lpz+23
+F1       -3.35E-16                2    lpz+23
+PX       0.067                    11   vb21 
+ASSOC    GC:M53(NGC5024)[pqm+21]
+@
+PSRJ     J1312+1810D                   pqm+21 
+RAJ      13:12:55.6338            6    lpz+23
+DECJ     +18:09:55.05             2    lpz+23
+PMRA     -0.13                    3    vb21 
+PMDEC    -1.33                    3    vb21 
+DM       24.610                   10   lpz+23
+F0       164.7517730112           2    lpz+23
+PEPOCH   59477.1528                    lpz+23
+F1       -6.14E-16                7    lpz+23
+PX       0.067                    11   vb21 
+ASSOC    GC:M53(NGC5024)[pqm+21]
+@
+PSRJ     J1321+8323 
+RAJ      13:21:45.6315            7    dgb+19
+DECJ     +83:23:39.432            1    dgb+19
+PMRA     -52.66                   9    dgb+19
+PMDEC    32.45                    13   dgb+19
+DM       13.3162                  8    bkk+16
+F0       1.492453962361           5    hlk+04
+PEPOCH   48889.0                       hlk+04
+F1       -1.26139E-15             5    hlk+04
+PX       0.92                     9    dgb+19
+@
+PSRJ     J1326-4728A                   djk+20 
+RAJ      13:26:39.6699            2    djk+23
+DECJ     -47:30:11.641            3    djk+23
+PMRA     -3.25                    3    vb21 
+PMDEC    -6.75                    3    vb21 
+DM       100.2899                 7    djk+23
+F0       243.38088019784          7    djk+23
+PEPOCH   58447.77                      djk+23
+F1       -1.6220E-15              10   djk+23
+PX       0.193                    9    vb21 
+ASSOC    GC:OmegaCen(NGC5139)[djk+20]
+@
+PSRJ     J1326-4728B                   djk+20 
+RAJ      13:26:49.5688            3    djk+23
+DECJ     -47:29:24.889            4    djk+23
+PMRA     -3.25                    3    vb21 
+PMDEC    -6.75                    3    vb21 
+DM       100.2500                 10   djk+23
+F0       208.68683313306          7    djk+23
+PEPOCH   58768.0                       djk+23
+F1       2.366E-15                2    djk+23
+PX       0.193                    9    vb21 
+ASSOC    GC:OmegaCen(NGC5139)[djk+20],XRS:J132649.574-472924.18[djk+23]
+@
+PSRJ     J1326-4728C                   djk+20 
+RAJ      13:26:55.2219            6    djk+23
+DECJ     -47:30:11.753            9    djk+23
+PMRA     -3.25                    3    vb21 
+PMDEC    -6.75                    3    vb21 
+DM       100.684                  4    djk+20
+F0       145.60577018150          10   djk+23
+PEPOCH   58447.77                      djk+23
+F1       -2.08E-16                2    djk+23
+PX       0.193                    9    vb21 
+ASSOC    GC:OmegaCen(NGC5139)[djk+20],XRS:J132655.231-473011.63[djk+23]
+@
+PSRJ     J1326-4728D                   djk+20 
+RAJ      13:26:32.7130            2    djk+23
+DECJ     -47:28:40.053            3    djk+23
+PMRA     -3.25                    3    vb21 
+PMDEC    -6.75                    3    vb21 
+DM       96.518                   2    djk+23
+F0       218.39623714185          2    djk+23
+PEPOCH   58797.01                      djk+23
+F1       1.960E-15                2    djk+23
+PX       0.193                    9    vb21 
+ASSOC    GC:OmegaCen(NGC5139)[djk+20]
+@
+PSRJ     J1326-4728E                   djk+20 
+RAJ      13:26:42.67844           7    djk+23
+DECJ     -47:27:23.999            1    djk+23
+PMRA     -3.25                    3    vb21 
+PMDEC    -6.75                    3    vb21 
+DM       94.3690                  4    djk+23
+F0       237.65856646672          2    djk+23
+PEPOCH   58796.79                      djk+23
+F1       -9.194E-16               6    djk+23
+PX       0.193                    9    vb21 
+ASSOC    GC:OmegaCen(NGC5139)[djk+20],XRS:J132642.670-472723.56[djk+23]
+@
+PSRJ     J1327-0755                    blr+13 
+RAJ      13:27:57.58064           9    cae+25
+DECJ     -07:55:29.912            4    cae+25
+PMRA     -2.5                     12   cae+25
+PMDEC    8                        3    cae+25
+DM       27.91215                 6    blr+13
+F0       373.423698381884         5    cae+25
+PEPOCH   59292                         cae+25
+F1       -2.5167E-16              7    saa+23
+PX       0.7                      3    cae+25
+@
+PSRJ     J1342+2822A                   hrs+07 
+RAJ      13:42:13.79168           8    lzy+24
+DECJ     28:23:01.966             1    lzy+24
+PMRA     -0.15                    3    vb21 
+PMDEC    -2.67                    3    vb21 
+DM       26.4278                  8    lzy+24
+F0       392.967725418640         10   lzy+24
+PEPOCH   59194.14                      lzy+24
+F1       1.5704E-15               8    lzy+24
+PX       0.110                    10   vb21 
+ASSOC    GC:M3(NGC5272),GC:M3(NGC5272)[lzy+24],GC:M3[edc+25]
+@
+PSRJ     J1342+2822B                   hrs+07 
+RAJ      13:42:11.08686           2    lzy+24
+DECJ     28:22:40.0844            2    lzy+24
+PMRA     -0.15                    3    vb21 
+PMDEC    -2.67                    3    vb21 
+DM       26.1510                  4    lzy+24
+F0       418.5114725920           2    lzy+24
+PEPOCH   52770.00                      lzy+24
+F1       -3.2743E-15              3    lzy+24
+PX       0.110                    10   vb21 
+ASSOC    GC:M3(NGC5272),OPT:[cfi+19],GC:M3(NGC5272)[lzy+24],GC:M3[edc+25]
+@
+PSRJ     J1342+2822C                   hrs+07 
+RAJ      13:42:11.6                    har10a
+DECJ     +28:22:38                     har10a
+PMRA     -0.15                    3    vb21 
+PMDEC    -2.67                    3    vb21 
+DM       26.50                    10   hrs+07
+PEPOCH   52770.0                       hrs+07
+PX       0.110                    10   vb21 
+ASSOC    GC:M3(NGC5272)
+@
+PSRJ     J1342+2822D                   hrs+07 
+RAJ      13:42:11.35220           9    lzy+24
+DECJ     28:22:30.160             1    lzy+24
+PMRA     -0.15                    3    vb21 
+PMDEC    -2.67                    3    vb21 
+DM       26.3677                  3    lzy+24
+F0       183.72305205000          10   lzy+24
+PEPOCH   52770.00                      lzy+24
+F1       -9.47E-16                2    lzy+24
+PX       0.110                    10   vb21 
+ASSOC    GC:M3(NGC5272),GC:M3(NGC5272)[lzy+24],GC:M3[edc+25]
+@
+PSRJ     J1342+2822E                   pqm+21 
+RAJ      13:42:12.3908            4    lzy+24
+DECJ     28:23:16.131             6    lzy+24
+PMRA     -0.15                    3    vb21 
+PMDEC    -2.67                    3    vb21 
+DM       26.521                   7    lzy+24
+F0       182.7196423300           2    lzy+24
+PEPOCH   59203.93                      lzy+24
+F1       3.5E-17                  7    lzy+24
+PX       0.110                    10   vb21 
+ASSOC    GC:M3(NGC5272)[pqm+21],GC:M3(NGC5272)[lzy+24],GC:M3[edc+25]
+@
+PSRJ     J1342+2822F                   pqm+21 
+RAJ      13:42:12.37908           6    lzy+24
+DECJ     28:22:37.270             1    lzy+24
+PMRA     -0.15                    3    vb21 
+PMDEC    -2.67                    3    vb21 
+DM       26.436                   2    lzy+24
+F0       227.07633075643          2    lzy+24
+PEPOCH   59291.67                      lzy+24
+F1       -1.6100E-15              10   lzy+24
+PX       0.110                    10   vb21 
+ASSOC    GC:M3(NGC5272)[pqm+21],GC:M3(NGC5272)[lzy+24],GC:M3[edc+25]
+@
+PSRJ     J1400-1431                    rsm+13 
+DM       4.932258                 3    skm+17
+PEPOCH   56960.0                       skm+17
+PX       3.6                      11   skm+17
+ASSOC    GRS:4FGL_J1400.6-1432[aab+22],OPT:[skm+17],XRS:[skm+17]
+@
+PSRJ     J1417-4402                    crr+16 
+RAJ      14:17:30.60              9    scc+15
+DECJ     -44:02:57.4              9    scc+15
+PMRA     -4.70                    10   jkc+18
+PMDEC    -5.1                     9    jkc+18
+DM       55.00                    3    crr+16
+PEPOCH   57022                         crr+16
+PX       0.22                     8    jkc+18
+ASSOC    GRS:4FGL_J1417.6-4403[aab+22],XRS:[scc+15],OPT:[scc+15]
+@
+PSRJ     J1421-4409                    kbj+18 
+RAJ      14:21:20.96387           5    sfj+20
+DECJ     -44:09:04.553            1    sfj+20
+PMRA     -11.6                    4    sfj+20
+PMDEC    -7.9                     8    sfj+20
+DM       54.6403                  5    sbm+22
+PEPOCH   57775.4                       sfj+20
+PX       1.2                      4    sbf+24
+@
+PSRJ     J1431-4715                    btb+15 
+RAJ      14:31:44.6177            2    btb+15
+DECJ     -47:15:27.574            4    btb+15
+PMRA     -12.0                    4    jkc+18
+PMDEC    -14.5                    3    jkc+18
+DM       59.3473                  9    sbm+22
+PEPOCH   55756.1                       btb+15
+PX       0.64                     16   jkc+18
+ASSOC    GRS:4FGL_J1431.4-4711[aab+22]
+@
+PSRJ     J1446-4701                    kjb+12 
+DM       55.82787                 6    sbm+22
+F0       455.644016228211         3    rsc+21
+PEPOCH   56865                         rsc+21
+F1       -2.03614E-15             6    rsc+21
+PX       0.7                      2    sbf+24
+ASSOC    GRS:4FGL_J1446.6-4701[aab+22]
+@
+PSRJ     J1453+1902                    lmcs07 
+DM       14.0548                  3    xjx+25
+F0       172.642909924795         3    aab+21a
+PEPOCH   57206.0                       aab+21a
+F1       -3.4740E-16              12   aab+21a
+PX       -1.1                     9    aab+21a
+@
+PSRJ     J1455-3330                    lnl+95 
+RAJ      14:55:47.973129          2    pvc+26
+DECJ     -33:30:46.39040          6    pvc+26
+PMRA     7.846                    6    pvc+26
+PMDEC    -2.020                   10   pvc+26
+DM       13.56990                 10   pvc+26
+F0       125.20024512394019       7    pvc+26
+PEPOCH   56893                         pvc+26
+F1       -3.809561E-16            6    pvc+26
+PX       1.11                     6    pvc+26
+ASSOC    GRS:4FGL_J1455-3331[aab+22]
+@
+PSRJ     J1456-6843 
+RAJ      14:55:59.923             3    jbv+19
+DECJ     -68:43:39.50             2    jbv+19
+PMRA     -39.5                    4    bmk+90b
+PMDEC    -12.3                    3    bmk+90b
+DM       8.635                    4    kjk+24
+F0       3.796839809414           6    kjk+24
+PEPOCH   59400                         kjk+24
+F1       -1.4264E-15              3    jbv+19
+PX       2.2                      3    bmk+90a
+@
+PSRJ     J1509+5531 
+RAJ      15:09:25.6298            1    cbv+09
+DECJ     +55:31:32.394            2    cbv+09
+PMRA     -73.64                   5    cbv+09
+PMDEC    -62.65                   9    cbv+09
+DM       19.6191                  3    srb+15
+F0       1.351932457770           7    hlk+04
+PEPOCH   49904.0                       hlk+04
+F1       -9.13534E-15             7    hlk+04
+PX       0.47                     3    cbv+09
+@
+PSRJ     J1518+0204A 
+RAJ      15:18:33.32293           1    zfr+23
+DECJ     +02:05:27.4314           4    zfr+23
+PMRA     4.130                    10   zfr+23
+PMDEC    -9.87                    3    vb21 
+DM       30.0546                  5    zfr+23
+F0       180.063624055099         2    zfr+23
+PEPOCH   54000                         zfr+23
+F1       -1.33902E-15             3    zfr+23
+PX       0.141                    10   vb21 
+ASSOC    GC:M5(NGC5904)
+@
+PSRJ     J1518+0204B 
+RAJ      15:18:31.4629            2    zfr+23
+DECJ     +02:05:15.306            7    zfr+23
+PMRA     4.09                     3    vb21 
+PMDEC    -9.87                    3    vb21 
+DM       29.469                   4    zfr+23
+F0       125.8345875794094        2    zfr+23
+PEPOCH   54000                         zfr+23
+F1       5.238E-17                3    zfr+23
+PX       0.141                    10   vb21 
+ASSOC    GC:M5(NGC5904)
+@
+PSRJ     J1518+0204C                   hrs+07 
+RAJ      15:18:32.78978           2    zfr+23
+DECJ     +02:04:47.7850           6    zfr+23
+PMRA     4.25                     2    zfr+23
+PMDEC    -9.87                    3    vb21 
+DM       29.3109                  3    zfr+23
+F0       402.588227988547         4    zfr+23
+PEPOCH   54000                         zfr+23
+F1       -4.22684E-15             4    zfr+23
+PX       0.141                    10   vb21 
+ASSOC    GC:M5(NGC5904),OPT:COM_M5C[prf+14]
+@
+PSRJ     J1518+0204D                   hrs+07 
+RAJ      15:18:30.43512           6    zfr+23
+DECJ     +02:04:59.712            4    zfr+23
+PMRA     4.09                     3    vb21 
+PMDEC    -9.87                    3    vb21 
+DM       29.371                   2    zfr+23
+F0       334.67467287054          2    zfr+23
+PEPOCH   59500                         zfr+23
+F1       -2.48423E-15             6    zfr+23
+PX       0.141                    10   vb21 
+ASSOC    GC:M5(NGC5904)
+@
+PSRJ     J1518+0204E                   hrs+07 
+RAJ      15:18:33.3027            4    zfr+23
+DECJ     +02:04:37.954            2    zfr+23
+PMRA     4.09                     3    vb21 
+PMDEC    -9.87                    3    vb21 
+DM       29.3100                  10   zfr+23
+F0       314.238095003700         10   zfr+23
+PEPOCH   59500                         zfr+23
+F1       -1.77140E-15             4    zfr+23
+PX       0.141                    10   vb21 
+ASSOC    GC:M5(NGC5904)
+@
+PSRJ     J1518+0204F                   pqm+21 
+RAJ      15:18:32.3948            3    zfr+23
+DECJ     +02:05:12.07             1    zfr+23
+PMRA     4.09                     3    vb21 
+PMDEC    -9.87                    3    vb21 
+DM       29.4090                  10   zfr+23
+F0       376.7625236987           2    zfr+23
+PEPOCH   59500                         zfr+23
+F1       -3.14E-15                2    zfr+23
+PX       0.141                    10   vb21 
+ASSOC    GC:M5(NGC5904)[pqm+21]
+@
+PSRJ     J1518+4904                    nst96 
+RAJ      15:18:16.799084          16    jsk+08
+DECJ     49:04:34.25119           16    jsk+08
+PMRA     -0.68                    3    dds+23
+PMDEC    -8.53                    4    dds+23
+DM       11.61139                 8    jsk+08
+F0       24.4289793809236         3    jsk+08
+PEPOCH   52000                         jsk+08
+F1       -1.62263E-17             12   jsk+08
+PX       1.24                     4    dds+23
+@
+PSRJ     J1532+2745 
+RAJ      15:32:10.3646            1    dgb+19
+DECJ     +27:45:49.623            1    dgb+19
+PMRA     1.50                     10   dgb+19
+PMDEC    18.93                    11   dgb+19
+DM       14.691                   16   bkk+16
+F0       0.889018691334           5    hlk+04
+PEPOCH   49666.0                       hlk+04
+F1       -6.1613E-16              4    hlk+04
+PX       0.59                     6    dgb+19
+@
+PSRJ     J1537+1155 
+RAJ      15:37:09.961730          3    fst14
+DECJ     +11:55:55.43387          6    fst14
+PMRA     1.484                    7    dds+23
+PMDEC    -25.286                  11   dds+23
+DM       11.61944                 2    fst14
+F0       26.38213277689397        11   fst14
+PEPOCH   52077                         fst14
+F1       -1.686097E-15            2    fst14
+PX       1.07                     7    dds+23
+ASSOC    XRS:[kpg06b]
+@
+PSRJ     J1543+0929 
+RAJ      15:43:38.8250            1    cbv+09
+DECJ     +09:29:16.339            2    cbv+09
+PMRA     -7.61                    6    cbv+09
+PMDEC    -2.87                    7    cbv+09
+DM       34.9758                  16   bkk+16
+F0       1.336096688653           7    kjk+24
+PEPOCH   59400                         kjk+24
+F1       -7.7205E-16              6    hlk+04
+PX       0.13                     2    cbv+09
+@
+PSRJ     J1543-0620 
+RAJ      15:43:30.1373            1    dgb+19
+DECJ     -06:20:45.332            2    dgb+19
+PMRA     -16.79                   4    dgb+19
+PMDEC    -0.30                    13   dgb+19
+DM       18.532                   4    kjk+24
+F0       1.4103082645658          6    kjk+24
+PEPOCH   59400                         kjk+24
+F1       -1.74938E-15             6    hlk+04
+PX       0.31                     4    dgb+19
+@
+PSRJ     J1543-5149                    kjb+12 
+RAJ      15:43:44.145260          10    cae+25
+DECJ     -51:49:54.71366          16    cae+25
+PMRA     -3.96                    8    cae+25
+PMDEC    -2.36                    13   cae+25
+DM       50.98325                 12   cae+25
+F0       486.154230881221         9    cae+25
+PEPOCH   59163                         cae+25
+F1       -3.8205E-15              5    cae+25
+PX       0.4                      3    cae+25
+ASSOC    GRS:4FGL_J1543.6-5148[aab+22]
+@
+PSRJ     J1545-4550                    bbb+13 
+DM       68.3884                  2    sbm+22
+F0       279.6976986512927        8    rsc+21
+PEPOCH   56958                         rsc+21
+F1       -4.10355E-15             2    rsc+21
+PX       0.45                     14   rsc+21
+@
+PSRJ     J1546-3747A                   lr11 
+RAJ      15:46:03.44                   sw86 
+DECJ     -37:47:10.1                   sw86 
+PMRA     -4.19                    3    vb21 
+PMDEC    -4.57                    3    vb21 
+DM       92.17                    4    lr11 
+PEPOCH   51900                         lr11 
+PX       0.111                    11   vb21 
+ASSOC    GC:NGC5986
+@
+PSRJ     J1559-4438 
+RAJ      15:59:41.526126          8    dtbr09
+DECJ     -44:38:45.901778         35    dtbr09
+PMRA     1.52                     14   dtbr09
+PMDEC    13.15                    5    dtbr09
+DM       56.037                   2    kjk+24
+F0       3.89018457273            5    kjk+24
+PEPOCH   59400                         kjk+24
+F1       -1.54532E-14             14   kjk+24
+PX       0.38                     9    dtbr09
+@
+PSRJ     J1600-3053                    jbo+07 
+RAJ      16:00:51.903339          2    abb+23
+DECJ     -30:53:49.37555          7    abb+23
+PMRA     -0.943                   3    abb+23
+PMDEC    -6.920                   10   abb+23
+DM       52.3282                  2    sbm+22
+F0       277.9377069492822        7    rsc+21
+PEPOCH   55636                         rsc+21
+F1       -7.33880E-16             3    abb+23
+PX       0.72                     2    abb+23
+ASSOC    GRS:4FGL_J1600.9-3054[aab+22],XRS:[pb15]
+@
+PSRJ     J1603-7202                    llb+96 
+DM       38.0497                  8    sbm+22
+F0       67.3765811248755         2    rsc+21
+PEPOCH   55637                         rsc+21
+F1       -7.09502E-17             15   rsc+21
+PX       0.3                      3    rsc+21
+@
+PSRJ     J1607-0032 
+RAJ      16:07:12.0598            2    dgb+19
+DECJ     -00:32:41.527            2    dgb+19
+PMRA     -26.47                   6    dgb+19
+PMDEC    -27.5                    2    dgb+19
+DM       10.68230                 10   srb+15
+F0       2.3707006046372          7    hlk+04
+PEPOCH   46973.0                       hlk+04
+F1       -1.720308E-15            3    hlk+04
+PX       0.92                     4    dgb+19
+@
+PSRJ     J1614-2230                    crh+06a 
+DM       34.4850                  3    sbm+22
+F0       317.3789419337929        3    aab+21a
+PEPOCH   56323.0                       aab+21a
+F1       -9.69443E-16             6    aab+21a
+PX       1.54                     10   aab+21a
+ASSOC    GRS:4FGL_J1614.5-2230[aab+22],OPT:[bk11]
+@
+PSRJ     J1623-0908 
+RAJ      16:23:17.6599            1    dgb+19
+DECJ     -09:08:48.733            2    dgb+19
+PMRA     -10.76                   13   dgb+19
+PMDEC    23.56                    12   dgb+19
+DM       68.217                   7    kjk+24
+F0       0.7834238655625          7    kjk+24
+PEPOCH   59400                         kjk+24
+F1       -1.583925E-15            6    hlk+04
+PX       0.60                     10   dgb+19
+@
+PSRJ     J1623-2631 
+RAJ      16:23:38.2218            2    tacl99
+DECJ     -26:31:53.769            2    tacl99
+PMRA     -12.51                   3    vb21 
+PMDEC    -19.02                   3    vb21 
+DM       62.8633                  5    tacl99
+F0       90.287332005426          14   tacl99
+PEPOCH   48725.0                       tacl99
+F1       -5.4693E-15              3    tacl99
+PX       0.556                    10   vb21 
+ASSOC    GC:NGC6121(M4),XRS:[pkgw07]
+@
+PSRJ     J1629-6902                    eb01b 
+RAJ      16:29:08.7706            4    eb01b
+DECJ     -69:02:45.294            3    eb01b
+DM       29.4948                  2    sbm+22
+PEPOCH   51600.0                       eb01b
+PX       0.9                      2    sbf+24
+@
+PSRJ     J1640+2224                    wol95 
+RAJ      16:40:16.744850          2    abb+23
+DECJ     +22:24:08.84119          5    abb+23
+PMRA     2.102                    4    abb+23
+PMDEC    -11.333                  7    abb+23
+DM       18.42912                 4    xjx+25
+F0       316.12398422451724       19   abb+18
+PEPOCH   55366.0                       abb+18
+F1       -2.81542E-16             5    abb+18
+PX       0.73                     6    dds+23
+ASSOC    GRS:4FGL_J1640.1+2222[aab+22]
+@
+PSRJ     J1641+3627A 
+RAJ      16:41:40.87019           5    wps+20
+DECJ     +36:27:14.9788           4    wps+20
+PMRA     -3.15                    3    vb21 
+PMDEC    -2.57                    3    vb21 
+DM       30.4386                  5    wps+20
+F0       96.362234567             3    wps+20
+PEPOCH   47666.21                      wps+20
+F1       6.75E-16                 3    wps+20
+PX       0.127                    10   vb21 
+ASSOC    GC:M13(NGC6205),XRS:[zzh21]
+@
+PSRJ     J1641+3627B 
+RAJ      16:41:40.39144           7    wps+20
+DECJ     +36:25:58.4880           5    wps+20
+PMRA     -3.15                    3    vb21 
+PMDEC    -2.57                    3    vb21 
+DM       29.4456                  6    wps+20
+F0       283.44094318360          2    wps+20
+PEPOCH   58561.89                      wps+20
+F1       1.2E-17                  10   wps+20
+PX       0.127                    10   vb21 
+ASSOC    GC:M13(NGC6205),XRS:[zzh21]
+@
+PSRJ     J1641+3627C                   hrs+07 
+RAJ      16:41:41.00748           3    wps+20
+DECJ     +36:27:02.7438           2    wps+20
+PMRA     -3.15                    3    vb21 
+PMDEC    -2.57                    3    vb21 
+DM       30.1320                  2    wps+20
+F0       268.66686619507          6    wps+20
+PEPOCH   58397.28                      wps+20
+F1       -8.9E-17                 5    wps+20
+PX       0.127                    10   vb21 
+ASSOC    GC:M13(NGC6205),XRS:[zzh21]
+@
+PSRJ     J1641+3627D                   hrs+07 
+RAJ      16:41:42.395232          7    wps+20
+DECJ     +36:27:28.2021           3    wps+20
+PMRA     -3.15                    3    vb21 
+PMDEC    -2.57                    3    vb21 
+DM       30.4527                  4    zal+25
+F0       320.6886956910           2    wps+20
+PEPOCH   58397.28                      wps+20
+F1       2.420E-15                10   wps+20
+PX       0.127                    10   vb21 
+ASSOC    GC:M13(NGC6205),XRS:[zzh21],OPT:[zzh21]
+@
+PSRJ     J1641+3627E                   hrs+07 
+RAJ      16:41:42.0221            1    wps+20
+DECJ     +36:27:34.9676           9    wps+20
+PMRA     -3.15                    3    vb21 
+PMDEC    -2.57                    3    vb21 
+DM       30.5383                  4    zal+25
+F0       402.0937023406           4    wps+20
+PEPOCH   58397.28                      wps+20
+F1       -2.82E-15                2    wps+20
+PX       0.127                    10   vb21 
+ASSOC    GC:M13(NGC6205),XRS:[zzh21]
+@
+PSRJ     J1641+3627F                   wps+20 
+RAJ      16:41:44.6058            3    wps+20
+DECJ     +36:28:16.0034                wps+20
+PMRA     -3.15                    3    vb21 
+PMDEC    -2.57                    3    vb21 
+DM       30.3732                  7    zal+25
+F0       332.9448049492           9    wps+20
+PEPOCH   58398.0                       wps+20
+F1       -1.55E-15                6    wps+20
+PX       0.127                    10   vb21 
+ASSOC    GC:M13(NGC6205),XRS:[zzh21],OPT:[zzh21]
+@
+PSRJ     J1643-1224                    lnl+95 
+DM       62.39833                 6    xjx+25
+F0       216.3733370950632        9    rsc+21
+PEPOCH   55637                         rsc+21
+F1       -8.64392E-16             9    rsc+21
+PX       1.10                     10   dds+23
+@
+PSRJ     J1645-0317 
+RAJ      16:45:02.0406            1    dgb+19
+DECJ     -03:17:57.819            2    dgb+19
+PMRA     -1.03                    3    dgb+19
+PMDEC    20.5                     2    dgb+19
+DM       35.7555                  8    srb+15
+F0       2.579369213821           3    kjk+24
+PEPOCH   59400                         kjk+24
+F1       -1.184559E-14            11   hlk+04
+PX       0.26                     2    dgb+19
+@
+PSRJ     J1652-4838                    kek+13 
+RAJ      16:52:54                 30    kek+13
+DECJ     -48:45                   7    kek+13
+DM       188.1559                 8    sbm+22
+PEPOCH   51373.3                       kek+13
+PX       2.4                      8    sbf+24
+@
+PSRJ     J1653-0158                    nck+20 
+RAJ      16:53:38.05381           5    gaia18
+DECJ     -01:58:36.8930           5    gaia18
+PMRA     -19.6                    19   gaia18
+PMDEC    -3.7                     12   gaia18
+PEPOCH   56100.0                       nck+20
+PX       1.9                      11   gaia18
+ASSOC    GRS:4FGL_J1653.6-0158[aab+22]
+@
+PSRJ     J1657-0406A                   pqm+21 
+RAJ      16:57:09.1                    har10a
+DECJ     -04:06:01                     har10a
+PMRA     -4.76                    3    vb21 
+PMDEC    -6.60                    3    vb21 
+DM       43.9                          pqm+21
+PX       0.196                    10   vb21 
+ASSOC    GC:M10(NGC6254)[pqm+21]
+@
+PSRJ     J1657-0406B                   pqm+21 
+RAJ      16:57:09.1                    har10a
+DECJ     -04:06:01                     har10a
+PMRA     -4.76                    3    vb21 
+PMDEC    -6.60                    3    vb21 
+DM       43.355                        pqm+21
+PX       0.196                    10   vb21 
+ASSOC    GC:M10(NGC6254)[pqm+21]
+@
+PSRJ     J1658-5324                    kcj+12 
+RAJ      16:58:39.34359           9    ckr+15
+DECJ     -53:24:07.003            1    ckr+15
+PMRA     0.2                      8    ckr+15
+PMDEC    4.9                      3    ckr+15
+DM       30.8301                  6    sbm+22
+F0       409.95436264371          4    ckr+15
+PEPOCH   55520.0                       ckr+15
+F1       -1.8746E-15              6    ckr+15
+PX       1.3                      3    sbf+24
+ASSOC    GRS:4FGL_J1658.6-5323[aab+22],XRS:[pb15]
+@
+PSRJ     J1701-3006A                   dlm+01 
+RAJ      17:01:12.50899           5    vcs+24
+DECJ     -30:06:30.168            4    vcs+24
+PMRA     -4.98                    3    vb21 
+PMDEC    -2.95                    3    vb21 
+DM       114.9920                 10   zal+25
+F0       190.782671214183         7    vcs+24
+PEPOCH   55754.676                     vcs+24
+F1       4.793645E-15             17   vcs+24
+PX       0.185                    11   vb21 
+ASSOC    GC:M62(NGC6266),GC:M62[vcs+24]
+@
+PSRJ     J1701-3006B                   pdm+03 
+RAJ      17:01:12.66786           5    vcs+24
+DECJ     -30:06:49.039            4    vcs+24
+PMRA     -4.98                    3    vb21 
+PMDEC    -2.95                    3    vb21 
+DM       113.3249                 5    zal+25
+F0       278.252964025804         15   vcs+24
+PEPOCH   55754.685                     vcs+24
+F1       2.706912E-14             10   vcs+24
+PX       0.185                    11   vb21 
+ASSOC    GC:M62(NGC6266),GC:M62[vcs+24]
+@
+PSRJ     J1701-3006C                   pdm+03 
+RAJ      17:01:12.86420           6    vcs+24
+DECJ     -30:06:59.457            5    vcs+24
+PMRA     -4.98                    3    vb21 
+PMDEC    -2.95                    3    vb21 
+DM       114.5550                 10   zal+25
+F0       131.356872901228         9    vcs+24
+PEPOCH   55754.669                     vcs+24
+F1       1.09266E-15              6    vcs+24
+PX       0.185                    11   vb21 
+ASSOC    GC:M62(NGC6266),GC:M62[vcs+24]
+@
+PSRJ     J1701-3006D                   cha03 
+RAJ      17:01:13.55601           4    vcs+24
+DECJ     -30:06:42.877            4    vcs+24
+PMRA     -4.98                    3    vb21 
+PMDEC    -2.95                    3    vb21 
+DM       114.2140                 10   zal+25
+F0       292.588403183803         14   vcs+24
+PEPOCH   55550.225                     vcs+24
+F1       -1.161178E-14            3    vcs+24
+PX       0.185                    11   vb21 
+ASSOC    GC:M62(NGC6266),GC:M62[vcs+24]
+@
+PSRJ     J1701-3006E                   cha03 
+RAJ      17:01:13.27554           4    vcs+24
+DECJ     -30:06:46.869            4    vcs+24
+PMRA     -4.98                    3    vb21 
+PMDEC    -2.95                    3    vb21 
+DM       113.7543                 5    zal+25
+F0       309.239709508853         3    vcs+24
+PEPOCH   55550.236                     vcs+24
+F1       -2.9400470E-14           13   vcs+24
+PX       0.185                    11   vb21 
+ASSOC    GC:M62(NGC6266),GC:M62[vcs+24]
+@
+PSRJ     J1701-3006F                   cha03 
+RAJ      17:01:12.82232           6    vcs+24
+DECJ     -30:06:51.734            5    vcs+24
+PMRA     -4.98                    3    vb21 
+PMDEC    -2.95                    3    vb21 
+DM       113.3160                 10   zal+25
+F0       435.781667403045         5    vcs+24
+PEPOCH   55848.40                      vcs+24
+F1       -4.192540E-14            3    vcs+24
+PX       0.185                    11   vb21 
+ASSOC    GC:M62(NGC6266),GC:M62[vcs+24]
+@
+PSRJ     J1701-3006G                   rgf+21 
+RAJ      17:01:13.8892            3    vcs+24
+DECJ     -30:06:41.265            18    vcs+24
+PMRA     -4.98                    3    vb21 
+PMDEC    -2.95                    3    vb21 
+DM       113.679                  7    rgf+21
+F0       217.00905523505          4    vcs+24
+PEPOCH   59377.84                      vcs+24
+F1       5.3952E-15               10   vcs+24
+PX       0.185                    11   vb21 
+ASSOC    GC:M62(NGC6266)[rgf+21],GC:M62[vcs+24]
+@
+PSRJ     J1703-1846 
+RAJ      17:03:51.0915            2    dgb+19
+DECJ     -18:46:14.845            6    dgb+19
+PMRA     -0.73                    8    dgb+19
+PMDEC    16.92                    19   dgb+19
+DM       49.627                   10   kjk+24
+F0       1.2432514573471          11   kjk+24
+PEPOCH   59400                         kjk+24
+F1       -2.675571E-15            15   hlk+04
+PX       0.35                     5    dgb+19
+@
+PSRJ     J1713+0747                    fwc93 
+RAJ      17:13:49.5331917         3    abb+23
+DECJ     +07:47:37.49258          1    abb+23
+PMRA     4.9215                   8    abb+23
+PMDEC    -3.920                   2    abb+23
+DM       15.98710                 3    xjx+25
+F0       218.8118404171605        2    abb+23
+PEPOCH   55000                         abb+23
+F1       -4.08387E-16             2    rsc+21
+PX       0.880                    10   abb+23
+ASSOC    GRS:4FGL_J1713.8+0747[aab+22]
+@
+PSRJ     J1717+4308A                   prl+20 
+RAJ      17:17:06.49640           4    pqm+21
+DECJ     +43:08:03.4806           6    pqm+21
+PMRA     -4.93                    3    vb21 
+PMDEC    -0.62                    3    vb21 
+DM       35.4205                  4    lpz+25
+F0       316.48368670253          5    pqm+21
+PEPOCH   58390                         pqm+21
+F1       -6.1284E-15              7    lpz+25
+PX       0.112                    10   vb21 
+ASSOC    GC:NGC6341(M92)[prl+20],GC:M92[lpz+25]
+@
+PSRJ     J1721-1936 
+PMRA     -2.90                    3    vb21 
+PMDEC    -7.12                    3    vb21 
+DM       75.7                     3    hlk+04
+F0       0.99597877881            18   hlk+04
+PEPOCH   50434.0                       hlk+04
+F1       -1.6110E-15              15   hlk+04
+PX       0.141                    12   vb21 
+ASSOC    GC:NGC6342,GRS:4FGL_J1720.8-1937[aab+22]
+@
+PSRJ     J1721-2457                    eb01b 
+RAJ      17:21:05.4979            3    dcl+16
+DECJ     -24:57:06.17             5    dcl+16
+PMRA     2.5                      3    dds+23
+PMDEC    -1.9                     9    dds+23
+DM       48.2341                  6    sbm+22
+F0       285.989343507338         15   jsb+10
+PEPOCH   53400                         jsb+10
+F1       -4.533E-16               5    jsb+10
+PX       0.10                     20   dds+23
+@
+PSRJ     J1723-2837                    fsk+04 
+RAJ      17:23:23.1856            8    cls+13
+DECJ     -28:37:57.17             11    cls+13
+PMRA     -11.71                   9    jkc+18
+PMDEC    -23.99                   7    jkc+18
+DM       19.688                   13   cls+13
+F0       538.870683485            3    cls+13
+PEPOCH   55667                         cls+13
+F1       -2.19E-15                12   cls+13
+PX       1.08                     6    jkc+18
+ASSOC    OPT:2MASS_J17232318-2837571[cls+13]
+@
+PSRJ     J1730-2304                    lnl+95 
+PMRA     20.10                    10   dds+23
+PMDEC    -4.7                     6    dds+23
+DM       9.6257                   5    sbm+22
+F0       123.1102871305625        3    rsc+21
+PEPOCH   55636                         rsc+21
+F1       -3.05912E-16             3    rsc+21
+PX       2.08                     6    abb+23
+ASSOC    GRS:4FGL_J1730.8-2303[aab+22],XRS:[pb15]
+@
+PSRJ     J1732-5049                    eb01b 
+DM       56.8209                  4    sbm+22
+F0       188.233512217450         10   rsc+21
+PEPOCH   54404                         rsc+21
+F1       -5.0282E-16              18   rsc+21
+PX       -0.5                     22   mmb+23
+ASSOC    GRS:4FGL_J1732.7-5050[aab+22]
+@
+PSRJ     J1735-0724 
+RAJ      17:35:04.9730            1    dgb+19
+DECJ     -07:24:52.130            1    dgb+19
+PMRA     0.82                     6    dgb+19
+PMDEC    20.63                    6    dgb+19
+DM       73.512                   4    hlk+04
+F0       2.384728392905           6    hlk+04
+PEPOCH   49887.0                       hlk+04
+F1       -6.90811E-15             5    hlk+04
+PX       0.15                     4    dgb+19
+@
+PSRJ     J1737-0314A                   pqm+21 
+RAJ      17:37:35.88794           3    pqm+21
+DECJ     -03:14:34.775            1    pqm+21
+PMRA     -3.59                    3    vb21 
+PMDEC    -5.06                    3    vb21 
+DM       82.10                         pqm+21
+F0       505.05656417562          4    pqm+21
+PEPOCH   58900                         pqm+21
+F1       -2.4376E-14              3    pqm+21
+PX       0.129                    11   vb21 
+ASSOC    GC:M14(NGC6402)[pqm+21]
+@
+PSRJ     J1737-0314B                   pqm+21 
+RAJ      17:37:36.1                    har10a
+DECJ     -03:14:45                     har10a
+PMRA     -3.59                    3    vb21 
+PMDEC    -5.06                    3    vb21 
+DM       81.0                          pqm+21
+PX       0.129                    11   vb21 
+ASSOC    GC:M14(NGC6402)[pqm+21]
+@
+PSRJ     J1737-0314C                   pqm+21 
+RAJ      17:37:36.1                    har10a
+DECJ     -03:14:45                     har10a
+PMRA     -3.59                    3    vb21 
+PMDEC    -5.06                    3    vb21 
+DM       80.0                          pqm+21
+PX       0.129                    11   vb21 
+ASSOC    GC:M14(NGC6402)[pqm+21]
+@
+PSRJ     J1737-0314D                   pqm+21 
+RAJ      17:37:36.1                    har10a
+DECJ     -03:14:45                     har10a
+PMRA     -3.59                    3    vb21 
+PMDEC    -5.06                    3    vb21 
+DM       78.8                          pqm+21
+PX       0.129                    11   vb21 
+ASSOC    GC:M14(NGC6402)[pqm+21]
+@
+PSRJ     J1737-0314E                   pqm+21 
+RAJ      17:37:36.1                    har10a
+DECJ     -03:14:45                     har10a
+PMRA     -3.59                    3    vb21 
+PMDEC    -5.06                    3    vb21 
+DM       80.4                          pqm+21
+PX       0.129                    11   vb21 
+ASSOC    GC:M14(NGC6402)[pqm+21]
+@
+PSRJ     J1738+0333                    jac05 
+RAJ      17:38:53.966386          6    abb+23
+DECJ     +03:33:10.86667          3    fwe+12
+PMRA     7.036                    5    dds+23
+PMDEC    5.070                    10   dds+23
+DM       33.77312                 4    fwe+12
+F0       170.93736991146392       3    fwe+12
+PEPOCH   54600.0                       fwe+12
+F1       -7.04774E-16             4    fwe+12
+PX       0.59                     5    dds+23
+ASSOC    OPT:[avk+12]
+@
+PSRJ     J1740-5340A                   dlm+01 
+RAJ      17:40:44.589             4    dpm+01
+DECJ     -53:40:40.9              1    dpm+01
+PMRA     3.26                     3    vb21 
+PMDEC    -17.66                   3    vb21 
+DM       71.8                     2    dpm+01
+PEPOCH   51917.0                       dpm+01
+PX       0.416                    10   vb21 
+ASSOC    GC:NGC6397,OPT:[fpds01],XRS:[ghe+01]
+@
+PSRJ     J1740-5340B                   zrb+22 
+RAJ      17:40:42.63              1    zht+20
+DECJ     -53:40:28.1              3    zht+20
+PMRA     3.26                     3    vb21 
+PMDEC    -17.66                   3    vb21 
+DM       72.2                          zrb+22
+F0       172.802046855            3    zrb+22
+PEPOCH   59000                         zrb+22
+F1       1.8E-16                  10   zrb+22
+PX       0.416                    10   vb21 
+ASSOC    GC:NGC6397[zrb+22],GC:NGC6397,OPT:[zht+20],XRS:[zht+20]
+@
+PSRJ     J1741+1351                    jbo+07 
+DM       24.19574                 4    xjx+25
+F0       266.8691669720664        5    abb+18
+PEPOCH   56209.0                       abb+18
+F1       -2.151992E-15            10   abb+18
+PX       0.60                     10   abb+18
+ASSOC    GRS:4FGL_J1741.4+1354[aab+22],OPT:[zkk+19]
+@
+PSRJ     J1741-0840 
+RAJ      17:41:22.5629            1    dgb+19
+DECJ     -08:40:31.711            1    dgb+19
+PMRA     0.41                     10   dgb+19
+PMDEC    6.90                     9    dgb+19
+DM       75.25                    2    kjk+24
+F0       0.4894559945292          7    kjk+24
+PEPOCH   59400                         kjk+24
+F1       -5.44946E-16             10   hlk+04
+PX       0.28                     5    dgb+19
+@
+PSRJ     J1744-1134                    bjb+97 
+RAJ      17:44:29.4075472         8    abb+23
+DECJ     -11:34:54.69423          6    abb+23
+PMRA     18.806                   2    abb+23
+PMDEC    -9.386                   10   abb+23
+DM       3.138334                 16   xjx+25
+F0       245.4261196602377        2    rsc+21
+PEPOCH   55636                         rsc+21
+F1       -5.38155E-16             2    rsc+21
+PX       2.58                     3    abb+23
+ASSOC    GRS:4FGL_J1744.4-1135[aab+22]
+@
+PSRJ     J1747-4036                    kcj+12 
+DM       152.9407                 8    sbm+22
+F0       607.6775384652           3    aab+21a
+PEPOCH   56952.0                       aab+21a
+F1       -4.853E-15               3    aab+21a
+PX       -0.5                     4    mmb+23
+ASSOC    GRS:4FGL_J1747.7-4037[aab+22]
+@
+PSRJ     J1748-2021A 
+RAJ      17:48:52.689             2    frb+08
+DECJ     -20:21:39.7              5    frb+08
+PMRA     -1.19                    4    vb21 
+PMDEC    -4.02                    4    vb21 
+DM       219.4                    2    frb+08
+F0       3.464969947246           19   frb+08
+PEPOCH   54000.0                       frb+08
+F1       -4.7944E-15              12   frb+08
+PX       0.149                    13   vb21 
+ASSOC    GC:NGC6440
+@
+PSRJ     J1748-2021B                   frb+08 
+RAJ      17:48:52.95290           8    frb+08
+DECJ     -20:21:38.86             19    frb+08
+PMRA     -1.19                    4    vb21 
+PMDEC    -4.02                    4    vb21 
+DM       220.922                  11   frb+08
+F0       59.665418222544          17   frb+08
+PEPOCH   54000.0                       frb+08
+F1       1.1717E-15               6    frb+08
+PX       0.149                    13   vb21 
+ASSOC    GC:NGC6440
+@
+PSRJ     J1748-2021C                   frb+08 
+RAJ      17:48:51.17320           15    frb+08
+DECJ     -20:21:53.81             4    frb+08
+PMRA     -1.19                    4    vb21 
+PMDEC    -4.02                    4    vb21 
+DM       226.95                   6    frb+08
+F0       160.59270990836          6    frb+08
+PEPOCH   54000.0                       frb+08
+F1       1.543E-15                4    frb+08
+PX       0.149                    13   vb21 
+ASSOC    GC:NGC6440
+@
+PSRJ     J1748-2021D                   frb+08 
+RAJ      17:48:51.64665           7    frb+08
+DECJ     -20:21:07.414            18    frb+08
+PMRA     -1.19                    4    vb21 
+PMDEC    -4.02                    4    vb21 
+DM       224.98                   3    frb+08
+F0       74.097014488305          13   frb+08
+PEPOCH   54000.0                       frb+08
+F1       -3.2216E-15              9    frb+08
+PX       0.149                    13   vb21 
+ASSOC    GC:NGC6440
+@
+PSRJ     J1748-2021E                   frb+08 
+RAJ      17:48:52.80040           14    frb+08
+DECJ     -20:21:29.38             3    frb+08
+PMRA     -1.19                    4    vb21 
+PMDEC    -4.02                    4    vb21 
+DM       224.10                   4    frb+08
+F0       61.48547652886           2    frb+08
+PEPOCH   54000.0                       frb+08
+F1       -1.1812E-15              15   frb+08
+PX       0.149                    13   vb21 
+ASSOC    GC:NGC6440
+@
+PSRJ     J1748-2021F                   frb+08 
+RAJ      17:48:52.3339            3    frb+08
+DECJ     -20:21:39.33             9    frb+08
+PMRA     -1.19                    4    vb21 
+PMDEC    -4.02                    4    vb21 
+DM       220.43                   8    frb+08
+F0       263.5998326931           2    frb+08
+PEPOCH   54000.0                       frb+08
+F1       7.33E-16                 13   frb+08
+PX       0.149                    13   vb21 
+ASSOC    GC:NGC6440
+@
+PSRJ     J1748-2446A 
+RAJ      17:48:02.24918           4    rrc+25
+DECJ     -24:46:37.81             2    rrc+25
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       242.36                   2    rrc+25
+F0       86.481636914861          5    rrc+25
+PEPOCH   54221.719971                  rrc+25
+F1       1.31969E-16              9    rrc+25
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446C                   lmbm00 
+RAJ      17:48:04.54              1    lmbm00
+DECJ     -24:46:36                4    lmbm00
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       237.0                    10   lmbm00
+PEPOCH   50958.0                       lmbm00
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446D                   rhs+05 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       243.62                        mrd+22
+PEPOCH   53203                         rhs+05
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446E                   rhs+05 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       236.63                        mrd+22
+PEPOCH   53203                         rhs+05
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446F                   rhs+05 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       239.07                        mrd+22
+PEPOCH   53203                         rhs+05
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446G                   rhs+05 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       237.34                        mrd+22
+PEPOCH   53203                         rhs+05
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446H                   rhs+05 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       237.97                        mrd+22
+PEPOCH   53203                         rhs+05
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446I                   rhs+05 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       238.55                        mrd+22
+PEPOCH   53203                         rhs+05
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446J                   rhs+05 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       234.21                        mrd+22
+PEPOCH   53203                         rhs+05
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446K                   rhs+05 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       234.46                        mrd+22
+PEPOCH   53203                         rhs+05
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446L                   rhs+05 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       237.50                        mrd+22
+PEPOCH   53203                         rhs+05
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446M                   rhs+05 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       238.49                        mrd+22
+PEPOCH   53203                         rhs+05
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446N                   rhs+05 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       238.29                        mrd+22
+PEPOCH   53203                         rhs+05
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446O                   rhs+05 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       236.20                        mrd+22
+PEPOCH   53203                         rhs+05
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446P                   rhs+05 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       238.79                        rhs+05
+PEPOCH   53203                         rhs+05
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446Q                   rhs+05 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       234.24                        mrd+22
+PEPOCH   53203                         rhs+05
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446R                   rhs+05 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       237.38                        mrd+22
+PEPOCH   53203                         rhs+05
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446S                   rhs+05 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       236.22                        mrd+22
+PEPOCH   53203                         rhs+05
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446T                   rhs+05 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       237.80                        mrd+22
+PEPOCH   53203                         rhs+05
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446U                   rhs+05 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       235.47                        mrd+22
+PEPOCH   53203                         fre08
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446V                   rhs+05 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       238.71                        mrd+22
+PEPOCH   53203                         rhs+05
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446W                   rhs+05 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       238.92                        mrd+22
+PEPOCH   53203                         rhs+05
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446X                   rhs+05 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       239.81                        mrd+22
+PEPOCH   53203                         fre08
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446Y                   rhs+05 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       238.79                        mrd+22
+PEPOCH   53203                         rhs+05
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446Z                   fre08 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       238.77                        mrd+22
+PEPOCH   54100                         fre08
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446aa                  fre08 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       237.43                        mrd+22
+PEPOCH   54100                         fre08
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446ab                  fre08 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       242.15                   4    hfs+04
+PEPOCH   54100                         fre08
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446ac                  fre08 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       238.69                        mrd+22
+PEPOCH   54100                         fre08
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446ad                  hrs+06 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       235.60                   10   hrs+06
+PEPOCH   53500                         hrs+06
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446ae                  fre08 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       238.61                        mrd+22
+PEPOCH   54100                         fre08
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446af                  fre08 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       237.35                        mrd+22
+PEPOCH   54100                         fre08
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446ag                  fre08 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       237.28                        mrd+22
+PEPOCH   54100                         fre08
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446ah                  fre08 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       237.70                        mrd+22
+PEPOCH   54100                         fre08
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446ai                  fre08 
+RAJ      17:48:04.8                    clge02
+DECJ     -24:46:45                     clge02
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       234.02                        mrd+22
+PEPOCH   54100                         fre08
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446aj                  crf+18 
+RAJ      17:48:05.0119            2    crf+18
+DECJ     -24:46:34.85             7    crf+18
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       238.633                  6    crf+18
+F0       337.96234149929          4    crf+18
+PEPOCH   56498                         crf+18
+F1       -1.61313E-14             7    crf+18
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446ak                  crf+18 
+RAJ      17:48:03.6860            2    crf+18
+DECJ     -24:46:37.83             8    crf+18
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       236.705                  5    crf+18
+F0       529.07066473956          4    crf+18
+PEPOCH   56498                         crf+18
+F1       -2.4771E-14              2    crf+18
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446al                  crf+18 
+RAJ      17:48                    3    crf+18
+DECJ     -24:46                   7    crf+18
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       236.48                   3    crf+18
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446am                  ar18 
+RAJ      17:48:04.8235            2    ar18 
+DECJ     -24:46:47.21             9    ar18 
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       238.193                  3    ar18 
+F0       340.8525546358           2    ar18 
+PEPOCH   53700                         ar18 
+F1       1.5893E-14               4    ar18 
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1748-2446an                  rgf+21 
+RAJ      17:48:05.65898           16    rgf+21
+DECJ     -24:46:42.03             7    rgf+21
+PMRA     -1.99                    7    vb21 
+PMDEC    -5.24                    7    vb21 
+DM       237.736                  8    rgf+21
+F0       208.23191713844          2    rgf+21
+PEPOCH   56000.0                       rgf+21
+F1       -6.753E-15               3    rgf+21
+PX       0.14                     3    vb21 
+ASSOC    GC:Terzan5
+@
+PSRJ     J1750-3703A                   dpm+01a 
+RAJ      17:50:13.8016            5    frb+08
+DECJ     -37:03:10.95             2    frb+08
+PMRA     -2.55                    3    vb21 
+PMDEC    -5.35                    3    vb21 
+DM       233.82                   3    frb+08
+F0       8.96050624775            3    frb+08
+PEPOCH   54000.0                       frb+08
+F1       -4.545E-16               6    frb+08
+PX       0.083                    11   vb21 
+ASSOC    GC:NGC6441
+@
+PSRJ     J1750-3703B                   frb+08 
+RAJ      17:50:12.1770            4    frb+08
+DECJ     -37:03:22.93             2    frb+08
+PMRA     -2.55                    3    vb21 
+PMDEC    -5.35                    3    vb21 
+DM       234.391                  9    frb+08
+F0       164.62146212170          16   frb+08
+PEPOCH   54000.0                       frb+08
+F1       -5.20E-16                11   frb+08
+PX       0.083                    11   vb21 
+ASSOC    GC:NGC6441
+@
+PSRJ     J1750-3703C                   frb+08 
+RAJ      17:50:13.4541            7    frb+08
+DECJ     -37:03:05.58             3    frb+08
+PMRA     -2.55                    3    vb21 
+PMDEC    -5.35                    3    vb21 
+DM       230.67                   2    frb+08
+F0       37.63830424257           6    frb+08
+PEPOCH   54000.0                       frb+08
+F1       1.411E-15                4    frb+08
+PX       0.083                    11   vb21 
+ASSOC    GC:NGC6441
+@
+PSRJ     J1750-3703D                   frb+08 
+RAJ      17:50:13.0969            4    frb+08
+DECJ     -37:03:06.368            17    frb+08
+PMRA     -2.55                    3    vb21 
+PMDEC    -5.35                    3    vb21 
+DM       230.09                   17   frb+08
+F0       194.55492232569          15   frb+08
+PEPOCH   54000.0                       frb+08
+F1       -1.8652E-14              9    frb+08
+PX       0.083                    11   vb21 
+ASSOC    GC:NGC6441
+@
+PSRJ     J1751-2857                    sfl+05 
+RAJ      17:51:32.69322           1    abb+23
+DECJ     -28:57:46.519            2    abb+23
+PMRA     -7.38                    4    abb+23
+PMDEC    -4.5                     4    abb+23
+DM       42.7890                  5    sbm+22
+F0       255.43611088568          2    abb+23
+PEPOCH   55000                         abb+23
+F1       -7.3239E-16              8    abb+23
+PX       1.1                      4    abb+23
+@
+PSRJ     J1754+5201 
+RAJ      17:54:22.9068            1    dgb+19
+DECJ     +52:01:12.244            1    dgb+19
+PMRA     -3.95                    5    dgb+19
+PMDEC    1.11                     7    dgb+19
+DM       35.010                   7    bkk+16
+F0       0.418165652037           5    hlk+04
+PEPOCH   49666.0                       hlk+04
+F1       -2.7351E-16              5    hlk+04
+PX       0.16                     3    dgb+19
+@
+PSRJ     J1756-2251                    fsk+04 
+RAJ      17:56:46.633812          15    fsk+14
+DECJ     -22:51:59.35             2    fsk+14
+PMRA     -2.42                    8    fsk+14
+PMDEC    0.0                      200  fsk+14
+DM       121.2312                 3    sbm+22
+F0       35.1350727145469         6    fsk+14
+PEPOCH   53563                         fsk+14
+F1       -1.256079E-15            3    fsk+14
+PX       1.1                      6    fsk+14
+@
+PSRJ     J1757-5322                    eb01 
+RAJ      17:57:15.1615            3    eb01b
+DECJ     -53:22:26.387            5    eb01b
+DM       30.8047                  4    sbm+22
+PEPOCH   51570.0                       eb01b
+PX       1.2                      3    sbf+24
+@
+PSRJ     J1801-0857A                   lrfs11 
+RAJ      18:01:50.61097           7    yzq+24
+DECJ     -08:57:31.905            3    yzq+24
+PMRA     -1.55                    3    vb21 
+PMDEC    -4.47                    3    vb21 
+DM       182.655                  3    yzq+24
+F0       139.36088855893          2    yzq+24
+PEPOCH   58871.058570                  yzq+24
+F1       9.9034E-15               4    yzq+24
+PX       0.115                    12   vb21 
+ASSOC    GC:NGC6517
+@
+PSRJ     J1801-0857B                   lrfs11 
+RAJ      18:01:50.5654            1    yzq+24
+DECJ     -08:57:32.867            7    yzq+24
+PMRA     -1.55                    3    vb21 
+PMDEC    -4.47                    3    vb21 
+DM       182.402                  3    yzq+24
+F0       34.52849284047           2    yzq+24
+PEPOCH   58871.058570                  yzq+24
+F1       -2.6270E-15              2    yzq+24
+PX       0.115                    12   vb21 
+ASSOC    GC:NGC6517
+@
+PSRJ     J1801-0857C                   lrfs11 
+RAJ      18:01:50.73891           5    yzq+24
+DECJ     -08:57:32.761            3    yzq+24
+PMRA     -1.55                    3    vb21 
+PMDEC    -4.47                    3    vb21 
+DM       182.356                  2    yzq+24
+F0       267.47267670678          3    yzq+24
+PEPOCH   58871.058570                  yzq+24
+F1       4.5058E-15               8    yzq+24
+PX       0.115                    12   vb21 
+ASSOC    GC:NGC6517
+@
+PSRJ     J1801-0857D                   lrfs11 
+RAJ      18:01:55.36430           7    yzq+24
+DECJ     -08:57:24.316            3    yzq+24
+PMRA     -1.55                    3    vb21 
+PMDEC    -4.47                    3    vb21 
+DM       174.537                  3    yzq+24
+F0       236.60059797388          3    yzq+24
+PEPOCH   58871.058570                  yzq+24
+F1       -4.211E-16               8    yzq+24
+PX       0.115                    12   vb21 
+ASSOC    GC:NGC6517
+@
+PSRJ     J1801-0857E                   pmq+21 
+RAJ      18:01:50.6240            1    yzq+24
+DECJ     -08:57:31.331            8    yzq+24
+PMRA     -1.55                    3    vb21 
+PMDEC    -4.47                    3    vb21 
+DM       183.184                  5    yzq+24
+F0       131.55003246018          5    yzq+24
+PEPOCH   58871.058570                  yzq+24
+F1       1.79280E-14              10   yzq+24
+PX       0.115                    12   vb21 
+ASSOC    GC:NGC6517
+@
+PSRJ     J1801-0857F                   pmq+21 
+RAJ      18:01:50.7417            1    yzq+24
+DECJ     -08:57:31.292            8    yzq+24
+PMRA     -1.55                    3    vb21 
+PMDEC    -4.47                    3    vb21 
+DM       183.785                  5    yzq+24
+F0       40.173573891200          10   yzq+24
+PEPOCH   58871.058570                  yzq+24
+F1       4.3105E-15               3    yzq+24
+PX       0.115                    12   vb21 
+ASSOC    GC:NGC6517
+@
+PSRJ     J1801-0857G                   pmq+21 
+RAJ      18:01:50.0979            7    yzq+24
+DECJ     -08:57:27.53             3    yzq+24
+PMRA     -1.55                    3    vb21 
+PMDEC    -4.47                    3    vb21 
+DM       185.06                   2    yzq+24
+F0       19.38308799410           3    yzq+24
+PEPOCH   58871.058570                  yzq+24
+F1       -4.01E-17                7    yzq+24
+PX       0.115                    12   vb21 
+ASSOC    GC:NGC6517
+@
+PSRJ     J1801-0857H                   pqm+21 
+RAJ      18:01:52.5989            2    yzq+24
+DECJ     -08:57:45.04             1    yzq+24
+PMRA     -1.55                    3    vb21 
+PMDEC    -4.47                    3    vb21 
+DM       179.634                  9    yzq+24
+F0       177.21938880576          8    yzq+24
+PEPOCH   58871.058570                  yzq+24
+F1       -1.078E-15               2    yzq+24
+PX       0.115                    12   vb21 
+ASSOC    GC:NGC6517[pqm+21]
+@
+PSRJ     J1801-0857I                   pqm+21 
+RAJ      18:01:53.5073            2    yzq+24
+DECJ     -08:57:41.84             1    yzq+24
+PMRA     -1.55                    3    vb21 
+PMDEC    -4.47                    3    vb21 
+DM       177.877                  9    yzq+24
+F0       307.2974449774           2    yzq+24
+PEPOCH   58871.058570                  yzq+24
+F1       1.550E-15                4    yzq+24
+PX       0.115                    12   vb21 
+ASSOC    GC:NGC6517[pqm+21]
+@
+PSRJ     J1801-1417                    fsk+04 
+RAJ      18:01:51.073331          19    dcl+16
+DECJ     -14:17:34.526            2    dcl+16
+PMRA     -10.85                   4    abb+23
+PMDEC    -1.9                     3    abb+23
+DM       57.2516                  2    sbm+22
+F0       275.854708996940         10   abb+23
+PEPOCH   55000                         abb+23
+F1       -4.0361E-16              7    abb+23
+PX       0.6                      2    sbf+24
+ASSOC    GRS:4FGL_J1801.6-1418[aab+22]
+@
+PSRJ     J1802-2124                    fsk+04 
+RAJ      18:02:05.335576          9    fsk+10
+DECJ     -21:24:03.649            3    fsk+10
+PMRA     -0.85                    10   fsk+10
+PMDEC    4.8                           fsk+10
+DM       149.5902                 4    sbm+22
+F0       79.066424229950          2    fsk+10
+PEPOCH   53453                         fsk+10
+F1       -4.5360E-16              16   fsk+10
+PX       1.2                      6    dcl+16
+@
+PSRJ     J1803-3002A                   pdc+05 
+RAJ      18:03:34.0                    har10a
+DECJ     -30:02:02                     har10a
+PMRA     2.57                     4    vb21 
+PMDEC    -6.44                    4    vb21 
+DM       192.6234                 5    zmc+20
+F0       140.8174521908           3    zmc+20
+PEPOCH   58700                         zmc+20
+F1       -7.93E-16                19   zmc+20
+PX       0.125                    13   vb21 
+ASSOC    GC:NGC6522
+@
+PSRJ     J1803-3002B                   fre08 
+RAJ      18:03:34.0                    har10a
+DECJ     -30:02:02                     har10a
+PMRA     2.57                     4    vb21 
+PMDEC    -6.44                    4    vb21 
+DM       192.6                         fre08
+PEPOCH   54100                         fre08
+PX       0.125                    13   vb21 
+ASSOC    GC:NGC6522
+@
+PSRJ     J1803-3002C                   fre08 
+RAJ      18:03:35.221             4    arf+23
+DECJ     -30:02:14.5              1    arf+23
+PMRA     2.57                     4    vb21 
+PMDEC    -6.44                    4    vb21 
+DM       194.5                         fre08
+F0       171.22104938954          5    arf+23
+PEPOCH   59206.206359                  arf+23
+F1       -2.0440E-14              10   arf+23
+PX       0.125                    13   vb21 
+ASSOC    GC:NGC6522
+@
+PSRJ     J1803-3002D                   rgf+21 
+RAJ      18:03:34.0                    har10a
+DECJ     -30:02:02                     har10a
+PMRA     2.57                     4    vb21 
+PMDEC    -6.44                    4    vb21 
+DM       192.73                        rgf+21
+PX       0.125                    13   vb21 
+ASSOC    GC:NGC6522
+@
+PSRJ     J1803-6707                    cro20 
+RAJ      18:03:04.235339          9    cbb+23
+DECJ     -67:07:36.15763          15    bnc+24
+PMRA     -8.43                    13   bnc+24
+PMDEC    -6.30                    10   bnc+24
+DM       38.382                   3    cbb+23
+F0       468.46771214885          8    saa+23
+PEPOCH   59364.89                      saa+23
+F1       -4.0434E-15              6    bnc+24
+PX       0.18                     17   cbb+23
+ASSOC    GRS:4FGL_J1803.1-6708[cbb+23],XRS:[cbb+23],OPT:[cbb+23]
+@
+PSRJ     J1804-0735 
+PMRA     -6.90                    3    vb21 
+PMDEC    -3.54                    3    vb21 
+DM       186.316                  13   hlk+04
+F0       43.28844052279           4    hlk+04
+PEPOCH   50337.0                       hlk+04
+F1       -8.753E-16               4    hlk+04
+PX       0.131                    11   vb21 
+ASSOC    GC:NGC6539
+@
+PSRJ     J1804-2717                    llb+96 
+RAJ      18:04:21.13307           1    abb+23
+DECJ     -27:17:31.337            3    abb+23
+PMRA     -0.00012                 9    abb+23
+PMDEC    -16.9                    4    abb+23
+DM       24.6746                  5    sbm+22
+F0       107.031649219533         4    abb+23
+PEPOCH   55000                         abb+23
+F1       -4.6812E-16              2    abb+23
+PX       1.1                      3    abb+23
+@
+PSRJ     J1807-2459A                   rgh+01 
+RAJ      18:07:20.355604          16    lfrj12
+DECJ     -24:59:52.9015           65    lfrj12
+PMRA     -2.30                    4    vb21 
+PMDEC    -18.60                   3    vb21 
+DM       134.0040                 6    lfrj12
+PEPOCH   55243.0                       lfrj12
+PX       0.399                    11   vb21 
+ASSOC    GC:NGC6544
+@
+PSRJ     J1807-2459B                   cha03 
+RAJ      18:07:20.871209          53    lfrj12
+DECJ     -25:00:1.915             17    lfrj12
+PMRA     -2.30                    4    vb21 
+PMDEC    -18.60                   3    vb21 
+DM       137.154                  2    lfrj12
+PEPOCH   54881.352079                  lfrj12
+PX       0.399                    11   vb21 
+ASSOC    GC:NGC6544
+@
+PSRJ     J1811-2405                    kjv+10 
+RAJ      18:11:19.854050          19    ngf+20
+DECJ     -24:05:18.422            10    ngf+20
+PMRA     0.53                     6    ngf+20
+PMDEC    0                             ngf+20
+DM       60.61997                 6    sbm+22
+PEPOCH   56330                         ngf+20
+PX       0.72                     15   sbf+24
+ASSOC    GRS:4FGL_J1811.3-2403[aab+22]
+@
+PSRJ     J1820-0427 
+RAJ      18:20:52.5934            1    dgb+19
+DECJ     -04:27:37.712            2    dgb+19
+PMRA     -7.31                    7    dgb+19
+PMDEC    15.89                    8    dgb+19
+DM       84.474                   5    kjk+24
+F0       1.672008955802           3    kjk+24
+PEPOCH   59400                         kjk+24
+F1       -1.76831E-14             3    jbv+19
+PX       0.35                     5    dgb+19
+@
+PSRJ     J1823-3021A 
+RAJ      18:23:40.48701           36    lfrj12
+DECJ     -30:21:40.127            44    lfrj12
+PMRA     0.12                     3    vb21 
+PMDEC    -6.94                    3    vb21 
+DM       86.8963                  3    zal+25
+PEPOCH   55049.0                       lfrj12
+PX       0.130                    12   vb21 
+ASSOC    GRS:4FGL_J1823.5-3020[aab+22],GC:NGC6624
+@
+PSRJ     J1823-3021B 
+RAJ      18:23:41.5455            23    lfrj12
+DECJ     -30:21:40.94             47    lfrj12
+PMRA     0.12                     3    vb21 
+PMDEC    -6.94                    3    vb21 
+DM       86.892                   6    zal+25
+PEPOCH   55049.0                       lfrj12
+PX       0.130                    12   vb21 
+ASSOC    GC:NGC6624
+@
+PSRJ     J1823-3021C                   cha03 
+RAJ      18:23:41.1516            36    lfrj12
+DECJ     -30:21:38.45             80    lfrj12
+PMRA     0.12                     3    vb21 
+PMDEC    -6.94                    3    vb21 
+DM       86.567                   8    zal+25
+PEPOCH   55049.0                       lfrj12
+PX       0.130                    12   vb21 
+ASSOC    GC:NGC6624
+@
+PSRJ     J1823-3021D                   lfrj12 
+RAJ      18:23:40.5312            71    lfrj12
+DECJ     -30:21:43.66             35    lfrj12
+PMRA     0.12                     3    vb21 
+PMDEC    -6.94                    3    vb21 
+DM       86.9240                  10   zal+25
+PEPOCH   55050.0                       lfrj12
+PX       0.130                    12   vb21 
+ASSOC    GC:NGC6624
+@
+PSRJ     J1823-3021E                   fre08 
+RAJ      18:23:38.93                   rgf+21
+DECJ     -30:22:22.3                   rgf+21
+PMRA     0.12                     3    vb21 
+PMDEC    -6.94                    3    vb21 
+DM       91.4                          fre08
+PEPOCH   54100                         fre08
+PX       0.130                    12   vb21 
+ASSOC    GC:NGC6624
+@
+PSRJ     J1823-3021F                   fre08 
+RAJ      18:23:40.67                   rgf+21
+DECJ     -30:21:39.9                   rgf+21
+PMRA     0.12                     3    vb21 
+PMDEC    -6.94                    3    vb21 
+DM       86.7                          fre08
+PEPOCH   54100                         fre08
+PX       0.130                    12   vb21 
+ASSOC    GC:NGC6624
+@
+PSRJ     J1823-3021G                   rgf+21 
+RAJ      18:23:40.7213            8    rgf+21
+DECJ     -30:21:35.63             5    rgf+21
+PMRA     0.12                     3    vb21 
+PMDEC    -6.94                    3    vb21 
+DM       86.1890                  10   zal+25
+F0       164.1687455850           10   rgf+21
+PEPOCH   58700                         rgf+21
+F1       4.8E-16                  6    rgf+21
+PX       0.130                    12   vb21 
+ASSOC    GC:NGC6624
+@
+PSRJ     J1823-3021H                   rgf+21 
+RAJ      18:23:40.48                   rgf+21
+DECJ     -30:21:39.90                  rgf+21
+PMRA     0.12                     3    vb21 
+PMDEC    -6.94                    3    vb21 
+DM       86.85                         rgf+21
+PX       0.130                    12   vb21 
+ASSOC    GC:NGC6624
+@
+PSRJ     J1824-2452A 
+PMRA     -0.28                    3    vb21 
+PMDEC    -8.92                    3    vb21 
+DM       119.89918                9    zal+25
+F0       327.405572743031         7    rsc+21
+PEPOCH   55683                         rsc+21
+F1       -1.735323E-13            3    rsc+21
+PX       0.200                    11   vb21 
+ASSOC    GC:M28(NGC6626),GRS:4FGL_J1824.6-2452[aab+22],XRS:[bsp+03]
+@
+PSRJ     J1824-2452B                   fre08 
+RAJ      18:24:32.81                   ng06 
+DECJ     -24:52:11.20                  ng06 
+PMRA     -0.28                    3    vb21 
+PMDEC    -8.92                    3    vb21 
+DM       119.313                  4    zal+25
+PEPOCH   54100                         fre08
+PX       0.200                    11   vb21 
+ASSOC    GC:M28(NGC6626)
+@
+PSRJ     J1824-2452C                   fre08 
+RAJ      18:24:32.81                   ng06 
+DECJ     -24:52:11.20                  ng06 
+PMRA     -0.28                    3    vb21 
+PMDEC    -8.92                    3    vb21 
+DM       120.5558                 7    zal+25
+PEPOCH   54100                         fre08
+PX       0.200                    11   vb21 
+ASSOC    GC:M28(NGC6626),XRS:[bvs+11]
+@
+PSRJ     J1824-2452D                   fre08 
+RAJ      18:24:32.81                   ng06 
+DECJ     -24:52:11.20                  ng06 
+PMRA     -0.28                    3    vb21 
+PMDEC    -8.92                    3    vb21 
+DM       120.01                   7    zal+25
+PEPOCH   54100                         fre08
+PX       0.200                    11   vb21 
+ASSOC    GC:M28(NGC6626),XRS:[bvs+11]
+@
+PSRJ     J1824-2452E                   fre08 
+RAJ      18:24:32.81                   ng06 
+DECJ     -24:52:11.20                  ng06 
+PMRA     -0.28                    3    vb21 
+PMDEC    -8.92                    3    vb21 
+DM       119.8                         fre08
+PEPOCH   54100                         fre08
+PX       0.200                    11   vb21 
+ASSOC    GC:M28(NGC6626),XRS:(?)[bvs+11]
+@
+PSRJ     J1824-2452F                   fre08 
+RAJ      18:24:32.81                   ng06 
+DECJ     -24:52:11.20                  ng06 
+PMRA     -0.28                    3    vb21 
+PMDEC    -8.92                    3    vb21 
+DM       123.8                         fre08
+PEPOCH   54100                         fre08
+PX       0.200                    11   vb21 
+ASSOC    GC:M28(NGC6626),XRS:[bvs+11]
+@
+PSRJ     J1824-2452G                   fre08 
+RAJ      18:24:32.81                   ng06 
+DECJ     -24:52:11.20                  ng06 
+PMRA     -0.28                    3    vb21 
+PMDEC    -8.92                    3    vb21 
+DM       119.668                  6    zal+25
+PEPOCH   54100                         fre08
+PX       0.200                    11   vb21 
+ASSOC    GC:M28(NGC6626),XRS:(?)[bvs+11]
+@
+PSRJ     J1824-2452H                   fre08 
+RAJ      18:24:32.81                   ng06 
+DECJ     -24:52:11.20                  ng06 
+PMRA     -0.28                    3    vb21 
+PMDEC    -8.92                    3    vb21 
+DM       121.5                         fre08
+PEPOCH   54100                         fre08
+PX       0.200                    11   vb21 
+ASSOC    GC:M28(NGC6626),OPT:COM-M28H[pdf+10],XRS:[bvs+11]
+@
+PSRJ     J1824-2452I                   fre08 
+RAJ      18:24:32.53              4    pfb+13
+DECJ     -24:52:08.6              6    pfb+13
+PMRA     -0.28                    3    vb21 
+PMDEC    -8.92                    3    vb21 
+DM       119                           fre08
+PEPOCH   56386.0                       pfb+13
+PX       0.200                    11   vb21 
+ASSOC    GC:M28(NGC6626),XRS:IGR_J18245-2452[pfb+13]
+@
+PSRJ     J1824-2452J                   fre08 
+RAJ      18:24:32.81                   ng06 
+DECJ     -24:52:11.20                  ng06 
+PMRA     -0.28                    3    vb21 
+PMDEC    -8.92                    3    vb21 
+DM       119.219                  2    zal+25
+PEPOCH   54100                         fre08
+PX       0.200                    11   vb21 
+ASSOC    GC:M28(NGC6626),XRS:[bvs+11]
+@
+PSRJ     J1824-2452K                   fre08 
+RAJ      18:24:32.81                   ng06 
+DECJ     -24:52:11.20                  ng06 
+PMRA     -0.28                    3    vb21 
+PMDEC    -8.92                    3    vb21 
+DM       119.519                  4    zal+25
+PEPOCH   54100                         fre08
+PX       0.200                    11   vb21 
+ASSOC    GC:M28(NGC6626),XRS:[bvs+11]
+@
+PSRJ     J1824-2452L                   fre08 
+RAJ      18:24:32.81                   ng06 
+DECJ     -24:52:11.20                  ng06 
+PMRA     -0.28                    3    vb21 
+PMDEC    -8.92                    3    vb21 
+DM       119                           fre08
+PEPOCH   54100                         fre08
+PX       0.200                    11   vb21 
+ASSOC    GC:M28(NGC6626)
+@
+PSRJ     J1824-2452M                   dpr+22 
+RAJ      18:24:33.1835            5    dpr+22
+DECJ     -24:52:08.2              23    dpr+22
+PMRA     -0.28                    3    vb21 
+PMDEC    -8.92                    3    vb21 
+DM       119.352                  11   dpr+22
+F0       209.01767906222          3    dpr+22
+PEPOCH   56450                         dpr+22
+F1       -5.36572E-15             12   dpr+22
+PX       0.200                    11   vb21 
+ASSOC    GC:M28(NGC6626)[dpr+22]
+@
+PSRJ     J1824-2452N                   dpr+22 
+RAJ      18:24:33.1418            2    dpr+22
+DECJ     -24:52:11.89             3    dpr+22
+PMRA     -0.28                    3    vb21 
+PMDEC    -8.92                    3    vb21 
+DM       119.321                  3    dpr+22
+F0       298.251728579395         9    dpr+22
+PEPOCH   56450                         dpr+22
+F1       -1.416227E-14            3    dpr+22
+PX       0.200                    11   vb21 
+ASSOC    GC:M28(NGC6626)[dpr+22]
+@
+PSRJ     J1831-6503                    tcb+26 
+RAJ      18:31:04.3228565         42960    tcb+26
+DECJ     -65:03:14.04336          4284    tcb+26
+PMRA     -5.5                     4    tcb+26
+PMDEC    -2.7                     6    tcb+26
+DM       25.715                        tcb+26
+F0       539.623143319            10   tcb+26
+PEPOCH   60000                         tcb+26
+F1       -6.3E-16                 33   tcb+26
+PX       0                             tcb+26
+ASSOC    TDB:J1831.1-6503[tcb+26]
+@
+PSRJ     J1832-0836                    bbb+13 
+DM       28.19076                 4    xjx+25
+F0       367.7671211299739        6    aab+21a
+PEPOCH   57138.0                       aab+21a
+F1       -1.11907E-15             4    aab+21a
+PX       0.48                     14   aab+21a
+ASSOC    XRS:[pb15]
+@
+PSRJ     J1833-0338 
+RAJ      18:33:41.8945            1    dgb+19
+DECJ     -03:39:04.258            1    dgb+19
+PMRA     -17.34                   9    dgb+19
+PMDEC    15.0                     3    dgb+19
+DM       234.372                  5    kjk+24
+F0       1.456156651265           2    kjk+24
+PEPOCH   59400                         kjk+24
+F1       -8.81273E-14             3    jbv+19
+PX       0.40                     6    dgb+19
+@
+PSRJ     J1835-3259A                   drr11 
+RAJ      18:35:44                      drr11
+DECJ     -32:59:25                     drr11
+PMRA     -5.48                    3    vb21 
+PMDEC    -4.27                    3    vb21 
+DM       63.35                         drr11
+PEPOCH   55196                         drr11
+PX       0.119                    12   vb21 
+ASSOC    GC:NGC6652[drr11]
+@
+PSRJ     J1835-3259B                   grf+22 
+RAJ      18:35:45.4704            1    grf+22
+DECJ     -32:59:25.48             1    grf+22
+PMRA     -5.48                    3    vb21 
+PMDEC    -4.27                    3    vb21 
+DM       63.5083                  6    grf+22
+F0       546.36058616286          10   grf+22
+PEPOCH   58736.72                      grf+22
+F1       -1.29620E-14             10   grf+22
+PX       0.119                    12   vb21 
+ASSOC    GC:NGC6652[grf+22]
+@
+PSRJ     J1836-2354A                   lrfs11 
+RAJ      18:36:25.4452            1    lrfs11
+DECJ     -23:54:52.39             3    lrfs11
+PMRA     9.85                     3    vb21 
+PMDEC    -5.62                    3    vb21 
+DM       89.1252                  3    zal+25
+PEPOCH   55000                         lrfs11
+PX       0.306                    10   vb21 
+ASSOC    GC:M22(NGC6656)
+@
+PSRJ     J1836-2354B                   lrfs11 
+RAJ      18:36:24.351             3    lrfs11
+DECJ     -23:54:28.7              7    lrfs11
+PMRA     9.85                     3    vb21 
+PMDEC    -5.62                    3    vb21 
+DM       93.3                     2    lrfs11
+PEPOCH   55000                         lrfs11
+PX       0.306                    10   vb21 
+ASSOC    GC:M22(NGC6656)
+@
+PSRJ     J1840+5640 
+RAJ      18:40:44.5372            1    dgb+19
+DECJ     +56:40:54.852            1    dgb+19
+PMRA     -31.21                   3    dgb+19
+PMDEC    -29.10                   6    dgb+19
+DM       26.77163                 17   bkk+16
+F0       0.6050112405059          7    hlk+04
+PEPOCH   48717.0                       hlk+04
+F1       -5.47161E-16             5    hlk+04
+PX       0.69                     4    dgb+19
+@
+PSRJ     J1843-1113                    hfs+04 
+RAJ      18:43:41.261937          7    abb+23
+DECJ     -11:13:31.0684           5    abb+23
+PMRA     -1.99                    2    abb+23
+PMDEC    -3.00                    7    abb+23
+DM       59.95797                 13   sbm+22
+F0       541.809745036152         5    abb+23
+PEPOCH   55000                         abb+23
+F1       -2.80559E-15             3    abb+23
+PX       0.8                      3    mmb+23
+ASSOC    GRS:4FGL_J1843.7-1114[aab+22]
+@
+PSRJ     J1853+1303                    fsk+04 
+PMRA     -1.62                    2    dds+23
+PMDEC    -2.96                    4    dds+23
+DM       30.57140                 8    xjx+25
+F0       244.391377738396         3    aab+21a
+PEPOCH   56823.0                       aab+21a
+F1       -5.2065E-16              6    aab+21a
+PX       0.53                     7    dds+23
+@
+PSRJ     J1853-0842A                   ypr+21 
+RAJ      18:53:04.07403           2    lpz+25
+DECJ     -08:42:28.264            1    lpz+25
+PMRA     3.36                     3    vb21 
+PMDEC    -4.44                    3    vb21 
+DM       155.1407                 2    lpz+25
+F0       465.23897161367          2    lpz+25
+PEPOCH   58685.702931                  lpz+25
+F1       5.200E-16                7    lpz+25
+PX       0.146                    11   vb21 
+ASSOC    GC:NGC6712[ypr+21],GC:NGC6712[lpz+25]
+@
+PSRJ     J1856-3754                    tm07 
+RAJ      18:56:35.41              16    wm97 
+DECJ     -37:54:35.8              2    wm97a
+PMRA     325.9                    3    wel+10
+PMDEC    -59.22                   18   wel+10
+F0       0.1417393685             5    vk08 
+PEPOCH   53000.0                       vk08 
+F1       -5.98E-16                14   vk08 
+PX       8.2                      9    wel+10
+ASSOC    XRS:RX_J1856.5-3754,OPT:[kkvh11]
+@
+PSRJ     J1857+0943 
+RAJ      18:57:36.390620          1    abb+23
+DECJ     +09:43:17.20712          4    abb+23
+PMRA     -2.670                   3    abb+23
+PMDEC    -5.428                   6    abb+23
+DM       13.29843                 4    xjx+25
+F0       186.4940783438289        5    rsc+21
+PEPOCH   55637                         rsc+21
+F1       -6.20522E-16             4    abb+23
+PX       0.89                     6    abb+23
+@
+PSRJ     J1900-2600 
+RAJ      19:00:47.582             4    hlk+04
+DECJ     -26:00:43.8              5    hlk+04
+PMRA     -19.9                    3    fgbc99
+PMDEC    -47.3                    9    fgbc99
+DM       37.994                   5    hlk+04
+F0       1.6334285612669          17   hlk+04
+PEPOCH   48891.0                       hlk+04
+F1       -5.45714E-16             12   hlk+04
+PX       0.5                      6    fgbc99
+@
+PSRJ     J1901-0906                    lml+98 
+RAJ      19:01:53.0087            3    dgb+19
+DECJ     -09:06:11.146            10    dgb+19
+PMRA     -7.54                    4    dgb+19
+PMDEC    -18.2                    2    dgb+19
+DM       72.609                   7    kjk+24
+F0       0.5611895882533          7    kjk+24
+PEPOCH   59400                         kjk+24
+F1       -5.15952E-16             13   hlk+04
+PX       0.52                     5    dgb+19
+@
+PSRJ     J1904+0553_P                  hww+21 
+RAJ      19:04:16.82283           4    why+25
+DECJ     +05:53:53.6127           9    why+25
+PMRA     -5.5                     6    why+25
+PMDEC    -6.2                     17   why+25
+DM       164.275                  2    why+25
+F0       203.77706071885          2    why+25
+PEPOCH   59500                         why+25
+F1       -5.296E-16               8    why+25
+PX       4.5                      17   why+25
+@
+PSRJ     J1905+0154A                   hrs+07 
+RAJ      19:05:15.4               4    hrs+07
+DECJ     +01:54:33                22    hrs+07
+PMRA     -2.83                    3    vb21 
+PMDEC    -6.01                    3    vb21 
+DM       193.692                  8    hrs+07
+PEPOCH   53735                         hrs+07
+PX       0.138                    12   vb21 
+ASSOC    GC:NGC6749
+@
+PSRJ     J1909-3744                    jbv+03 
+RAJ      19:09:47.4335785         8    abb+23
+DECJ     -37:44:14.51579          3    abb+23
+PMRA     -9.5230                  10   abb+23
+PMDEC    -35.780                  5    abb+23
+DM       10.39077                 4    sbm+22
+F0       339.31568712988951       10   rsc+21
+PEPOCH   55635                         rsc+21
+F1       -1.614814E-15            5    rsc+21
+PX       0.860                    10   rsc+21
+@
+PSRJ     J1910+1256                    fsk+04 
+RAJ      19:10:9.701454           7    abb+23
+DECJ     +12:56:25.4868           2    abb+23
+PMRA     0.24                     2    abb+23
+PMDEC    -7.10                    3    abb+23
+DM       38.06725                 5    xjx+25
+F0       200.6588052942980        4    aab+21a
+PEPOCH   56398.0                       aab+21a
+F1       -3.89748E-16             9    aab+21a
+PX       0.36                     6    dds+23
+@
+PSRJ     J1910-5320                    dbc+24 
+RAJ      19:10:49.12053           1    dbc+24
+DECJ     -53:20:57.1205           2    dbc+24
+PMRA     1.7                      2    dbc+24
+PMDEC    -6.8                     2    dbc+24
+DM       24.42                         dbc+24
+F0       428.7490184657           3    dbc+24
+PEPOCH   59760                         dbc+24
+F1       -6.80E-15                7    dbc+24
+PX       -0.4                     3    dbc+24
+@
+PSRJ     J1910-5959A                   dlm+01 
+RAJ      19:11:42.74680           2    cvf+23
+DECJ     -59:58:26.9850           3    cvf+23
+PMRA     -3.16                    3    vb21 
+PMDEC    -4.03                    3    vb21 
+DM       33.6768                  3    zal+25
+F0       306.16744090851          7    cvf+23
+PEPOCH   59451                         cvf+23
+F1       2.7407E-16               7    cvf+23
+PX       0.254                    10   vb21 
+ASSOC    GC:NGC6752,XRS:[fhc+14]
+@
+PSRJ     J1910-5959B                   dpf+02 
+RAJ      19:10:52.0556            5    cpl+06
+DECJ     -59:59:00.861            6    cpl+06
+PMRA     -3.16                    3    vb21 
+PMDEC    -4.03                    3    vb21 
+DM       33.2950                  10   zal+25
+PEPOCH   52000.0                       cpl+06
+PX       0.254                    10   vb21 
+ASSOC    GC:NGC6752,XRS:[bgh+06],XRS:[fhc+14]
+@
+PSRJ     J1910-5959C                   dpf+02 
+RAJ      19:11:05.5552            4    cpl+06
+DECJ     -60:00:59.700            4    cpl+06
+PMRA     -3.16                    3    vb21 
+PMDEC    -4.03                    3    vb21 
+DM       33.2817                  4    zal+25
+PEPOCH   51910.0                       cpl+06
+PX       0.254                    10   vb21 
+ASSOC    GC:NGC6752,XRS:[bgh+06],XRS:[fhc+14]
+@
+PSRJ     J1910-5959D                   dpf+02 
+RAJ      19:10:52.4163            5    cpl+06
+DECJ     -59:59:05.479            5    cpl+06
+PMRA     -3.16                    3    vb21 
+PMDEC    -4.03                    3    vb21 
+DM       33.2970                  10   zal+25
+PEPOCH   51910.0                       cpl+06
+PX       0.254                    10   vb21 
+ASSOC    GC:NGC6752,XRS:[bgh+06],XRS:[fhc+14]
+@
+PSRJ     J1910-5959E                   dpf+02 
+RAJ      19:10:52.1572            6    cpl+06
+DECJ     -59:59:02.087            7    cpl+06
+PMRA     -3.16                    3    vb21 
+PMDEC    -4.03                    3    vb21 
+DM       33.3250                  5    zal+25
+PEPOCH   51910.0                       cpl+06
+PX       0.254                    10   vb21 
+ASSOC    GC:NGC6752,XRS:[fhc+14]
+@
+PSRJ     J1910-5959F                   rgf+21 
+RAJ      19:10:52.066             3    rgf+21
+DECJ     -59:59:09.30             3    rgf+21
+PMRA     -3.16                    3    vb21 
+PMDEC    -4.03                    3    vb21 
+DM       33.2224                  5    zal+25
+F0       117.8481780116           2    rgf+21
+PEPOCH   58700                         rgf+21
+F1       -1.02942E-14             9    rgf+21
+PX       0.254                    10   vb21 
+ASSOC    GC:NGC6752
+@
+PSRJ     J1911+0101A 
+RAJ      19:11:11.08957           4    fhn+05
+DECJ     +01:02:09.741            2    fhn+05
+PMRA     -1.11                    3    vb21 
+PMDEC    -3.62                    3    vb21 
+DM       202.678                  3    fhn+05
+PEPOCH   53000                         fhn+05
+PX       0.132                    11   vb21 
+ASSOC    GC:NGC6760,OPT:[bvvh03]
+@
+PSRJ     J1911+0101B                   fhn+05 
+RAJ      19:11:12.5725            4    fhn+05
+DECJ     +01:01:50.44             2    fhn+05
+PMRA     -1.11                    3    vb21 
+PMDEC    -3.62                    3    vb21 
+DM       196.69                   2    fhn+05
+PEPOCH   53000                         fhn+05
+PX       0.132                    11   vb21 
+ASSOC    GC:NGC6760
+@
+PSRJ     J1911+1347                    fsk+04 
+RAJ      19:11:55.204694          3    abb+23
+DECJ     +13:47:34.38383          6    abb+23
+PMRA     -2.900                   5    abb+23
+PMDEC    -3.684                   9    abb+23
+DM       30.97835                 3    xjx+25
+F0       216.1712305730160        3    aab+21a
+PEPOCH   57206.0                       aab+21a
+F1       -7.90860E-16             10   abb+23
+PX       0.40                     9    abb+23
+@
+PSRJ     J1911-1114                    llb+96 
+RAJ      19:11:49.28233           3    dcl+16
+DECJ     -11:14:22.481            3    dcl+16
+PMRA     -13.70                   10   dds+23
+PMDEC    -10.2                    4    dds+23
+DM       30.96652                 13   xjx+25
+PEPOCH   55000                         dcl+16
+PX       0.37                     14   dds+23
+ASSOC    XRS:[pb15]
+@
+PSRJ     J1912+2104 
+RAJ      19:12:43.3391            1    dgb+19
+DECJ     +21:04:33.926            1    dgb+19
+PMRA     -11.37                   6    dgb+19
+PMDEC    -5.80                    10   dgb+19
+DM       88.596                   7    bkk+16
+F0       0.4478342454993          15   hlk+04
+PEPOCH   48740.0                       hlk+04
+F1       -2.041156E-15            8    hlk+04
+PX       0.09                     9    dgb+19
+@
+PSRJ     J1913+1400 
+RAJ      19:13:24.3527            1    dgb+19
+DECJ     +14:00:52.559            1    dgb+19
+PMRA     -5.28                    6    dgb+19
+PMDEC    -8.94                    5    dgb+19
+DM       145.052                  5    hlk+04
+F0       1.9176434213700          7    kjk+24
+PEPOCH   59400                         kjk+24
+F1       -2.95978E-15             5    kjk+24
+PX       0.19                     3    dgb+19
+@
+PSRJ     J1915+1606 
+RAJ      19:15:27.99942           3    wh16 
+DECJ     +16:06:27.3868           5    wh16 
+PMRA     -0.72                    11   dwnc18
+PMDEC    -0.03                    14   dwnc18
+DM       168.770                  10   tw82 
+F0       16.940537785677          3    wh16 
+PEPOCH   52984.0                       wh16 
+F1       -2.47330E-15             10   wh16 
+PX       0.24                     7    dwnc18
+@
+PSRJ     J1917+1353 
+RAJ      19:17:39.7864            1    dgb+19
+DECJ     +13:53:57.077            1    dgb+19
+PMRA     -1.28                    5    dgb+19
+PMDEC    3.81                     6    dgb+19
+DM       94.5783                  19   kjk+24
+F0       5.1377698913332          18   kjk+24
+PEPOCH   59400                         kjk+24
+F1       -1.900103E-13            7    hlk+04
+PX       0.17                     4    dgb+19
+@
+PSRJ     J1918-0642                    eb01b 
+RAJ      19:18:48.033123          3    abb+23
+DECJ     -06:42:34.8895           1    abb+23
+PMRA     -7.124                   5    abb+23
+PMDEC    -5.96                    2    abb+23
+DM       26.58877                 4    xjx+25
+F0       130.78951613875947       16   abb+18
+PEPOCH   55330.0                       abb+18
+F1       -4.39475E-16             3    abb+18
+PX       0.75                     7    abb+23
+@
+PSRJ     J1919+0021 
+RAJ      19:19:50.6715            1    dgb+19
+DECJ     +00:21:39.722            2    dgb+19
+PMRA     10.11                    9    dgb+19
+PMDEC    -4.70                    9    dgb+19
+DM       90.205                   11   kjk+24
+F0       0.7859985325964          15   kjk+24
+PEPOCH   59400                         kjk+24
+F1       -4.74161E-15             10   kjk+24
+PX       0.17                     4    dgb+19
+@
+PSRJ     J1923+2515                    lbr+13 
+DM       18.86027                 12   xjx+25
+F0       263.9807142255208        5    aab+21a
+PEPOCH   56859.0                       aab+21a
+F1       -6.65848E-16             15   aab+21a
+PX       0.8                      3    aab+21a
+@
+PSRJ     J1930+2441                    pkr+19 
+RAJ      19:30:45.39844           6    pkr+19
+DECJ     +24:41:01.564            1    pkr+19
+PMDEC    -10                      3    pkr+19
+DM       69.5720                  10   pkr+19
+F0       173.38814681699          2    pkr+19
+PEPOCH   58177.0                       pkr+19
+F1       -2.60E-16                2    pkr+19
+PX       16                       6    pkr+19
+@
+PSRJ     J1932+1059 
+RAJ      19:32:14.0570            8    jbv+19
+DECJ     +10:59:33.38             2    jbv+19
+PMRA     94.09                    11   ccv+04
+PMDEC    42.99                    16   ccv+04
+DM       3.18321                  16   bkk+16
+F0       4.4146421450799          14   kjk+24
+PEPOCH   59400                         kjk+24
+F1       -2.25455E-14             3    jbv+19
+PX       2.77                     7    ccv+04
+@
+PSRJ     J1933-6211                    jbo+07 
+RAJ      19:33:32.413992          2    gvf+23
+DECJ     -62:11:46.70233          9    gvf+23
+PMRA     -5.620                   10   gvf+23
+PMDEC    11.09                    3    gvf+23
+DM       11.51476                 12   sbm+22
+F0       282.212313459989         3    gvf+23
+PEPOCH   58831                         gvf+23
+F1       -3.0830E-16              2    gvf+23
+PX       0.7                      2    sbf+24
+@
+PSRJ     J1935+1616 
+RAJ      19:35:47.8259            1    cbv+09
+DECJ     +16:16:39.986            2    cbv+09
+PMRA     1.13                     13   cbv+09
+PMDEC    -16.09                   15   cbv+09
+DM       158.6394                 10   kjk+24
+F0       2.7874942067382          7    kjk+24
+PEPOCH   59400                         kjk+24
+F1       -4.6642103E-14           11   hlk+04
+PX       0.22                     12   cbv+09
+@
+PSRJ     J1937+2544 
+RAJ      19:37:01.2544            1    dgb+19
+DECJ     +25:44:13.436            1    dgb+19
+PMRA     -10.04                   4    dgb+19
+PMDEC    -13.06                   4    dgb+19
+DM       53.221                   5    hlk+04
+F0       4.975614452810           4    hlk+04
+PEPOCH   49703.0                       hlk+04
+F1       -1.591652E-14            3    hlk+04
+PX       0.32                     3    dgb+19
+@
+PSRJ     J1939+2134 
+PMRA     0.074                    2    dds+23
+PMDEC    -0.410                   3    dds+23
+DM       71.01515                 2    sbm+22
+F0       641.928222127829         8    rsc+21
+PEPOCH   55656                         rsc+21
+F1       -4.330987E-14            4    rsc+21
+PX       0.35                     3    dds+23
+@
+PSRJ     J1944+0907                    clm+05 
+DM       24.3584                  4    xjx+25
+F0       192.8565208431179        5    aab+21a
+PEPOCH   56209.0                       aab+21a
+F1       -6.44814E-16             7    aab+21a
+PX       0.6                      3    aab+21a
+@
+PSRJ     J1946+3417                    bck+13 
+DM       110.20096                12   xjx+25
+F0       315.443563681749         7    aab+21a
+PEPOCH   57449.0                       aab+21a
+F1       -3.148E-16               3    aab+21a
+PX       -0.3                     10   aab+21a
+ASSOC    GRS:[sbc+19]
+@
+PSRJ     J1946-5403                    ckr+15 
+RAJ      19:46:34.497             3    aab+22
+DECJ     -54:03:42.51             4    aab+22
+DM       23.7314                  2    sbm+22
+PEPOCH   56657                         ckr+15
+PX       0.81                     11   sbf+24
+ASSOC    GRS:4FGL_J1946.5-5402[aab+22]
+@
+PSRJ     J1953+1846A                   hrs+07 
+RAJ      19:53:46.41603           1    lpz+25
+DECJ     +18:47:04.7796           3    lpz+25
+PMRA     -3.42                    3    vb21 
+PMDEC    -2.66                    3    vb21 
+DM       117.334                  2    lpz+25
+F0       204.57006473144          5    lpz+25
+PEPOCH   52812.0000                    lpz+25
+F1       -2.03401E-15             8    lpz+25
+PX       0.251                    11   vb21 
+ASSOC    GC:M71(NGC6838)[hrs+07],GC:M71[lpz+25]
+@
+PSRJ     J1953+1846B                   pqm+21 
+RAJ      19:53:50.348             1    lpz+25
+DECJ     +18:48:07.60             3    lpz+25
+PMRA     -3.42                    3    vb21 
+PMDEC    -2.66                    3    vb21 
+DM       119.17                   6    lpz+25
+F0       12.515752038663          9    lpz+25
+PEPOCH   59579.2426                    lpz+25
+F1       -1.578E-16               5    lpz+25
+PX       0.251                    11   vb21 
+ASSOC    GC:M71(NGC6838)[pqm+21],GC:M71[lpz+25]
+@
+PSRJ     J1953+1846C                   pqm+21 
+RAJ      19:53:51.642             7    lpz+25
+DECJ     +18:48:05.5              4    lpz+25
+PMRA     -3.42                    3    vb21 
+PMDEC    -2.66                    3    vb21 
+DM       117.55                   6    lpz+25
+F0       34.56285133892           3    lpz+25
+PEPOCH   59579.2426                    lpz+25
+F1       -4.82E-17                6    lpz+25
+PX       0.251                    11   vb21 
+ASSOC    GC:M71(NGC6838)[pqm+21],GC:M71[lpz+25]
+@
+PSRJ     J1953+1846D                   pqm+21 
+RAJ      19:53:46.8298            8    lpz+25
+DECJ     +18:47:47.04             2    lpz+25
+PMRA     -3.42                    3    vb21 
+PMDEC    -2.66                    3    vb21 
+DM       118.40                   10   lpz+25
+F0       9.932556374070           10   lpz+25
+PEPOCH   59579.2426                    lpz+25
+F1       -7.9E-18                 3    lpz+25
+PX       0.251                    11   vb21 
+ASSOC    GC:M71(NGC6838)[pqm+21],GC:M71[lpz+25]
+@
+PSRJ     J1955+2908 
+DM       104.49092                17   xjx+25
+F0       163.0479129097612        7    aab+21a
+PEPOCH   56833.0                       aab+21a
+F1       -7.9062E-16              3    aab+21a
+PX       -0.10                    70   aab+21a
+@
+PSRJ     J2006-0807 
+RAJ      20:06:16.3650            1    dgb+19
+DECJ     -08:07:02.167            3    dgb+19
+PMRA     -6.19                    5    dgb+19
+PMDEC    -10.59                   15   dgb+19
+DM       32.39                    3    hlk+04
+F0       1.721551635017           7    hlk+04
+PEPOCH   49766.0                       hlk+04
+F1       -1.3637E-16              7    hlk+04
+PX       0.38                     6    dgb+19
+@
+PSRJ     J2010-1323                    jbo+07 
+DM       22.16240                 6    xjx+25
+F0       191.45091203803440       15   aab+21a
+PEPOCH   56511.0                       aab+21a
+F1       -1.76854E-16             5    aab+21a
+PX       0.32                     11   sbf+24
+@
+PSRJ     J2017+0603                    cgj+11 
+DM       23.92344                 9    abb+18
+F0       345.2781364654948        12   abb+18
+PEPOCH   56682.0                       abb+18
+F1       -9.5291E-16              8    abb+18
+PX       0.4                      2    abb+18
+ASSOC    GRS:4FGL_J2017.4+0602[aab+22],XRS:[pb15]
+@
+PSRJ     J2018+2839 
+RAJ      20:18:03.8333            9    hlk+04
+DECJ     28:39:54.212             16    hlk+04
+PMRA     -2.6                     2    bbgt02
+PMDEC    -6.2                     4    bbgt02
+DM       14.1977                  6    srb+15
+F0       1.792264113565           2    hlk+04
+PEPOCH   46384.0                       hlk+04
+F1       -4.75747E-16             5    hlk+04
+PX       1.03                     10   bbgt02
+@
+PSRJ     J2022+2854 
+RAJ      20:22:37.0671            7    hlk+04
+DECJ     28:54:23.104             11    hlk+04
+PMRA     -4.4                     5    bbgt02
+PMDEC    -23.6                    3    bbgt02
+DM       24.63109                 18   bkk+16
+F0       2.912037613413           11   hlk+04
+PEPOCH   49692.0                       hlk+04
+F1       -1.606270E-14            11   hlk+04
+PX       0.37                     12   bbgt02
+@
+PSRJ     J2022+5154 
+RAJ      20:22:49.8730            12    hlk+04
+DECJ     51:54:50.233             11    hlk+04
+PMRA     -5.23                    17   bbgt02
+PMDEC    11.5                     3    bbgt02
+DM       22.5497                  6    bkk+16
+F0       1.88965575261            6    hlk+04
+PEPOCH   46640.0                       hlk+04
+F1       -1.093868E-14            15   hlk+04
+PX       0.50                     7    bbgt02
+@
+PSRJ     J2032+4127                    aaa+09c 
+RAJ      20:32:13.119             2    hnl+17
+DECJ     +41:27:24.31             9    hnl+17
+PMRA     -2.99                    5    jkc+18
+PMDEC    -0.74                    6    jkc+18
+DM       114.67                   4    hnl+17
+F0       6.980975                 9    hnl+17
+PEPOCH   55700.0                       hnl+17
+F1       -5.51E-13                12   hnl+17
+PX       0.69                     4    jkc+18
+ASSOC    GRS:4FGL_J2032.2+4127[aab+22],OPT:MT91_213(Cygnus_OB2)[lsk+15],XRS:[hnl+17]
+@
+PSRJ     J2033+1734                    rtj+96 
+DM       25.0689                  4    xjx+25
+F0       168.0966779772235        10   aab+21a
+PEPOCH   57212.0                       aab+21a
+F1       -3.1496E-16              6    aab+21a
+PX       1.0                      6    aab+21a
+@
+PSRJ     J2039-5617                    cnv+21 
+RAJ      20:39:34.9681            1    cnv+21
+DECJ     -56:17:09.268            1    cnv+21
+PMRA     4.2                      3    cnv+21
+PMDEC    -14.9                    3    cnv+21
+DM       24.57                    3    cms+21
+F0       377.22936337986          5    cnv+21
+PEPOCH   56100                         cnv+21
+F1       -2.0155E-15              6    cnv+21
+PX       0.4                      3    cnv+21
+ASSOC    GRS:4FGL_J2039.5-5617[aab+22]
+@
+PSRJ     J2043+1711                    hrm+11 
+DM       20.71497                 12   xjx+25
+F0       420.1894432148630        4    aab+21a
+PEPOCH   56846.0                       aab+21a
+F1       -9.25931E-16             10   aab+21a
+PX       0.72                     7    aab+21a
+ASSOC    GRS:4FGL_J2043.3+1711[aab+22]
+@
+PSRJ     J2046+1540 
+RAJ      20:46:39.3373            1    dgb+19
+DECJ     +15:40:33.558            1    dgb+19
+PMRA     -10.48                   6    dgb+19
+PMDEC    0.66                     6    dgb+19
+DM       39.8180                  5    bkk+16
+F0       0.8785140801273          9    hlk+04
+PEPOCH   48742.0                       hlk+04
+F1       -1.40711E-16             9    hlk+04
+PX       0.31                     8    dgb+19
+@
+PSRJ     J2046-0421 
+RAJ      20:46:00.1730            1    dgb+19
+DECJ     -04:21:26.256            2    dgb+19
+PMRA     10.76                    4    dgb+19
+PMDEC    -4.3                     3    dgb+19
+DM       35.977                   10   kjk+24
+F0       0.6464382699590          7    hlk+04
+PEPOCH   48739.0                       hlk+04
+F1       -6.14907E-16             7    hlk+04
+PX       0.16                     3    dgb+19
+@
+PSRJ     J2048-1616 
+RAJ      20:48:35.640637          40    dtbr09
+DECJ     -16:16:44.55350          15    dtbr09
+PMRA     113.16                   2    cbv+09
+PMDEC    -4.6                     3    cbv+09
+DM       11.456                   5    hlk+04
+F0       0.5097919243998          10   kjk+24
+PEPOCH   59400                         kjk+24
+F1       -2.847929E-15            8    hlk+04
+PX       1.05                     3    cbv+09
+@
+PSRJ     J2055+3630 
+RAJ      20:55:31.3521            1    cbv+09
+DECJ     +36:30:21.469            2    cbv+09
+PMRA     1.04                     4    cbv+09
+PMDEC    -2.46                    13   cbv+09
+DM       97.415                   6    bkk+16
+F0       4.514517006178           5    hlk+04
+PEPOCH   49361.0                       hlk+04
+F1       -7.52313E-15             4    hlk+04
+PX       0.17                     3    cbv+09
+@
+PSRJ     J2108+4516                    gac+21 
+RAJ      21:08:23.343153          15    gbv+21
+DECJ     +45:16:24.967733         12    gbv+21
+PMRA     -4.291                   15   gbv+21
+PMDEC    -4.912                   15   gbv+21
+DM       83.54                         afm+22
+F0       1.732408858793           5    afm+22
+PEPOCH   59000                         afm+22
+F1       -1.31127E-14             2    afm+22
+PX       0.306                    14   gbv+21
+@
+PSRJ     J2113+2754 
+RAJ      21:13:04.3506            1    dgb+19
+DECJ     +27:54:01.160            1    dgb+19
+PMRA     -27.96                   3    dgb+19
+PMDEC    -54.46                   7    dgb+19
+DM       25.11106                 18   bkk+16
+F0       0.8313576437031          8    hlk+04
+PEPOCH   48741.0                       hlk+04
+F1       -1.812877E-15            6    hlk+04
+PX       0.70                     2    dgb+19
+@
+PSRJ     J2113+4644 
+RAJ      21:13:24.3295            1    dgb+19
+DECJ     +46:44:08.844            1    dgb+19
+PMRA     9.50                     10   dgb+19
+PMDEC    8.84                     8    dgb+19
+DM       141.26                   9    hlk+04
+F0       0.985527729116           4    hlk+04
+PEPOCH   46614.0                       hlk+04
+F1       -6.94078E-16             11   hlk+04
+PX       0.46                     7    dgb+19
+@
+PSRJ     J2124-3358                    bjb+97 
+RAJ      21:24:43.847830          7    abb+23
+DECJ     -33:58:44.9196           2    abb+23
+PMRA     -14.090                  10   abb+23
+PMDEC    -50.32                   3    abb+23
+DM       4.5954                   3    sbm+22
+F0       202.7938936996200        10   rsc+21
+PEPOCH   55635                         rsc+21
+F1       -8.45929E-16             8    rsc+21
+PX       2.10                     10   abb+23
+ASSOC    GRS:4FGL_J2124.7-3358[aab+22]
+@
+PSRJ     J2129+1210A 
+RAJ      21:29:58.246512          4    kvf+14
+DECJ     +12:10:01.2339           1    kvf+14
+PMRA     -0.66                    3    vb21 
+PMDEC    -3.80                    3    vb21 
+DM       67.2260                  10   wpq+24
+F0       9.0363060726718          5    wpq+24
+PEPOCH   58598.012893                  wpq+24
+F1       1.713989E-15             9    wpq+24
+PX       0.097                    10   vb21 
+ASSOC    GC:M15(NGC7078),GC:M15[wpq+24]
+@
+PSRJ     J2129+1210B 
+RAJ      21:29:58.6280            1    wpq+24
+DECJ     12:10:00.283             7    wpq+24
+PMRA     -0.66                    3    vb21 
+PMDEC    -3.80                    3    vb21 
+DM       67.752                   5    zal+25
+F0       17.814819156216          5    wpq+24
+PEPOCH   58404.479166                  wpq+24
+F1       -3.02952E-15             6    wpq+24
+PX       0.097                    10   vb21 
+ASSOC    GC:M15(NGC7078),GC:M15[wpq+24]
+@
+PSRJ     J2129+1210C 
+RAJ      21:30:01.2042            1    jcj+06
+DECJ     +12:10:38.209            4    jcj+06
+PMRA     -0.66                    3    vb21 
+PMDEC    -3.80                    3    vb21 
+DM       67.13                    5    and93
+F0       32.7554227003            4    wpq+24
+PEPOCH   58404.483246                  wpq+24
+F1       -5.3523E-15              5    wpq+24
+PX       0.097                    10   vb21 
+ASSOC    GC:M15(NGC7078),GC:M15[wpq+24]
+@
+PSRJ     J2129+1210D 
+RAJ      21:29:58.2692            1    wpq+24
+DECJ     12:09:59.645             2    wpq+24
+PMRA     -0.66                    3    vb21 
+PMDEC    -3.80                    3    vb21 
+DM       67.277                   2    wpq+24
+F0       208.21173107090          3    wpq+24
+PEPOCH   58831.3534                    wpq+24
+F1       4.6391E-14               4    wpq+24
+PX       0.097                    10   vb21 
+ASSOC    GC:M15(NGC7078),GC:M15[wpq+24]
+@
+PSRJ     J2129+1210E 
+RAJ      21:29:58.18447           4    wpq+24
+DECJ     12:10:08.508             1    wpq+24
+PMRA     -0.66                    3    vb21 
+PMDEC    -3.80                    3    vb21 
+DM       66.5860                  10   wpq+24
+F0       214.987399714593         8    wpq+24
+PEPOCH   59883.353                     wpq+24
+F1       -8.57210E-15             10   wpq+24
+PX       0.097                    10   vb21 
+ASSOC    GC:M15(NGC7078),GC:M15[wpq+24]
+@
+PSRJ     J2129+1210F 
+RAJ      21:29:57.1783            1    wpq+24
+DECJ     12:10:02.818             2    wpq+24
+PMRA     -0.66                    3    vb21 
+PMDEC    -3.80                    3    vb21 
+DM       65.597                   2    wpq+24
+F0       248.32119058101          2    wpq+24
+PEPOCH   59933.331                     wpq+24
+F1       -1.6719E-15              4    wpq+24
+PX       0.097                    10   vb21 
+ASSOC    GC:M15(NGC7078),GC:M15[wpq+24]
+@
+PSRJ     J2129+1210G 
+RAJ      21:29:57.964             8    wpq+24
+DECJ     12:09:56.5               2    wpq+24
+PMRA     -0.66                    3    vb21 
+PMDEC    -3.80                    3    vb21 
+DM       66.4                     2    and93
+F0       26.553254549             6    wpq+24
+PEPOCH   47632.52                      wpq+24
+F1       -1.152E-15               6    wpq+24
+PX       0.097                    10   vb21 
+ASSOC    GC:M15(NGC7078),GC:M15[wpq+24]
+@
+PSRJ     J2129+1210H 
+RAJ      21:29:58.1828            3    wpq+24
+DECJ     12:09:59.291             5    wpq+24
+PMRA     -0.66                    3    vb21 
+PMDEC    -3.80                    3    vb21 
+DM       67.117                   5    wpq+24
+F0       148.2932725188           7    wpq+24
+PEPOCH   47632.52                      wpq+24
+F1       -4.702E-16               7    wpq+24
+PX       0.097                    10   vb21 
+ASSOC    GC:M15(NGC7078),GC:M15[wpq+24]
+@
+PSRJ     J2129+1210I                   pqm+21 
+RAJ      21:29:58.3                    har10a
+DECJ     +12:10:01                     har10a
+PMRA     -0.66                    3    vb21 
+PMDEC    -3.80                    3    vb21 
+DM       67.3                          pqm+21
+F0       195.228710               2    wpq+24
+PEPOCH   59995.156                     wpq+24
+PX       0.097                    10   vb21 
+ASSOC    GC:M15(NGC7078)[pqm+21],GC:M15[wpq+24]
+@
+PSRJ     J2129-0429                    hrm+11 
+RAJ      21:29:45.039             1    bkb+16
+DECJ     -04:29:06.81             8    bbc+24
+PMRA     12.30                    10   bbc+24
+PMDEC    10.10                    10   bbc+24
+DM       16.87710                 10   bbc+24
+PEPOCH   55750                         bbc+24
+PX       0.42                     9    jkc+18
+ASSOC    GRS:4FGL_J2129.8-0428[aab+22],OPT:[bkb+16],GRS:3FGL_J2129.6-0427[bbc+24]
+@
+PSRJ     J2129-5721                    llb+96 
+DM       31.8480                  4    sbm+22
+F0       268.3592272034145        7    rsc+21
+PEPOCH   55697                         rsc+21
+F1       -1.501807E-15            7    rsc+21
+PX       0.26                     17   rsc+21
+@
+PSRJ     J2133-0049A                   pqm+21 
+RAJ      21:33:27.0743            3    llw+25
+DECJ     -00:49:12.30             1    llw+25
+PMRA     3.44                     3    vb21 
+PMDEC    -2.16                    3    vb21 
+DM       43.444                   6    llw+25
+F0       98.52910098448           3    llw+25
+PEPOCH   59514.5                       llw+25
+F1       -1.6340E-15              4    llw+25
+PX       0.082                    11   vb21 
+ASSOC    GC:NGC7089(M2)[pqm+21],GC:NGC7089(M2)[llw+25]
+@
+PSRJ     J2133-0049B                   pqm+21 
+RAJ      21:33:26.7651            7    llw+25
+DECJ     -00:48:50.46             3    llw+25
+PMRA     3.44                     3    vb21 
+PMDEC    -2.16                    3    vb21 
+DM       43.726                   2    llw+25
+F0       143.37847196762          2    llw+25
+F1       1.0509E-15               8    llw+25
+PX       0.082                    11   vb21 
+ASSOC    GC:NGC7089(M2)[pqm+21],GC:NGC7089(M2)[llw+25]
+@
+PSRJ     J2133-0049C                   pqm+21 
+RAJ      21:33:28.7789            1    llw+25
+DECJ     -00:49:36.546            4    llw+25
+PMRA     3.44                     3    vb21 
+PMDEC    -2.16                    3    vb21 
+DM       44.074                   3    llw+25
+F0       332.78628361061          4    llw+25
+PEPOCH   58805.4                       llw+25
+F1       2.4532E-15               5    llw+25
+PX       0.082                    11   vb21 
+ASSOC    GC:NGC7089(M2)[pqm+21],GC:NGC7089(M2)[llw+25]
+@
+PSRJ     J2133-0049D                   pqm+21 
+RAJ      21:33:27.1756            6    llw+25
+DECJ     -00:49:33.12             2    llw+25
+PMRA     3.44                     3    vb21 
+PMDEC    -2.16                    3    vb21 
+DM       43.570                   2    llw+25
+F0       237.20655892966          8    llw+25
+PEPOCH   58852.3                       llw+25
+F1       -4.2864E-15              10   llw+25
+PX       0.082                    11   vb21 
+ASSOC    GC:NGC7089(M2)[pqm+21],GC:NGC7089(M2)[llw+25]
+@
+PSRJ     J2133-0049E                   pqm+21 
+RAJ      21:33:26.9486            6    llw+25
+DECJ     -00:49:28.53             2    llw+25
+PMRA     3.44                     3    vb21 
+PMDEC    -2.16                    3    vb21 
+DM       43.651                   2    llw+25
+F0       270.04262113057          8    llw+25
+PEPOCH   59486.5                       llw+25
+F1       -2.8610E-15              10   llw+25
+PX       0.082                    11   vb21 
+ASSOC    GC:NGC7089(M2)[pqm+21],GC:NGC7089(M2)[llw+25]
+@
+PSRJ     J2140-2310A                   rsb+04 
+RAJ      21:40:22.40610           46    rsb+04
+DECJ     -23:10:48.7936           97    rsb+04
+PMRA     -0.74                    3    vb21 
+PMDEC    -7.30                    3    vb21 
+DM       25.064                   5    rsb+04
+PEPOCH   52162.0                       rsb+04
+PX       0.136                    11   vb21 
+ASSOC    GC:M30(NGC7099)
+@
+PSRJ     J2140-2311B                   rsb+04 
+RAJ      21:40:22                 16    rsb+04
+DECJ     -23:10:47                270    rsb+04
+PMRA     -0.74                    3    vb21 
+PMDEC    -7.30                    3    vb21 
+DM       25.09                    12   rsb+04
+F0       77.003746                14   rsb+04
+PEPOCH   52161.997395                  rsb+04
+PX       0.136                    11   vb21 
+ASSOC    GC:M30(NGC7099)
+@
+PSRJ     J2144-3933                    mld+96 
+RAJ      21:44:12.060404          45    dtbr09
+DECJ     -39:33:56.88504          32    dtbr09
+PMRA     -57.9                    9    dtbr09
+PMDEC    -155.9                   6    dtbr09
+DM       3.350                    10   dsb+98
+PEPOCH   49016.0                       ymj99
+PX       6.0                      6    dtbr09
+@
+PSRJ     J2145-0750                    bhl+94 
+RAJ      21:45:50.457730          2    aks+26
+DECJ     -07:50:18.52879          13    aks+26
+PMRA     -9.71                    11   aks+26
+PMDEC    -8.77                    4    aks+26
+DM       9.00785                  14   xjx+25
+F0       62.29588783082522        9    rsc+21
+PEPOCH   55657                         rsc+21
+F1       -1.156186E-16            9    rsc+21
+PX       1.40                     8    rsc+21
+@
+PSRJ     J2149+6329 
+RAJ      21:49:58.7033            2    dgb+19
+DECJ     +63:29:44.277            2    dgb+19
+PMRA     15.81                    11   dgb+19
+PMDEC    11.16                    19   dgb+19
+DM       129.723                  6    bkk+16
+PEPOCH   43890.8                       btd82
+PX       0.36                     7    dgb+19
+@
+PSRJ     J2150+5247 
+RAJ      21:50:37.7499            1    dgb+19
+DECJ     +52:47:49.556            1    dgb+19
+PMRA     8.4                      2    dgb+19
+PMDEC    -4.5                     3    dgb+19
+DM       148.930                  4    hlk+04
+F0       3.010183406447           16   hlk+04
+PEPOCH   49693.0                       hlk+04
+F1       -9.157234E-14            13   hlk+04
+PX       0.07                     12   dgb+19
+@
+PSRJ     J2157+4017 
+RAJ      21:57:01.8495            1    cbv+09
+DECJ     +40:17:45.986            2    cbv+09
+PMRA     16.13                    10   cbv+09
+PMDEC    4.12                     12   cbv+09
+DM       71.124                   3    bkk+16
+F0       0.655623504347           5    hlk+04
+PEPOCH   49277.0                       hlk+04
+F1       -1.47546E-15             3    hlk+04
+PX       0.28                     6    cbv+09
+@
+PSRJ     J2212+2933 
+RAJ      22:12:23.3444            1    dgb+19
+DECJ     +29:33:05.411            1    dgb+19
+PMRA     -5.53                    8    dgb+19
+PMDEC    -11.34                   11   dgb+19
+DM       74.5213                  15   bkk+16
+F0       0.995428466049           3    hlk+04
+PEPOCH   49686.0                       hlk+04
+F1       -4.9065E-16              3    hlk+04
+PX       0.23                     9    dgb+19
+@
+PSRJ     J2214+3000                    rrc+11 
+DM       22.55644                 8    xjx+25
+F0       320.5922923290326        12   aab+21a
+PEPOCH   56885.0                       aab+21a
+F1       -1.51379E-15             4    aab+21a
+PX       1.7                      6    aab+21a
+ASSOC    GRS:4FGL_J2214.6+3000[aab+22],OPT:[sh14]
+@
+PSRJ     J2222-0137                    blr+13 
+RAJ      22:22:06.00015           1    ddfp24
+DECJ     -01:37:15.7251           4    gfg+21
+PMRA     44.707                   5    ddfp24
+PMDEC    -5.403                   12   ddfp24
+DM       3.2826                   2    gfg+21
+F0       30.47121379972710        10   gfg+21
+PEPOCH   58000                         gfg+21
+F1       -5.3896E-16              2    gfg+21
+PX       3.723                    13   ddfp24
+ASSOC    OPT:[blr+13],OPT:[kbd+14],XRS:[pb15]
+@
+PSRJ     J2225+6535 
+RAJ      22:25:52.8627            3    dgb+19
+DECJ     +65:35:36.371            1    dgb+19
+PMRA     147.2                    3    dgb+19
+PMDEC    126.50                   10   dgb+19
+DM       36.4436                  6    bkk+16
+F0       1.46511023680            2    ywml10
+PEPOCH   54420                         ywml10
+F1       -2.0737E-14              2    ywml10
+PX       1.2                      2    dgb+19
+ASSOC    XRS:[hb07b],OPT:Guitar_Nebula[crl93]
+@
+PSRJ     J2229+2643                    cam95a 
+DM       22.72851                 10   xjx+25
+F0       335.8162133708968        8    aab+21a
+PEPOCH   57212.0                       aab+21a
+F1       -1.7183E-16              5    aab+21a
+PX       0.2                      3    aab+21a
+@
+PSRJ     J2234+0611                    dsm+13 
+RAJ      22:34:23.073090          2    sfa+19
+DECJ     06:11:28.68633           7    sfa+19
+PMRA     25.30                    2    sfa+19
+PMDEC    9.71                     5    sfa+19
+DM       10.76582                 5    xjx+25
+F0       279.5965821510426        5    sfa+19
+PEPOCH   56794.093186                  sfa+19
+F1       -9.39200E-16             10   sfa+19
+PX       1.03                     4    sfa+19
+@
+PSRJ     J2234+0944                    rap+12 
+DM       17.83440                 6    xjx+25
+F0       275.7078326240904        10   aab+21b
+PEPOCH   57186.0                       aab+21b
+F1       -1.52792E-15             4    aab+21b
+PX       1.4                      3    aab+21b
+ASSOC    GRS:4FGL_J2234.7+0943[aab+22]
+@
+PSRJ     J2241-5236                    kjr+11 
+DM       11.41126                 3    sbm+22
+F0       457.3101495463383        2    rsc+21
+PEPOCH   56732                         rsc+21
+F1       -1.442296E-15            6    rsc+21
+PX       0.96                     4    rsc+21
+ASSOC    GRS:4FGL_J2241.7-5236[aab+22],XRS:
+@
+PSRJ     J2248-0101                    mld+96 
+RAJ      22:48:26.8859            1    dgb+19
+DECJ     -01:01:48.085            1    dgb+19
+PMRA     -10.50                   7    dgb+19
+PMDEC    -17.49                   19   dgb+19
+DM       29.031                   15   kjk+24
+F0       2.095411990345           9    hlk+04
+PEPOCH   50866.0                       hlk+04
+F1       -2.89505E-15             10   hlk+04
+PX       0.25                     6    dgb+19
+@
+PSRJ     J2256-1024                    hrm+11 
+RAJ      22:56:56.39294           7    csm+20
+DECJ     -10:24:34.385            3    csm+20
+PMRA     3.2                      11   csm+20
+PMDEC    -9                       3    csm+20
+DM       13.776020                3    csm+20
+F0       435.818755096939         4    csm+20
+PEPOCH   55549.0                       csm+20
+F1       -2.15646E-15             18   csm+20
+PX       0.48                     15   csm+20
+ASSOC    GRS:4FGL_J2256.8-1024[aab+22],OPT:[bvr+13]
+@
+PSRJ     J2302+4442                    cgj+11 
+RAJ      23:02:46.9787911         3    aks+26
+DECJ     44:42:22.06555           13    aks+26
+PMRA     0.0849                   5    aks+26
+PMDEC    -5.60                    4    aks+26
+DM       13.71841                 9    xjx+25
+F0       192.5919636477142        8    aab+21a
+PEPOCH   56947.0                       aab+21a
+F1       -5.1439E-16              4    aab+21a
+PX       0.4                      9    aab+21a
+ASSOC    GRS:4FGL_J2302.7+4443[aab+22],XRS:XMMUJ230247+444219,OPT:[kzz+18]
+@
+PSRJ     J2305+3100 
+RAJ      23:05:58.3212            1    dgb+19
+DECJ     +31:00:01.281            1    dgb+19
+PMRA     -3.70                    4    dgb+19
+PMDEC    -15.63                   11   dgb+19
+DM       49.5845                  12   bkk+16
+F0       0.634563531429           3    hlk+04
+PEPOCH   48714.0                       hlk+04
+F1       -1.164725E-15            19   hlk+04
+PX       0.23                     3    dgb+19
+@
+PSRJ     J2313+4253 
+RAJ      23:13:08.6209            1    cbv+09
+DECJ     +42:53:13.043            2    cbv+09
+PMRA     24.15                    10   cbv+09
+PMDEC    5.95                     13   cbv+09
+DM       17.2769                  4    bkk+16
+F0       2.861773352516           4    hlk+04
+PEPOCH   48241.0                       hlk+04
+F1       -9.20281E-16             15   hlk+04
+PX       0.93                     7    cbv+09
+@
+PSRJ     J2317+1439                    cnt93 
+DM       21.89851                 6    xjx+25
+F0       290.25460815391          4    aab+21a
+PEPOCH   55644.0                       aab+21a
+F1       -2.0477E-16              14   aab+21a
+PX       0.60                     8    aab+21a
+ASSOC    GRS:4FGL_J2317.3+1433[aab+22],OPT:[dsw+17]
+@
+PSRJ     J2317+2149 
+RAJ      23:17:57.8419            1    dgb+19
+DECJ     +21:49:48.019            1    dgb+19
+PMRA     8.49                     7    dgb+19
+PMDEC    0.19                     14   dgb+19
+DM       20.8696                  4    bkk+16
+F0       0.6922076991330          10   hlk+04
+PEPOCH   48716.0                       hlk+04
+F1       -5.01694E-16             8    hlk+04
+PX       0.51                     5    dgb+19
+@
+PSRJ     J2322+2057                    ntf93 
+RAJ      23:22:22.33517           2    abb+23
+DECJ     +20:57:02.6754           6    abb+23
+PMRA     -18.30                   5    abb+23
+PMDEC    -14.90                   10   abb+23
+DM       13.38275                 9    xjx+25
+F0       207.968163358360         10   abb+23
+PEPOCH   55000                         abb+23
+F1       -4.1769E-16              7    abb+23
+PX       1.2                      3    sbf+24
+@
+PSRJ     J2322-2650                    sbb+18 
+RAJ      23:22:34.64004           3    sbb+18
+DECJ     -26:50:58.3171           6    sbb+18
+PMRA     -2.4                     2    sbb+18
+PMDEC    -8.3                     4    sbb+18
+DM       6.14906                  13   sbm+22
+PEPOCH   56152.0                       sbb+18
+PX       1.3                      2    sbf+24
+ASSOC    OPT:(?)[sbb+18]
+@
+PSRJ     J2325+6316 
+RAJ      23:25:13.3196            2    dgb+19
+DECJ     +63:16:52.362            1    dgb+19
+PMRA     -5.92                    8    dgb+19
+PMDEC    -2.05                    19   dgb+19
+DM       197.37                   5    hlk+04
+F0       0.696228754897           5    hlk+04
+PEPOCH   48309.0                       hlk+04
+F1       -1.36960E-15             3    hlk+04
+PX       -0.010                   49   dgb+19
+@
+PSRJ     J2339-0533                    pc15 
+RAJ      23:39:38.74              1    pc15 
+DECJ     -05:33:05.32             3    pc15 
+PMRA     4.2                      5    jkc+18
+PMDEC    -10.3                    3    jkc+18
+DM       8.717                    4    rpp+20
+F0       346.71337922051          2    pc15 
+PEPOCH   55100                         pc15 
+F1       -1.6952E-15              8    pc15 
+PX       0.8                      3    jkc+18
+ASSOC    GRS:4FGL_J2339.6-0533[aab+22],OPT:[rs11]
+@
+PSRJ     J2346-0609                    mld+96 
+RAJ      23:46:50.4978            1    dgb+19
+DECJ     -06:09:59.899            2    dgb+19
+PMRA     37.38                    3    dgb+19
+PMDEC    -20.21                   9    dgb+19
+DM       22.605                   18   kjk+24
+F0       0.846407950019           3    hlk+04
+PEPOCH   51021.0                       hlk+04
+F1       -9.7650E-16              3    hlk+04
+PX       0.27                     3    dgb+19
+@
+PSRJ     J2354+6155 
+RAJ      23:54:04.7830            1    dgb+19
+DECJ     +61:55:46.845            1    dgb+19
+PMRA     22.76                    5    dgb+19
+PMDEC    4.90                     3    dgb+19
+DM       94.662                   6    hlk+04
+F0       1.058443115007           12   hlk+04
+PEPOCH   49405.0                       hlk+04
+F1       -1.821923E-14            9    hlk+04
+PX       0.41                     4    dgb+19

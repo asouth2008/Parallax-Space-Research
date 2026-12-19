@@ -1,0 +1,1 @@
+https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+10+source_id%2Cra%2Cdec%2Cphot_g_mean_mag%2Cpmra%2Cpmdec%2Cparallax+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C55.531962%2C-47.207581%2C0.002%29%29

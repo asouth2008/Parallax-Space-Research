@@ -1,0 +1,154 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - name: fileSetName
+#   datatype: string
+#   meta: !!omap
+#   - {description: The unique string-based identifier assigned to each data set.}
+# - name: dataset_category
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'Associated category of this data set. Possible values are ''detector'', ''skycell'', ''microlensing'', or ''spectra''.'}
+# - name: productLevel
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'Product level: 1 = uncalibrated detector data (e.g. ramps), 2 = calibrated detector rate images, 3 = re-pixellated
+#       data including co-additions and mosaics, 4 = information extracted from pixel-level data (e.g., source catalogs, 1-D extracted
+#       spectra, and light curves)'}
+# - name: optical_element
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'Name of the optical element used to take the science data. View the Roman Archive Manual <a href="https://roman-docs.stsci.edu/roman-instruments/the-wide-field-instrument/observing-with-the-wfi/wfi-optical-elements"
+#       target="help" rel="noopener noreferrer">Optical Elements page</a> for more information.'}
+# - name: exposure_time
+#   datatype: float64
+#   meta: !!omap
+#   - {description: The difference in time (in units of seconds) between the start of the first reset/read and end of the last read in
+#       the readout pattern.}
+# - name: visit_start_time
+#   datatype: string
+#   meta: !!omap
+#   - {description: The UTC time at the beginning of the visit.}
+# - name: program
+#   datatype: int64
+#   meta: !!omap
+#   - {description: 'ID number (integer) assigned to the proposal (e.g. 1012, 12045)'}
+# - name: pass
+#   datatype: string
+#   meta: !!omap
+#   - {description: The collection of activities generated from each iteration of a Pass Plan. Multiple Passes may be generated from the
+#       same Pass Plan to allow repetition or execute at different orientations}
+# - name: segment
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'Identifier for the segment. A segment is the sequence of activities produced by each iteration of an Astronomer''s
+#       Proposal Tool (APT) segment plan in a pass. A segment may include multiple traversals of mosaic pattern(s), with element wheel
+#       moves occurring between observations. The allowed range of segment numbers is 001 to 999 inclusive.'}
+# - name: exposure_type
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'The type of data in the exposure. Possible values are ''WFI_IMAGE'', ''WFI_SPECTRAL'', ''WFI_IM_DARK'', ''WFI_SP_DARK'',
+#       ''WFI_FLAT'', ''WFI_LOLO'', or ''WFI_WFSC''.'}
+# - name: program_category
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'The submitted proposal category of the program. The categories include calibration (CAL), core community survey (CCS),
+#       coronagraph technology demonstration (CGI), observatory commissioning (COM), engineering (ENG), general astrophysics survey (GAS),
+#       general investigator (GI), and observing conducted at the direction of the National Aeronautics and Space Administration (NASA).'}
+# - name: program_subcategory
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'The submitted proposal subcategory of the program. The subcategories include calibration (CAL), coronagraph technology
+#       demonstration (CGI), community research programs (CR), discretionary research programs (DR), Galactic Bulge Time Domain Survey
+#       (GBTD), High-Latitude Time Domain Survey (HLTD), High-Latitude Wide-Area Survey (HLWA), observational research program (OR), Wide
+#       Field Instrument (WFI), and Wavefront Sensing and Control (WFSC). All subcategories belong to only a subset of the program.category
+#       values.'}
+# - name: program_title
+#   datatype: string
+#   meta: !!omap
+#   - {description: Program Title}
+# - name: detector
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'Name of the Wide Field Instrument (WFI) detector used to take the science data in this file. Allowable values are
+#       ''WFI'' followed by a zero-padded number from 01 to 18 (for example, ''WFI01'').'}
+# - name: origin
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'The name of the institution or organization responsible for creating this file: ''STSCI/SOC'' or ''IPAC/SSC''.'}
+# - name: calibration_software_version
+#   datatype: string
+#   meta: !!omap
+#   - {description: The version of the calibration software used to generate the product}
+# - name: ArchiveFileID
+#   datatype: string
+#   meta: !!omap
+#   - {description: ArchiveFileID}
+# - name: ra
+#   datatype: float64
+#   meta: !!omap
+#   - {description: 'Right ascension at the center of the image or skycell, in degrees.'}
+# - name: dec
+#   datatype: float64
+#   meta: !!omap
+#   - {description: 'Declination at the center of the image or skycell, in degrees.'}
+# - name: exposure_start_time
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'The UTC time at the beginning of an exposure, or the UTC start time of the first exposure used to create a co-added
+#       product.'}
+# - name: ang_sep
+#   datatype: float64
+#   meta: !!omap
+#   - {description: Angular Separation}
+# - name: s_region
+#   datatype: string
+#   meta: !!omap
+#   - {description: The region of the sky enclosed by the pixel data contained within this file. This is given as a polygon stored as
+#       a string with the vertices defined by a list of right ascension and declination pairs in units of degrees.}
+# meta: !!omap
+# - search_params:
+#     conditions: []
+#     count_only: false
+#     limit: 3000
+#     offset: 0
+#     radius: 2.0
+#     radius_units: arcseconds
+#     search_key: []
+#     select_cols: [fileSetName, dataset_category, productLevel, optical_element, exposure_time, visit_start_time, program, pass, segment,
+#       exposure_type, program_category, program_subcategory, program_title, detector, origin, calibration_software_version, ArchiveFileID,
+#       ra, dec, exposure_start_time, ang_sep, fileType, includedLevels, s_region]
+#     skip_count: true
+#     sort_by: [ang_sep, fileSetName]
+#     sort_desc: [false, false]
+#     target: [13.770249999999997 -37.69547222222222]
+#     user_fields: []
+# schema: astropy-2.0
+fileSetName dataset_category productLevel optical_element exposure_time visit_start_time program pass segment exposure_type program_category program_subcategory program_title detector origin calibration_software_version ArchiveFileID ra dec exposure_start_time ang_sep s_region
+r01089_p_v03038001001001_014m38x51y54_f158 skycell "3, 4" F158 1720.320523921675 "" 1089 38 1 "" COM WFI "CAR-922: Gap Filling Opportunities 1" "" STSCI/SOC 1.2.0 13599073 13.75348850366955 -37.68650542130666 2026-11-05T18:33:40.1770000 0.0 "POLYGON ICRS  13.801728644 -37.724726907 13.801774678 -37.648340055 13.705298481 -37.648264632 13.705152375 -37.724651276"
+r01089_p_v03038001002001_014m38x51y54_f184 skycell "3, 4" F184 1720.371188616389 "" 1089 38 1 "" COM WFI "CAR-922: Gap Filling Opportunities 1" "" STSCI/SOC 1.2.0 13612139 13.75348850366955 -37.68650542130666 2026-11-05T19:17:35.9450000 0.0 "POLYGON ICRS  13.801728644 -37.724726907 13.801774678 -37.648340055 13.705298481 -37.648264632 13.705152375 -37.724651276"
+r01089_p_v03038001003001_014m38x51y54_f062 skycell "3, 4" F062 1720.266791052162 "" 1089 38 1 "" COM WFI "CAR-922: Gap Filling Opportunities 1" "" STSCI/SOC 1.2.0 13630953 13.75348850366955 -37.68650542130666 2026-11-05T20:02:21.9030000 0.0 "POLYGON ICRS  13.801728644 -37.724726907 13.801774678 -37.648340055 13.705298481 -37.648264632 13.705152375 -37.724651276"
+r0108903038001001001_0001_wfi01_f158 detector "1, 2, 4" F158 294.10974 2026-11-05T18:21:23.1370000 1089 38 1 WFI_IMAGE COM WFI "CAR-922: Gap Filling Opportunities 1" WFI01 STSCI/SOC 1.2.0 12686913 13.8173210193265 -37.66763951268495 2026-11-05T18:33:40.1770000 0.0 "POLYGON ICRS  13.706991792 -37.661023942 13.806823152 -37.755032764 13.928400407 -37.674456336 13.827954734 -37.581050330"
+r0108903038001001001_0002_wfi01_f158 detector "1, 2, 4" F158 294.10974 2026-11-05T18:21:23.1370000 1089 38 1 WFI_IMAGE COM WFI "CAR-922: Gap Filling Opportunities 1" WFI01 STSCI/SOC 1.2.0 12687715 13.81732169772167 -37.66763973518977 2026-11-05T18:38:49.9390000 0.0 "POLYGON ICRS  13.706992470 -37.661024173 13.806823840 -37.755032987 13.928401086 -37.674456550 13.827955402 -37.581050552"
+r0108903038001001001_0003_wfi01_f158 detector "1, 2, 4" F158 294.10974 2026-11-05T18:21:23.1370000 1089 38 1 WFI_IMAGE COM WFI "CAR-922: Gap Filling Opportunities 1" WFI01 STSCI/SOC 1.2.0 12687627 13.76249212855768 -37.70460414359789 2026-11-05T18:44:37.5580000 0.0 "POLYGON ICRS  13.652112886 -37.697937252 13.751924110 -37.791992497 13.873621859 -37.711472499 13.773195282 -37.618019920"
+r0108903038001001001_0004_wfi01_f158 detector "1, 2, 4" F158 294.10974 2026-11-05T18:21:23.1370000 1089 38 1 WFI_IMAGE COM WFI "CAR-922: Gap Filling Opportunities 1" WFI01 STSCI/SOC 1.2.0 11907014 13.76249242445777 -37.7046039515552 2026-11-05T18:49:47.3200000 0.0 "POLYGON ICRS  13.652113183 -37.697937056 13.751924401 -37.791992304 13.873622154 -37.711472310 13.773195582 -37.618019729"
+r0108903038001001001_0005_wfi01_f158 detector "1, 2, 4" F158 294.10974 2026-11-05T18:21:23.1370000 1089 38 1 WFI_IMAGE COM WFI "CAR-922: Gap Filling Opportunities 1" WFI01 STSCI/SOC 1.2.0 11907080 13.80922429362421 -37.74799527336026 2026-11-05T18:55:28.6940000 0.0 "POLYGON ICRS  13.698776101 -37.741372354 13.798705879 -37.835387837 13.920423508 -37.754819194 13.819878526 -37.661406784"
+r0108903038001001001_0006_wfi01_f158 detector "1, 2, 4" F158 294.10974 2026-11-05T18:21:23.1370000 1089 38 1 WFI_IMAGE COM WFI "CAR-922: Gap Filling Opportunities 1" WFI01 STSCI/SOC 1.2.0 12683313 13.80922449139119 -37.74799500665588 2026-11-05T19:00:38.4570000 0.0 "POLYGON ICRS  13.698776300 -37.741372087 13.798706076 -37.835387570 13.920423705 -37.754818928 13.819878724 -37.661406518"
+r0108903038001001001_0007_wfi01_f158 detector "1, 2, 4" F158 294.10974 2026-11-05T18:21:23.1370000 1089 38 1 WFI_IMAGE COM WFI "CAR-922: Gap Filling Opportunities 1" WFI01 STSCI/SOC 1.2.0 12687605 13.86406122205212 -37.71100923566507 2026-11-05T19:06:32.3200000 0.0 "POLYGON ICRS  13.753663229 -37.704437643 13.853612990 -37.798406671 13.975209909 -37.717781619 13.874645984 -37.624415813"
+r0108903038001001001_0008_wfi01_f158 detector "1, 2, 4" F158 294.10974 2026-11-05T18:21:23.1370000 1089 38 1 WFI_IMAGE COM WFI "CAR-922: Gap Filling Opportunities 1" WFI01 STSCI/SOC 1.2.0 12659850 13.86406162026827 -37.71100922601775 2026-11-05T19:11:42.0820000 0.0 "POLYGON ICRS  13.753663627 -37.704437635 13.853613390 -37.798406661 13.975210307 -37.717781608 13.874646381 -37.624415804"
+r0108903038001002001_0001_wfi01_f184 detector "1, 2, 4" F184 294.10974 2026-11-05T19:16:45.9840000 1089 38 1 WFI_IMAGE COM WFI "CAR-922: Gap Filling Opportunities 1" WFI01 STSCI/SOC 1.2.0 12663911 13.81732064930285 -37.66764008618848 2026-11-05T19:17:35.9450000 0.0 "POLYGON ICRS  13.706991423 -37.661024524 13.806822792 -37.755033336 13.928400036 -37.674456901 13.827954354 -37.581050905"
+r0108903038001002001_0002_wfi01_f184 detector "1, 2, 4" F184 294.10974 2026-11-05T19:16:45.9840000 1089 38 1 WFI_IMAGE COM WFI "CAR-922: Gap Filling Opportunities 1" WFI01 STSCI/SOC 1.2.0 12685642 13.81732103160383 -37.66764004344915 2026-11-05T19:22:45.7080000 0.0 "POLYGON ICRS  13.706991806 -37.661024482 13.806823176 -37.755033293 13.928400418 -37.674456857 13.827954735 -37.581050862"
+r0108903038001002001_0003_wfi01_f184 detector "1, 2, 4" F184 294.10974 2026-11-05T19:16:45.9840000 1089 38 1 WFI_IMAGE COM WFI "CAR-922: Gap Filling Opportunities 1" WFI01 STSCI/SOC 1.2.0 12664069 13.76249264025253 -37.70460448032775 2026-11-05T19:28:33.3260000 0.0 "POLYGON ICRS  13.652113401 -37.697937581 13.751924612 -37.791992831 13.873622367 -37.711472843 13.773195803 -37.618020260"
+r0108903038001002001_0004_wfi01_f184 detector "1, 2, 4" F184 294.10974 2026-11-05T19:16:45.9840000 1089 38 1 WFI_IMAGE COM WFI "CAR-922: Gap Filling Opportunities 1" WFI01 STSCI/SOC 1.2.0 12660072 13.76249248263839 -37.70460407685292 2026-11-05T19:33:43.0890000 0.0 "POLYGON ICRS  13.652113244 -37.697937183 13.751924461 -37.791992427 13.873622209 -37.711472434 13.773195639 -37.618019857"
+r0108903038001002001_0005_wfi01_f184 detector "1, 2, 4" F184 294.10974 2026-11-05T19:16:45.9840000 1089 38 1 WFI_IMAGE COM WFI "CAR-922: Gap Filling Opportunities 1" WFI01 STSCI/SOC 1.2.0 12686083 13.80922415917518 -37.74799528979887 2026-11-05T19:39:30.7070000 0.0 "POLYGON ICRS  13.698775970 -37.741372370 13.798705745 -37.835387851 13.920423371 -37.754819210 13.819878391 -37.661406803"
+r0108903038001002001_0006_wfi01_f184 detector "1, 2, 4" F184 294.10974 2026-11-05T19:16:45.9840000 1089 38 1 WFI_IMAGE COM WFI "CAR-922: Gap Filling Opportunities 1" WFI01 STSCI/SOC 1.2.0 12675498 13.80922448423842 -37.7479953325333 2026-11-05T19:44:40.4700000 0.0 "POLYGON ICRS  13.698776295 -37.741372412 13.798706068 -37.835387894 13.920423695 -37.754819254 13.819878718 -37.661406846"
+r0108903038001002001_0007_wfi01_f184 detector "1, 2, 4" F184 294.10974 2026-11-05T19:16:45.9840000 1089 38 1 WFI_IMAGE COM WFI "CAR-922: Gap Filling Opportunities 1" WFI01 STSCI/SOC 1.2.0 11906353 13.86406140711631 -37.71100949618722 2026-11-05T19:50:28.3220000 0.0 "POLYGON ICRS  13.753663416 -37.704437908 13.853613180 -37.798406929 13.975210092 -37.717781876 13.874646164 -37.624416076"
+r0108903038001002001_0008_wfi01_f184 detector "1, 2, 4" F184 294.10974 2026-11-05T19:16:45.9840000 1089 38 1 WFI_IMAGE COM WFI "CAR-922: Gap Filling Opportunities 1" WFI01 STSCI/SOC 1.2.0 12660962 13.86406150246126 -37.71100925775418 2026-11-05T19:55:38.0840000 0.0 "POLYGON ICRS  13.753663512 -37.704437665 13.853613270 -37.798406690 13.975210186 -37.717781641 13.874646265 -37.624415838"
+r0108903038001003001_0001_wfi01_f062 detector "1, 2, 4" F062 294.10974 2026-11-05T20:00:41.9790000 1089 38 1 WFI_IMAGE COM WFI "CAR-922: Gap Filling Opportunities 1" WFI01 STSCI/SOC 1.2.0 12664635 13.81732075112684 -37.6676403590756 2026-11-05T20:02:21.9030000 0.0 "POLYGON ICRS  13.706991528 -37.661024800 13.806822898 -37.755033607 13.928400135 -37.674457171 13.827954452 -37.581051180"
+r0108903038001003001_0002_wfi01_f062 detector "1, 2, 4" F062 294.10974 2026-11-05T20:00:41.9790000 1089 38 1 WFI_IMAGE COM WFI "CAR-922: Gap Filling Opportunities 1" WFI01 STSCI/SOC 1.2.0 12682137 13.81732106557298 -37.66764002812997 2026-11-05T20:07:31.6650000 0.0 "POLYGON ICRS  13.706991843 -37.661024469 13.806823212 -37.755033275 13.928400448 -37.674456840 13.827954767 -37.581050849"
+r0108903038001003001_0003_wfi01_f062 detector "1, 2, 4" F062 294.10974 2026-11-05T20:00:41.9790000 1089 38 1 WFI_IMAGE COM WFI "CAR-922: Gap Filling Opportunities 1" WFI01 STSCI/SOC 1.2.0 12685746 13.76249225473145 -37.70460431777031 2026-11-05T20:13:22.6400000 0.0 "POLYGON ICRS  13.652113018 -37.697937428 13.751924238 -37.791992666 13.873621979 -37.711472671 13.773195406 -37.618020099"
+r0108903038001003001_0004_wfi01_f062 detector "1, 2, 4" F062 294.10974 2026-11-05T20:00:41.9790000 1089 38 1 WFI_IMAGE COM WFI "CAR-922: Gap Filling Opportunities 1" WFI01 STSCI/SOC 1.2.0 12685779 13.7624923915832 -37.70460397779375 2026-11-05T20:18:32.4020000 0.0 "POLYGON ICRS  13.652113156 -37.697937085 13.751924372 -37.791992326 13.873622115 -37.711472334 13.773195546 -37.618019760"
+r0108903038001003001_0005_wfi01_f062 detector "1, 2, 4" F062 294.10974 2026-11-05T20:00:41.9790000 1089 38 1 WFI_IMAGE COM WFI "CAR-922: Gap Filling Opportunities 1" WFI01 STSCI/SOC 1.2.0 12684157 13.80922419799015 -37.74799548942702 2026-11-05T20:24:26.2650000 0.0 "POLYGON ICRS  13.698776012 -37.741372565 13.798705777 -37.835388048 13.920423406 -37.754819415 13.819878436 -37.661407006"
+r0108903038001003001_0006_wfi01_f062 detector "1, 2, 4" F062 294.10974 2026-11-05T20:00:41.9790000 1089 38 1 WFI_IMAGE COM WFI "CAR-922: Gap Filling Opportunities 1" WFI01 STSCI/SOC 1.2.0 12649277 13.80922433192289 -37.7479950477109 2026-11-05T20:29:36.0280000 0.0 "POLYGON ICRS  13.698776146 -37.741372130 13.798705920 -37.835387606 13.920423540 -37.754818966 13.819878562 -37.661406564"
+r0108903038001003001_0007_wfi01_f062 detector "1, 2, 4" F062 294.10974 2026-11-05T20:00:41.9790000 1089 38 1 WFI_IMAGE COM WFI "CAR-922: Gap Filling Opportunities 1" WFI01 STSCI/SOC 1.2.0 12678641 13.86406134149376 -37.71100952590133 2026-11-05T20:35:23.8800000 0.0 "POLYGON ICRS  13.753663354 -37.704437935 13.853613112 -37.798406956 13.975210023 -37.717781907 13.874646101 -37.624416108"
+r0108903038001003001_0008_wfi01_f062 detector "1, 2, 4" F062 294.10974 2026-11-05T20:00:41.9790000 1089 38 1 WFI_IMAGE COM WFI "CAR-922: Gap Filling Opportunities 1" WFI01 STSCI/SOC 1.2.0 12663510 13.86406181294515 -37.71100941300597 2026-11-05T20:40:33.6430000 0.0 "POLYGON ICRS  13.753663825 -37.704437828 13.853613590 -37.798406844 13.975210494 -37.717781789 13.874646566 -37.624415995"

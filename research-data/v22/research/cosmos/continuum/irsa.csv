@@ -1,0 +1,57 @@
+table_name,description
+cosmos.cosmos_cfht,COSMOS CFHT Image Metadata
+cosmos.cosmos_chandra_merged,COSMOS Chandra Merged Image Metadata
+cosmos.cosmos_galex,COSMOS Galex Image Metadata
+cosmos.cosmos_irac,COSMOS IRAC Image Metadata
+cosmos.cosmos_mips,COSMOS MIPS Image Metadata
+cosmos.cosmos_kpno,COSMOS KPNO Image Metadata
+cosmos.cosmos_nicmos,COSMOS NICMOS Image Metadata
+cosmos.cosmos_sdss,COSMOS SDSS Image Metadata
+cosmos.cosmos_subaru,COSMOS SUBARU Image Metadata
+cosmos.cosmos_ukirt,COSMOS UKIRT Image Metadata
+cosmos.cosmos_vla,COSMOS VLA Image Metadata
+cosmos.cosmos_wfpc,COSMOS WFPC Image Metadata
+cosmos.cosmos_xmm,COSMOS XMM Image Metadata
+cosmos.cosmos_ultravista,COSMOS Ultravista Image Metadata
+cosmos.zcosmos_bright_v3_5_spec,COSMOS Bright V3.5 Spectra
+cosmos.cosmos_magellan_opt_spec_30,COSMOS Magellan Spectra
+cosmos.cosmos_irs,COSMOS IRS Spectra
+cosmos.cosmos_wfc3,COSMOS WFC3 Image Metadata
+cosmos.cosmos_images,Cosmic Evolution Survey (COSMOS)
+cosmos.zcosmosdr3,COSMOS Z-COSMOS Spectra
+cosmos.cosmos_vuds,COSMOS VUDS Spectra
+cosmos.cosmos_deimos_redshift,COSMOS DEIMOS Spectra
+cosmos.a3cosmos_images,A3 COSMOS Image Metadata
+cosmos.candels_cutouts,COSMOS CANDELS Images
+cosmos.candels_images,COSMOS CANDELS Images
+cosmos.cosmos_3dhst,COSMOS 3D HST
+cosmos2020c,COSMOS2020 Classic Catalog
+cosmos2020f,COSMOS2020 Farmer Catalog
+cosmos2015,COSMOS2015 Catalog
+cosmos_chandra_2016,Chandra-COSMOS Legacy Survey Point Source Catalog
+cosmos_chandraxid,Chandra-COSMOS Legacy Survey Multiwavelength Catalog
+cosmos_chandra_bsc21,Chandra-COSMOS Bright Source Catalog v2.1
+cosmos_deimos,COSMOS DEIMOS Catalog
+cosmosenvmc,COSMOS Mass Complete Environment Catalog
+cosmosenvall,COSMOS Total Environment Catalog
+cosmosgmrt325,COSMOS GMRT 325 MHz Catalog
+cosmosgmrt610,COSMOS GMRT 610 MHz Catalog
+cosmos_ib_phot,COSMOS Intermediate and Broad Band Photometry Catalog 2008
+cosmos_phot,COSMOS Photometry Catalog January 2006
+cosmos_sc4k,Slicing COSMOS with 4K Lyman-alpha emitters (SC4K) Catalog
+cosmos_vla3ghz,COSMOS VLA 3GHz Catalog
+cosmos_3ghzagn,COSMOS VLA 3GHz AGN Catalog
+cosmos_3ghzcp,COSMOS VLA 3GHz Multiwavelength Counterpart Catalog
+cosmos_zphot_mag25,COSMOS Photometric Redshift Catalog Fall 2008 (<a href='/data/COSMOS/tables/zcosmos/cosmos_zphot_mag25.README' target='doc'>README</a> - mag 25 limited)
+cosmos_morph_cassata_1_1,COSMOS Cassata Morphology Catalog v1.1
+cosmos_morph_tasca_1_1,COSMOS Tasca Morphology Catalog v1.1
+cosmos_morph_col_1,COSMOS Zamojski Morphology Catalog v1.0
+cosmos_morph_zurich_1,COSMOS Zurich Structure and Morphology Catalog v1.0
+cosmos_vla_deep_may2010,COSMOS VLA Deep Catalog May 2010
+cosmos327,COSMOS VLA 327 MHz Catalog
+cosmoswlsc,COSMOS Weak Lensing Source Catalog
+cosmos_xmm_2,COSMOS XMM Point-like Source Catalog v2.0
+cosmos_xraygrp,COSMOS X-ray Group Catalog - Gozaliasl (2019)
+cosmos_xgroups,COSMOS X-ray Group Catalog - George (2011)
+cosmos_xgal,COSMOS X-ray Group Member Catalog
+cosmos.cosmos_acs_2_0,COSMOS ACS 2.0 Image Metadata

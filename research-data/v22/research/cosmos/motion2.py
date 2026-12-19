@@ -1,0 +1,2 @@
+from fetchmotion import *
+run({'crab.mp4':'https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2026/03/STScI-01KJR7XREXJ8HP378VBXC82Q17.mp4','crab.pdf':'https://arxiv.org/pdf/2502.19632','fifth.pdf':'https://arxiv.org/pdf/2609.20996','gravity.pdf':'https://arxiv.org/pdf/1903.11903','newspage':'https://science.nasa.gov/missions/hubble/nasas-hubble-revisits-crab-nebula-to-track-25-years-of-expansion/'})

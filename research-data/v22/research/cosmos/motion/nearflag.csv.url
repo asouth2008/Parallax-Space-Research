@@ -1,0 +1,1 @@
+https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+g.source_id%2C+g.unreliable_astrometry%2C+g.ruwe%2C+g.astrometry_origin%2C+g.ref_epoch+FROM+gaiadr4.gaia_source+AS+g+WHERE+g.parallax%3E100+AND+g.parallax_over_error%3E30

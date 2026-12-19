@@ -1,0 +1,1 @@
+https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+count%28%2A%29+as+n+FROM+gaiadr4.gaia_exoplanet_candidates

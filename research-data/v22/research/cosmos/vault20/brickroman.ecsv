@@ -1,0 +1,164 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - name: fileSetName
+#   datatype: string
+#   meta: !!omap
+#   - {description: The unique string-based identifier assigned to each data set.}
+# - name: dataset_category
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'Associated category of this data set. Possible values are ''detector'', ''skycell'', ''microlensing'', or ''spectra''.'}
+# - name: productLevel
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'Product level: 1 = uncalibrated detector data (e.g. ramps), 2 = calibrated detector rate images, 3 = re-pixellated
+#       data including co-additions and mosaics, 4 = information extracted from pixel-level data (e.g., source catalogs, 1-D extracted
+#       spectra, and light curves)'}
+# - name: optical_element
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'Name of the optical element used to take the science data. View the Roman Archive Manual <a href="https://roman-docs.stsci.edu/roman-instruments/the-wide-field-instrument/observing-with-the-wfi/wfi-optical-elements"
+#       target="help" rel="noopener noreferrer">Optical Elements page</a> for more information.'}
+# - name: exposure_time
+#   datatype: float64
+#   meta: !!omap
+#   - {description: The difference in time (in units of seconds) between the start of the first reset/read and end of the last read in
+#       the readout pattern.}
+# - name: visit_start_time
+#   datatype: string
+#   meta: !!omap
+#   - {description: The UTC time at the beginning of the visit.}
+# - name: program
+#   datatype: int64
+#   meta: !!omap
+#   - {description: 'ID number (integer) assigned to the proposal (e.g. 1012, 12045)'}
+# - name: pass
+#   datatype: string
+#   meta: !!omap
+#   - {description: The collection of activities generated from each iteration of a Pass Plan. Multiple Passes may be generated from the
+#       same Pass Plan to allow repetition or execute at different orientations}
+# - name: segment
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'Identifier for the segment. A segment is the sequence of activities produced by each iteration of an Astronomer''s
+#       Proposal Tool (APT) segment plan in a pass. A segment may include multiple traversals of mosaic pattern(s), with element wheel
+#       moves occurring between observations. The allowed range of segment numbers is 001 to 999 inclusive.'}
+# - name: exposure_type
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'The type of data in the exposure. Possible values are ''WFI_IMAGE'', ''WFI_SPECTRAL'', ''WFI_IM_DARK'', ''WFI_SP_DARK'',
+#       ''WFI_FLAT'', ''WFI_LOLO'', or ''WFI_WFSC''.'}
+# - name: program_category
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'The submitted proposal category of the program. The categories include calibration (CAL), core community survey (CCS),
+#       coronagraph technology demonstration (CGI), observatory commissioning (COM), engineering (ENG), general astrophysics survey (GAS),
+#       general investigator (GI), and observing conducted at the direction of the National Aeronautics and Space Administration (NASA).'}
+# - name: program_subcategory
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'The submitted proposal subcategory of the program. The subcategories include calibration (CAL), coronagraph technology
+#       demonstration (CGI), community research programs (CR), discretionary research programs (DR), Galactic Bulge Time Domain Survey
+#       (GBTD), High-Latitude Time Domain Survey (HLTD), High-Latitude Wide-Area Survey (HLWA), observational research program (OR), Wide
+#       Field Instrument (WFI), and Wavefront Sensing and Control (WFSC). All subcategories belong to only a subset of the program.category
+#       values.'}
+# - name: program_title
+#   datatype: string
+#   meta: !!omap
+#   - {description: Program Title}
+# - name: detector
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'Name of the Wide Field Instrument (WFI) detector used to take the science data in this file. Allowable values are
+#       ''WFI'' followed by a zero-padded number from 01 to 18 (for example, ''WFI01'').'}
+# - name: origin
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'The name of the institution or organization responsible for creating this file: ''STSCI/SOC'' or ''IPAC/SSC''.'}
+# - name: calibration_software_version
+#   datatype: string
+#   meta: !!omap
+#   - {description: The version of the calibration software used to generate the product}
+# - name: ArchiveFileID
+#   datatype: string
+#   meta: !!omap
+#   - {description: ArchiveFileID}
+# - name: ra
+#   datatype: float64
+#   meta: !!omap
+#   - {description: 'Right ascension at the center of the image or skycell, in degrees.'}
+# - name: dec
+#   datatype: float64
+#   meta: !!omap
+#   - {description: 'Declination at the center of the image or skycell, in degrees.'}
+# - name: exposure_start_time
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'The UTC time at the beginning of an exposure, or the UTC start time of the first exposure used to create a co-added
+#       product.'}
+# - name: ang_sep
+#   datatype: float64
+#   meta: !!omap
+#   - {description: Angular Separation}
+# - name: s_region
+#   datatype: string
+#   meta: !!omap
+#   - {description: The region of the sky enclosed by the pixel data contained within this file. This is given as a polygon stored as
+#       a string with the vertices defined by a list of right ascension and declination pairs in units of degrees.}
+# meta: !!omap
+# - search_params:
+#     conditions: []
+#     count_only: false
+#     limit: 4000
+#     offset: 0
+#     radius: 3.0
+#     radius_units: arcseconds
+#     search_key: []
+#     select_cols: [fileSetName, dataset_category, productLevel, optical_element, exposure_time, visit_start_time, program, pass, segment,
+#       exposure_type, program_category, program_subcategory, program_title, detector, origin, calibration_software_version, ArchiveFileID,
+#       ra, dec, exposure_start_time, ang_sep, fileType, includedLevels, s_region]
+#     skip_count: true
+#     sort_by: [ang_sep, fileSetName]
+#     sort_desc: [false, false]
+#     target: [266.535 -28.705]
+#     user_fields: []
+# schema: astropy-2.0
+fileSetName dataset_category productLevel optical_element exposure_time visit_start_time program pass segment exposure_type program_category program_subcategory program_title detector origin calibration_software_version ArchiveFileID ra dec exposure_start_time ang_sep s_region
+r01054_p_v01002001001006_267m27x50y33_f146 skycell "3, 4" F146 130.8471567970565 "" 1054 2 1 "" COM WFI "CAR-910 Early GBTDS observations" "" STSCI/SOC 1.2.0 12561035 266.5384615384616 -28.73289623660289 2026-09-15T22:24:47.3860000 0.0 "POLYGON ICRS  266.582024194 -28.771065061 266.581993642 -28.694712353 266.494929435 -28.694712353 266.494898883 -28.771065061"
+r01054_p_v01002001001012_267m27x50y33_f146 skycell "3, 4" F146 129.9621499943004 "" 1054 2 1 "" COM WFI "CAR-910 Early GBTDS observations" "" STSCI/SOC 1.2.0 12606966 266.5384615384616 -28.73289623660289 2026-09-15T22:44:41.3360000 0.0 "POLYGON ICRS  266.582024194 -28.771065061 266.581993642 -28.694712353 266.494929435 -28.694712353 266.494898883 -28.771065061"
+r01054_p_v01002001001018_267m27x50y33_f146 skycell "3, 4" F146 130.2489237268481 "" 1054 2 1 "" COM WFI "CAR-910 Early GBTDS observations" "" STSCI/SOC 1.2.0 12573015 266.5384615384616 -28.73289623660289 2026-09-15T23:04:35.2860000 0.0 "POLYGON ICRS  266.582024194 -28.771065061 266.581993642 -28.694712353 266.494929435 -28.694712353 266.494898883 -28.771065061"
+r01054_p_v01002001001024_267m27x50y33_f146 skycell "3, 4" F146 130.2588730912804 "" 1054 2 1 "" COM WFI "CAR-910 Early GBTDS observations" "" STSCI/SOC 1.2.0 12580930 266.5384615384616 -28.73289623660289 2026-09-15T23:24:32.3590000 0.0 "POLYGON ICRS  266.582024194 -28.771065061 266.581993642 -28.694712353 266.494929435 -28.694712353 266.494898883 -28.771065061"
+r01054_p_v01002001001030_267m27x50y33_f146 skycell "3, 4" F146 130.5936912434032 "" 1054 2 1 "" COM WFI "CAR-910 Early GBTDS observations" "" STSCI/SOC 1.2.0 12590089 266.5384615384616 -28.73289623660289 2026-09-15T23:44:29.4320000 0.0 "POLYGON ICRS  266.582024194 -28.771065061 266.581993642 -28.694712353 266.494929435 -28.694712353 266.494898883 -28.771065061"
+r01054_p_v01002001002006_267m27x50y33_f087 skycell "3, 4" F087 132.5693006472592 "" 1054 2 1 "" COM WFI "CAR-910 Early GBTDS observations" "" STSCI/SOC 1.2.0 12541065 266.5384615384616 -28.73289623660289 2026-09-16T00:04:23.3820000 0.0 "POLYGON ICRS  266.582024194 -28.771065061 266.581993642 -28.694712353 266.494929435 -28.694712353 266.494898883 -28.771065061"
+r01054_p_v01002001003006_267m27x50y33_f213 skycell "3, 4" F213 130.2834525596298 "" 1054 2 1 "" COM WFI "CAR-910 Early GBTDS observations" "" STSCI/SOC 1.2.0 12609486 266.5384615384616 -28.73289623660289 2026-09-16T00:24:17.3320000 0.0 "POLYGON ICRS  266.582024194 -28.771065061 266.581993642 -28.694712353 266.494929435 -28.694712353 266.494898883 -28.771065061"
+r01054_p_v03003001001017_267m27x50y33_f062 skycell "3, 4" F062 60.0869407658092 "" 1054 3 1 "" COM WFI "CAR-910 Early GBTDS observations" "" STSCI/SOC 1.2.0 12359581 266.5384615384616 -28.73289623660289 2026-10-07T21:01:21.1270000 0.0 "POLYGON ICRS  266.582024194 -28.771065061 266.581993642 -28.694712353 266.494929435 -28.694712353 266.494898883 -28.771065061"
+r01054_p_v03003001001018_267m27x50y33_f062 skycell "3, 4" F062 144.3945053263635 "" 1054 3 1 "" COM WFI "CAR-910 Early GBTDS observations" "" STSCI/SOC 1.2.0 12548833 266.5384615384616 -28.73289623660289 2026-10-07T21:03:02.9350000 0.0 "POLYGON ICRS  266.582024194 -28.771065061 266.581993642 -28.694712353 266.494929435 -28.694712353 266.494898883 -28.771065061"
+r01054_p_v03008001001017_267m27x50y33_f184 skycell "3, 4" F184 60.08694076240769 "" 1054 8 1 "" COM WFI "CAR-910 Early GBTDS observations" "" STSCI/SOC 1.2.0 12479452 266.5384615384616 -28.73289623660289 2026-10-07T23:30:43.1090000 0.0 "POLYGON ICRS  266.582024194 -28.771065061 266.581993642 -28.694712353 266.494929435 -28.694712353 266.494898883 -28.771065061"
+r01054_p_v03008001001018_267m27x50y33_f184 skycell "3, 4" F184 144.2504370750685 "" 1054 8 1 "" COM WFI "CAR-910 Early GBTDS observations" "" STSCI/SOC 1.2.0 12207580 266.5384615384616 -28.73289623660289 2026-10-07T23:32:28.1170000 0.0 "POLYGON ICRS  266.582024194 -28.771065061 266.581993642 -28.694712353 266.494929435 -28.694712353 266.494898883 -28.771065061"
+r01054_p_v03009001001017_267m27x50y33_f213 skycell "3, 4" F213 60.08694076227836 "" 1054 9 1 "" COM WFI "CAR-910 Early GBTDS observations" "" STSCI/SOC 1.2.0 12137242 266.5384615384616 -28.73289623660289 2026-10-08T01:59:38.4720000 0.0 "POLYGON ICRS  266.582024194 -28.771065061 266.581993642 -28.694712353 266.494929435 -28.694712353 266.494898883 -28.771065061"
+r01054_p_v03009001001018_267m27x50y33_f213 skycell "3, 4" F213 144.2427542987943 "" 1054 9 1 "" COM WFI "CAR-910 Early GBTDS observations" "" STSCI/SOC 1.2.0 12499675 266.5384615384616 -28.73289623660289 2026-10-08T02:01:20.4360000 0.0 "POLYGON ICRS  266.582024194 -28.771065061 266.581993642 -28.694712353 266.494929435 -28.694712353 266.494898883 -28.771065061"
+r01054_p_v04005001001018_267m27x50y33_f106 skycell "3, 4" F106 131.2870639926983 "" 1054 5 1 "" COM WFI "CAR-910 Early GBTDS observations" "" STSCI/SOC 1.2.0 14560190 266.5384615384616 -28.73289623660289 2026-10-12T02:00:10.8790000 0.0 "POLYGON ICRS  266.582024194 -28.771065061 266.581993642 -28.694712353 266.494929435 -28.694712353 266.494898883 -28.771065061"
+r01054_p_v04006001001018_267m27x50y33_f129 skycell "3, 4" F129 131.2786488044129 "" 1054 6 1 "" COM WFI "CAR-910 Early GBTDS observations" "" STSCI/SOC 1.2.0 12518020 266.5384615384616 -28.73289623660289 2026-10-12T04:53:12.8320000 0.0 "POLYGON ICRS  266.582024194 -28.771065061 266.581993642 -28.694712353 266.494929435 -28.694712353 266.494898883 -28.771065061"
+r01054_p_v04007001001018_267m27x50y33_f158 skycell "3, 4" F158 131.2695370602147 "" 1054 7 1 "" COM WFI "CAR-910 Early GBTDS observations" "" STSCI/SOC 1.2.0 12401226 266.5384615384616 -28.73289623660289 2026-10-12T07:21:52.9230000 0.0 "POLYGON ICRS  266.582024194 -28.771065061 266.581993642 -28.694712353 266.494929435 -28.694712353 266.494898883 -28.771065061"
+r01054_p_v05011001001018_267m27x50y33_f213 skycell "3, 4" F213 60.08694076461178 "" 1054 11 1 "" COM WFI "CAR-910 Early GBTDS observations" "" STSCI/SOC 1.2.0 12386253 266.5384615384616 -28.73289623660289 2026-10-19T22:43:40.0360000 0.0 "POLYGON ICRS  266.582024194 -28.771065061 266.581993642 -28.694712353 266.494929435 -28.694712353 266.494898883 -28.771065061"
+r01054_p_v05011001002011_267m27x50y33_f062 skycell "3, 4" F062 60.08694076520557 "" 1054 11 1 "" COM WFI "CAR-910 Early GBTDS observations" "" STSCI/SOC 1.2.0 12155870 266.5384615384616 -28.73289623660289 2026-10-19T23:27:40.9140000 0.0 "POLYGON ICRS  266.582024194 -28.771065061 266.581993642 -28.694712353 266.494929435 -28.694712353 266.494898883 -28.771065061"
+r01054_p_v05011001003018_267m27x50y33_f184 skycell "3, 4" F184 60.08694076605607 "" 1054 11 1 "" COM WFI "CAR-910 Early GBTDS observations" "" STSCI/SOC 1.2.0 12200509 266.5384615384616 -28.73289623660289 2026-10-20T00:42:18.1510000 0.0 "POLYGON ICRS  266.582024194 -28.771065061 266.581993642 -28.694712353 266.494929435 -28.694712353 266.494898883 -28.771065061"
+r0105403003001001018_0001_wfi10_f062 detector "1, 2, 4" F062 60.08694 2026-10-07T21:02:29.7960000 1054 3 1 WFI_IMAGE COM WFI "CAR-910 Early GBTDS observations" WFI10 STSCI/SOC 1.2.0 11048313 266.5519766803584 -28.76884374703609 2026-10-07T21:03:02.9350000 0.0 "POLYGON ICRS  266.526500835 -28.684856786 266.454333471 -28.789855253 266.577512506 -28.853641930 266.649008268 -28.748150571"
+r0105403003001001018_0002_wfi11_f062 detector "1, 2, 4" F062 60.08694 2026-10-07T21:02:29.7960000 1054 3 1 WFI_IMAGE COM WFI "CAR-910 Early GBTDS observations" WFI11 STSCI/SOC 1.2.0 10971856 266.545739584165 -28.72321720494052 2026-10-07T21:04:41.3080000 0.0 "POLYGON ICRS  266.520000966 -28.640777289 266.449164322 -28.743354608 266.571532015 -28.806668925 266.641494459 -28.703501387"
+r0105403008001001018_0001_wfi10_f184 detector "1, 2, 4" F184 60.08694 2026-10-07T23:31:51.7970000 1054 8 1 WFI_IMAGE COM WFI "CAR-910 Early GBTDS observations" WFI10 STSCI/SOC 1.2.0 10976945 266.5519765654216 -28.76884429173534 2026-10-07T23:32:28.1170000 0.0 "POLYGON ICRS  266.526500722 -28.684857326 266.454333350 -28.789855796 266.577512390 -28.853642480 266.649008160 -28.748151118"
+r0105403008001001018_0002_wfi11_f184 detector "1, 2, 4" F184 60.08694 2026-10-07T23:31:51.7970000 1054 8 1 WFI_IMAGE COM WFI "CAR-910 Early GBTDS observations" WFI11 STSCI/SOC 1.2.0 10932452 266.5457381108179 -28.72321756061703 2026-10-07T23:34:09.4570000 0.0 "POLYGON ICRS  266.519999483 -28.640777643 266.449162846 -28.743354973 266.571530552 -28.806669283 266.641492989 -28.703501734"
+r0105403009001001018_0001_wfi10_f213 detector "1, 2, 4" F213 60.08694 2026-10-08T02:00:47.1970000 1054 9 1 WFI_IMAGE COM WFI "CAR-910 Early GBTDS observations" WFI10 STSCI/SOC 1.2.0 11095432 266.5519765926757 -28.76884428296223 2026-10-08T02:01:20.4360000 0.0 "POLYGON ICRS  266.526500745 -28.684857313 266.454333373 -28.789855790 266.577512421 -28.853642475 266.649008191 -28.748151106"
+r0105403009001001018_0002_wfi11_f213 detector "1, 2, 4" F213 60.08694 2026-10-08T02:00:47.1970000 1054 9 1 WFI_IMAGE COM WFI "CAR-910 Early GBTDS observations" WFI11 STSCI/SOC 1.2.0 10983587 266.5457381499456 -28.72321800457019 2026-10-08T02:02:58.8870000 0.0 "POLYGON ICRS  266.519999529 -28.640778080 266.449162877 -28.743355409 266.571530583 -28.806669734 266.641493035 -28.703502185"
+r0105404005001001018_0001_wfi10_f106 detector "1, 2, 4" F106 60.08694 2026-10-12T01:59:28.5590000 1054 5 1 WFI_IMAGE COM WFI "CAR-910 Early GBTDS observations" WFI10 STSCI/SOC 1.2.0 11033553 266.5681083478621 -28.77730607777782 2026-10-12T02:00:10.8790000 0.0 "POLYGON ICRS  266.542595440 -28.693267917 266.470390698 -28.798341193 266.593680023 -28.862158268 266.665213935 -28.756591718"
+r0105404005001001018_0002_wfi11_f106 detector "1, 2, 4" F106 60.08694 2026-10-12T01:59:28.5590000 1054 5 1 WFI_IMAGE COM WFI "CAR-910 Early GBTDS observations" WFI11 STSCI/SOC 1.2.0 10989476 266.5803175812718 -28.66815374349343 2026-10-12T02:01:51.9850000 0.0 "POLYGON ICRS  266.554549075 -28.585670756 266.483729156 -28.688321607 266.606135105 -28.751654208 266.676086384 -28.648407484"
+r0105404005001001018_0003_wfi11_f106 detector "1, 2, 4" F106 60.08694 2026-10-12T01:59:28.5590000 1054 5 1 WFI_IMAGE COM WFI "CAR-910 Early GBTDS observations" WFI11 STSCI/SOC 1.2.0 14531216 266.5076917574356 -28.68439720273023 2026-10-12T02:03:33.0910000 0.0 "POLYGON ICRS  266.481976806 -28.601900379 266.411074299 -28.704513142 266.533454963 -28.767911526 266.603489191 -28.664702381"
+r0105404006001001018_0001_wfi10_f129 detector "1, 2, 4" F129 60.08694 2026-10-12T04:52:30.5480000 1054 6 1 WFI_IMAGE COM WFI "CAR-910 Early GBTDS observations" WFI10 STSCI/SOC 1.2.0 11292558 266.568108566431 -28.77730640397596 2026-10-12T04:53:12.8320000 0.0 "POLYGON ICRS  266.542595676 -28.693268233 266.470390905 -28.798341504 266.593680224 -28.862158605 266.665214166 -28.756592059"
+r0105404006001001018_0002_wfi11_f129 detector "1, 2, 4" F129 60.08694 2026-10-12T04:52:30.5480000 1054 6 1 WFI_IMAGE COM WFI "CAR-910 Early GBTDS observations" WFI11 STSCI/SOC 1.2.0 11091969 266.5803168810526 -28.66815457198616 2026-10-12T04:54:53.9380000 0.0 "POLYGON ICRS  266.554548363 -28.585671581 266.483728451 -28.688322446 266.606134417 -28.751655040 266.676085690 -28.648408302"
+r0105404006001001018_0003_wfi11_f129 detector "1, 2, 4" F129 60.08694 2026-10-12T04:52:30.5480000 1054 6 1 WFI_IMAGE COM WFI "CAR-910 Early GBTDS observations" WFI11 STSCI/SOC 1.2.0 10975059 266.5076892759298 -28.68439609692629 2026-10-12T04:56:35.0440000 0.0 "POLYGON ICRS  266.481974324 -28.601899268 266.411071811 -28.704512037 266.533452482 -28.767910426 266.603486715 -28.664701274"
+r0105404007001001018_0001_wfi10_f158 detector "1, 2, 4" F158 60.08694 2026-10-12T07:21:10.5580000 1054 7 1 WFI_IMAGE COM WFI "CAR-910 Early GBTDS observations" WFI10 STSCI/SOC 1.2.0 11055180 266.5681087673302 -28.77730582118815 2026-10-12T07:21:52.9230000 0.0 "POLYGON ICRS  266.542595871 -28.693267646 266.470391101 -28.798340926 266.593680431 -28.862158027 266.665214371 -28.756591472"
+r0105404007001001018_0002_wfi11_f158 detector "1, 2, 4" F158 60.08694 2026-10-12T07:21:10.5580000 1054 7 1 WFI_IMAGE COM WFI "CAR-910 Early GBTDS observations" WFI11 STSCI/SOC 1.2.0 11296316 266.5803178933757 -28.66815416579789 2026-10-12T07:23:30.9070000 0.0 "POLYGON ICRS  266.554549358 -28.585671173 266.483729461 -28.688322055 266.606135446 -28.751654636 266.676086704 -28.648407881"
+r0105404007001001018_0003_wfi11_f158 detector "1, 2, 4" F158 60.08694 2026-10-12T07:21:10.5580000 1054 7 1 WFI_IMAGE COM WFI "CAR-910 Early GBTDS observations" WFI11 STSCI/SOC 1.2.0 11005791 266.507689752698 -28.68439689840361 2026-10-12T07:25:08.8910000 0.0 "POLYGON ICRS  266.481974808 -28.601900062 266.411072279 -28.704512832 266.533452951 -28.767911235 266.603487201 -28.664702083"
+r0105405011001001018_0001_wfi11_f213 detector "1, 2, 4" F213 60.08694 2026-10-19T22:42:46.5090000 1054 11 1 WFI_IMAGE COM WFI "CAR-910 Early GBTDS observations" WFI11 STSCI/SOC 1.2.0 10978403 266.4855943678151 -28.67009109977669 2026-10-19T22:43:40.0360000 0.0 "POLYGON ICRS  266.459779818 -28.587613405 266.389011501 -28.690307820 266.511461137 -28.753592094 266.581356145 -28.650304082"
+r0105405011001002011_0001_wfi11_f062 detector "1, 2, 4" F062 60.08694 2026-10-19T23:26:43.4770000 1054 11 1 WFI_IMAGE COM WFI "CAR-910 Early GBTDS observations" WFI11 STSCI/SOC 1.2.0 10953033 266.4855939753271 -28.67009134079381 2026-10-19T23:27:40.9140000 0.0 "POLYGON ICRS  266.459779465 -28.587613634 266.389011096 -28.690308025 266.511460705 -28.753592347 266.581355765 -28.650304359"
+r0105405011001003018_0001_wfi11_f184 detector "1, 2, 4" F184 60.08694 2026-10-20T00:41:24.7250000 1054 11 1 WFI_IMAGE COM WFI "CAR-910 Early GBTDS observations" WFI11 STSCI/SOC 1.2.0 11057173 266.4855939900962 -28.6700922607488 2026-10-20T00:42:18.1510000 0.0 "POLYGON ICRS  266.459779440 -28.587614560 266.389011115 -28.690308980 266.511460759 -28.753593261 266.581355775 -28.650305244"

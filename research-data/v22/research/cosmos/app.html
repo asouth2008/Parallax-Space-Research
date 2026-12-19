@@ -1,0 +1,171 @@
+<!doctype html><html lang="en"><head><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Parallax  /  A living sky atlas</title>
+<style>
+:root{color-scheme:dark;--line:#abc8e12e;--a:#85e0d6;--mut:#9bafc3;--bg:#070d19;--gold:#f2c089}*{box-sizing:border-box}
+body{margin:0;color:#eaf1fb;background:var(--bg);font:14px/1.48 system-ui,Arial,sans-serif}button,input,select{font:inherit;border:1px solid var(--line);border-radius:8px;padding:8px 12px;background:#112036;color:inherit;min-width:0;max-width:100%}button,select,summary{cursor:pointer}button:hover,select:hover{background:#223750;border-color:#648eac}button.on,.on{color:var(--a);background:#163037;border-color:#6bccc480}a{color:var(--a)}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--gold)}[hidden]{display:none!important}header,.row,nav,.line{display:flex;align-items:center;gap:9px}header,.line{justify-content:space-between}header{height:65px;padding:0 3vw;border-bottom:1px solid var(--line);background:#080f1d;position:relative;z-index:6}header strong{font-size:15px;letter-spacing:3px}header svg{width:34px}nav button{background:none;border:1px solid transparent;font-weight:550;padding:7px 16px;color:#bccadb}.minor,small{color:var(--mut)}.ey{font-size:10.5px;text-transform:uppercase;letter-spacing:1.8px;color:var(--a);font-weight:650}h1,h2,h3,p{margin:0 0 12px}h1,h2{font-family:Georgia,serif;line-height:1.1;font-weight:400;letter-spacing:-.025em}h1{font-size:clamp(30px,3.6vw,50px)}h2{font-size:29px;overflow-wrap:anywhere}p{color:#b4c4d7}#space{display:grid;grid-template-rows:minmax(0,1fr) auto;height:calc(100dvh - 65px);min-height:575px}#view{position:relative;overflow:hidden;background:#040812;isolation:isolate}canvas{display:block}#sky,#back{width:100%;height:100%;position:absolute;inset:0}#sky,#plot{touch-action:none;cursor:grab}#sky:active,#plot:active{cursor:grabbing}#back{pointer-events:none}#intro{position:absolute;top:25px;left:3vw;pointer-events:none;max-width:calc(100% - 360px);text-shadow:0 1px 12px #02040a}#intro h1{margin:8px 0 4px}#caption{color:#b6c8e1;font-size:13px;max-width:465px}#right{position:absolute;top:22px;right:2.4vw;width:292px;max-height:calc(100% - 45px);overflow:auto;background:linear-gradient(135deg,#101c30ee,#0b1221eb);border:1px solid #88aac13a;border-radius:16px;box-shadow:0 20px 55px #0003;padding:17px}#right input{width:100%;font-size:13px;background:#080f1d}#hits button{width:100%;text-align:left;margin:3px 0;font-size:12px;overflow-wrap:anywhere}#detail{margin-top:16px}#detail h2{margin:7px 0 14px;font-size:25px}#detail p{font-size:13px}#detail .row{margin:10px 0}#detail button{font-size:12px}#photo{width:100px;height:100px;float:right;margin:-5px -3px 0 6px}.stat{display:flex;justify-content:space-between;gap:10px;align-items:baseline;padding:7px 0;border-top:1px solid var(--line);font-size:12px;color:var(--mut);font-variant-numeric:tabular-nums}.stat b{color:#eef5f9;text-align:right;font-size:13px;font-weight:500;overflow-wrap:anywhere}#tools{position:absolute;bottom:18px;left:3vw;display:flex;gap:7px;align-items:center;flex-wrap:wrap;max-width:calc(100% - 350px)}#tools button{background:#0c1828d9;font-size:13px}#tools button.on{color:var(--a);border-color:var(--a)}#timebox{background:#091423e6;padding:5px 10px;border-radius:10px;border:1px solid var(--line);font-size:12px;display:flex;align-items:center;gap:7px}input[type=range]{padding:0;accent-color:var(--a);width:118px}#timebox button{padding:4px 8px}#timebox input[type=date]{background:transparent;padding:3px}#scales{display:grid;grid-template-columns:repeat(6,1fr);padding:12px 2.5vw 15px;gap:6px;background:#081120;border-top:1px solid var(--line)}#scales button{border-radius:10px;background:transparent;display:flex;flex-direction:column;gap:4px;text-align:left;position:relative;padding:10px 14px;border-color:transparent;color:#c7d1e2;font-size:14px}#scales button:hover{background:#172840}#scales button.on{border-color:#448b91;background:linear-gradient(110deg,#15323a,#10233a);color:white}#scales button span{font-size:11px;letter-spacing:1px;color:var(--mut)}#scales button.on span{color:var(--a)}#toggle{display:none}#readout{position:absolute;pointer-events:none;max-width:235px;overflow-wrap:anywhere;padding:6px 10px;background:#0a1826ea;border:1px solid #54849a;border-radius:6px;font-size:12px}.content{max-width:1220px;padding:28px 4vw 80px;margin:auto}.content h1{margin:10px 0 20px}.panel{background:#0c1829;border:1px solid var(--line);border-radius:16px;padding:20px;min-width:0}.twocol{display:grid;grid-template-columns:1.55fr 1fr;gap:16px}.content .row{flex-wrap:wrap;margin-bottom:14px}.content img{display:block;max-width:100%;margin:10px auto;border-radius:6px}.content .stat{font-size:13px}.content h3{font-size:16px;font-weight:600}.content p{line-height:1.6}.content canvas{width:100%}.content h2{margin:15px 0}.content summary{color:var(--a);margin:15px 0}.content select{font-size:13px}.content b{color:#ffe2bb}#plot{aspect-ratio:1;background:#030914;border-radius:12px}#chart{height:300px}#tabbar{margin:15px 0 18px}#tabbar button{font-size:13px}#jump{margin-top:8px}#result{color:var(--gold);font-size:13px;min-height:23px}#credits{line-height:1.7;max-width:950px}#credits h2{font-size:23px;margin:16px 0 10px}.warn{font-size:12px;color:#b7c5d5;line-height:1.6}.toplabel{font-variant-numeric:tabular-nums}.mark{color:var(--gold)}.plotbutton{display:block;width:100%;margin:8px 0;text-align:left}#file{width:100%}#bundle{overflow-wrap:anywhere}#guide{border:1px solid var(--line);padding:10px 14px;border-radius:9px}#labels{font-size:12px}#note{margin:12px 0}#legend{display:flex;justify-content:space-around;font-size:12px;color:var(--a)}#help{max-width:650px}#creditlink{color:var(--mut)}
+@media(max-width:920px){header .edition{display:none}#right{width:255px}#tools,#intro{max-width:calc(100% - 290px)}#scales button{padding:10px 7px;font-size:13px}.twocol{grid-template-columns:1fr}#chart{height:250px}}
+@media(max-width:720px){header{height:93px;flex-direction:column;align-items:stretch;padding:7px 10px 9px;gap:4px}header svg{width:26px}header .brand{justify-content:center}header strong{font-size:13px}nav{justify-content:center;gap:2px}nav button{font-size:12px;padding:6px 9px}#space{height:calc(100dvh - 93px);min-height:535px}#scales{grid-template-columns:repeat(3,1fr);padding:6px;gap:1px}#scales button{padding:6px 7px;font-size:12px;gap:0}#scales button span{font-size:10px}#intro{top:14px;max-width:calc(100% - 25px);left:15px}#intro h1{font-size:28px;margin:5px 0}#caption{font-size:11px;max-width:95%}#tools{bottom:8px;left:9px;max-width:calc(100% - 17px);gap:4px}#tools button{padding:6px 8px;font-size:12px}#toggle{display:block;color:var(--a);border-color:var(--a);max-width:135px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#right{display:none;right:8px;top:8px;width:min(90%,310px);max-height:calc(100% - 62px);z-index:4}#right.open{display:block}#timebox{order:-1;width:100%;justify-content:center;padding:4px 6px}#timebox input{max-width:130px}#chart{height:215px}.content{padding:20px 12px 55px}.panel{padding:14px}#tabbar{gap:5px}#tabbar button{padding:7px 9px}.ey{letter-spacing:1.2px;font-size:10px}#help{font-size:12px}#readout{display:none}}
+#worldView,#orbitPlot,#periodGraph{background:#060e1e;border:1px solid var(--line);border-radius:12px;margin:10px 0}#worldView{touch-action:none;cursor:grab}.content select,.content input{max-width:100%}.content .row{gap:7px}.amber{color:#ffcb85}.teal{color:#7ce4d6}.content .row button{font-size:13px}.content button.on{background:#173a44;color:#92f4df;border-color:#51c8b6}#timebox{flex-wrap:wrap}
+#scene3,#crabSky,#pairC{border-radius:12px;background:#040b17;margin:10px auto;touch-action:none;cursor:grab}#crabSky{max-width:580px;cursor:crosshair}#glist{margin:12px 0}button.grow{display:flex;width:100%;justify-content:space-between;align-items:center;border:none;border-bottom:1px solid var(--line);border-radius:5px;background:transparent;text-align:left;padding:7px 12px}button.grow small{display:block;color:#a8bacb;font-size:11px}.stat b{max-width:64%;overflow-wrap:anywhere}#gcount,#stamp3{font-variant-numeric:tabular-nums}#starMass,#intervalC{width:100%;accent-color:#79e0d1}#timebox{max-width:100%}
+#studyPick{display:none}@media(max-width:720px){#tabbar button{display:none}#studyPick{display:block;width:100%;font-size:16px;color:var(--a)}#glist button{font-size:13px}#glist small{overflow-wrap:anywhere}}
+#stripSun[hidden],#solarForecast[hidden],#full87[hidden]{display:none!important}#solarHint{color:#a2e8df}#sunPlate{cursor:zoom-in}#snDiagram,#histA{cursor:crosshair}.sky13{margin-bottom:18px}.sky13 button{font-size:12px}#universe13,#whorlCv{cursor:crosshair}#lhs select{max-width:100%}.duo14,.webb14{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 10px}.duo14 img,.webb14 img{display:block;width:100%;border-radius:12px;margin-bottom:9px}.webb14{grid-template-columns:35% 1fr}.duo14 strong{font-size:14px}.duo14 p{margin:4px 0;font-size:12px}.scale14{height:7px;background:linear-gradient(90deg,#4ba0ff,#ecebdc,#ff695a);border-radius:5px}#gasMap14,#globe14,#corr14{cursor:crosshair}#rhs select{max-width:100%}.sky13{gap:5px}.sky13 button{padding:7px 9px}#condition14{font-size:25px}#utc14{color:#6de2d3}
+.flag14{margin:18px 0;padding:8px 16px;background:#16243c;border-left:2px solid #ffbc7d;border-radius:6px}#tabbar button{display:none}#studyPick{display:block;max-width:100%}#tabbar.show14 button{display:inline-block}#tabbar #all14{display:inline-block}@media(max-width:720px){#tabbar #all14{display:none}}#tabbar{align-items:center}
+.tiles15{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:14px 0;gap:10px}.tiles15 img,.redImg15{width:100%;display:block;border-radius:9px;margin-bottom:7px}.tiles15 small{font-size:12px;color:#b9cde3}.four15{grid-template-columns:repeat(4,1fr)}.two15{grid-template-columns:repeat(2,1fr)}.redImg15{max-width:300px;margin:16px auto}.t15{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;color:#d8e9fc;font-variant-numeric:tabular-nums}.t15 b{color:#79e2d5}.t15 span{font-size:14px}#gal15,#dest15{max-width:min(98%,240px)}#colors15,#clock15,#skyStars15,#rings15,#smallField15{cursor:crosshair}#ident15{overflow-wrap:anywhere}@media(max-width:560px){.tiles15{gap:6px}.four15{grid-template-columns:1fr 1fr}.tiles15 small{font-size:11px}#dest15{max-width:190px}}
+.grid16{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.grid16 img{width:100%;border-radius:10px;display:block}.table16{display:grid;grid-template-columns:1.5fr 1fr .75fr 1fr;gap:8px 3px;font-size:clamp(11px,1.1vw,14px);font-variant-numeric:tabular-nums}#pair16,#route16{max-width:100%}#route16{max-width:70%}#rad16,#year16{accent-color:#7ce7da}</style></head><body>
+<header><div class="row brand"><svg viewBox="0 0 40 40" fill="none" stroke="#9be6da"><circle cx="20" cy="20" r="12"/><ellipse cx="20" cy="20" rx="21" ry="6" transform="rotate(-37 20 20)"/><circle cx="31" cy="9" r="2.7" fill="#f4cb93" stroke="none"/><circle cx="20" cy="20" r="3.5" fill="#9be6da" stroke="none"/></svg><strong>PARALLAX</strong><small> / &nbsp; Sky atlas</small></div><nav id=top><button class=on>Explore</button><button>Field research</button><button>Observations</button><button>Methods</button></nav><div class="ey edition">12 Dec 2026 &nbsp; · &nbsp; Offline</div></header>
+<main id=space><div id=view><canvas id=back></canvas><canvas id=sky aria-label="Rotatable three dimensional map" tabindex=0></canvas><div id=intro><div class=ey id=range></div><h1 id=title></h1><div id=caption></div></div><aside id=right><div class=line><input id=search type=search autocomplete=off placeholder="Find an object on this scale" aria-label="Search this scale"><button id=hide aria-label="Close details" hidden>×</button></div><div id=hits></div><div id=detail></div></aside>
+<div id=tools><button id=minus aria-label="Zoom out">−</button><button id=plus aria-label="Zoom in">+</button><button id=reset>Reset</button><button id=labels>Labels</button><button id=toggle>Inspect</button><div id=timebox></div></div><div id=readout hidden></div></div><div id=scales></div></main>
+<main class=content id=research hidden><div class=ey>Image and spectrum archive</div><h1>Field research</h1><div class=row id=tabbar></div><div id=desk></div></main>
+<main class=content id=catalog hidden><div class=ey>Roman WFI &nbsp; / &nbsp; 414 catalogs</div><h1>10,845,215 detections</h1><p id=help>Explore the index or open <b>Sky-data.zip</b> here to load the individual detections. The viewer reads one catalog at a time on your device. Keep the ZIP intact.</p><div class=row><select id=region aria-label=Region></select><select id=band aria-label=Band></select><select id=exposure aria-label=Exposure></select></div>
+<div class=twocol><section class=panel><canvas id=plot width=900 height=900></canvas><div class=line><small>North ↑ &nbsp; East ←</small><small>Tap a point · wheel to zoom</small></div><div class=row><button id=smaller>−</button><button id=bigger>+</button><button id=origin>Reset view</button><button id=clean>Hide flagged</button></div></section><section class=panel><label for=file class=ey>Attach local data</label><input id=file type=file accept=".zip"><p id=bundle></p><div id=obsmeta></div><div id=detect></div></section></div></main>
+<main id=credits class=content hidden></main>
+@@DATASETS@@
+<script>
+'use strict';
+const $=s=>document.getElementById(s),pi=Math.PI,rad=pi/180,cos=Math.cos,sin=Math.sin,clamp=(n,a,b)=>Math.max(a,Math.min(b,n)),fmt=(n,k=2)=>n==null||!Number.isFinite(+n)?'—':(+n).toLocaleString('en-US',{maximumFractionDigits:k}),stat=(a,b)=>'<div class=stat><span>'+a+'</span><b>'+b+'</b></div>',opt=(v,s)=>'<option value="'+v+'">'+s+'</option>',txt=(k,s)=>$(k).textContent=s,html=(k,s)=>$(k).innerHTML=s;
+const Elements=@@E@@,tex=@@T@@,obs=@@O@@;
+@@INFLATE@@
+function load(k){
+ const v=$('payload-'+k).textContent;if(v[0]!=='~')return JSON.parse(v);
+ const s=atob(v.slice(1)),u=new Uint8Array(s.length);
+ for(let i=0;i<s.length;i++)u[i]=s.charCodeAt(i);
+ return JSON.parse(new TextDecoder().decode(fflate.gunzipSync(u)))
+}let F;
+let page=0,lab=64,active=0;
+function go(k){flash=null;page=k;['space','research','catalog','credits'].forEach((v,i)=>{$(v).hidden=i!==k;$('top').children[i].classList.toggle('on',i===k)});window.scrollTo(0,0);stop();if(k===0)size();if(k===1)study(lab);if(k===2)openCat()}
+[...$('top').children].forEach((b,i)=>b.onclick=()=>go(i))
+const sky=$('sky'),ctx=sky.getContext('2d'),back=$('back'),bg=back.getContext('2d'),narrow=()=>innerWidth<=720;
+let worlds=false,W,H,CX,CY,S,px,zoom=1,az=0,tilt=.6,pan=[0,0],frame=0,playing=false,labels=true,chosen=0,points=[],places=[],year=0,linear=false,day='2026-12-12',rate=5,starMotion=false;
+const sizes=[31,26,19,2600,290,10.5],units=['AU','pc','kpc','kpc','Mpc','Gpc'],keys=['sun','near','disc','group','web','deep'],names=['Solar System','Nearby stars','Milky Way','Local Group','Galaxy survey','Deep universe'],counts=['8 planets','5,908 sources','5,432 tracers','101 galaxies','42,005 galaxies','54,536 records'];
+const subs=['Drag to orbit, scroll or pinch to zoom. Planet sizes are enlarged.','CNS5 positions from parallax. Use the time slider to trace measured velocities.','Open clusters in blue and Cepheid stars in amber. Mint marks 166 globular clusters extending into the halo.','The Local Group and its surroundings. Positions use catalog distances.','2MASS redshift survey. Distance estimates include the effects of peculiar velocities.','Quasars and galaxies seen at different epochs. Gaps reflect survey coverage.'];
+const solar=['Sun','Mercury','Venus','Earth','Mars','Jupiter','Saturn','Uranus','Neptune'],colors=['#ffb14c','#b7b0a8','#f8cd92','#75c4ff','#e38a58','#efc491','#efd6a0','#8ae5e7','#769bff'];
+let sprites=[];
+function sphere(i,source){
+ const N=228,c=document.createElement('canvas');c.width=c.height=N;let g=c.getContext('2d'),t=document.createElement('canvas');t.width=512;t.height=256;let h=t.getContext('2d');h.drawImage(source,0,0);let rgb=h.getImageData(0,0,512,256).data,data=g.createImageData(N,N),out=data.data;
+ for(let j=0;j<N;j++)for(let k=0;k<N;k++){
+ let x=(k-113.5)/113.5,y=(j-113.5)/113.5,q=1-x*x-y*y;if(q<0)continue;
+ let z=Math.sqrt(q),u=(Math.floor((Math.atan2(x,z)/(2*pi)+.5)*512)+(i===3?20:0))%512,v=clamp(Math.floor((Math.asin(y)/pi+.5)*256),0,255),idx=(v*512+u)*4,jj=(j*N+k)*4;
+ let m=i===0?1.16-.23*(1-z):.075+1.07*Math.pow(Math.max(0,-.66*x-.32*y+.64*z),.67);
+ for(let a=0;a<3;a++)out[jj+a]=rgb[idx+a]*m+(i===3?[22,105,193][a]*Math.pow(1-z,3)*m:0);
+ out[jj+3]=255}
+ g.putImageData(data,0,0);sprites[i]=c;queue()
+}
+function ball(g,i,x,y,r){
+ g.save();g.translate(x,y);g.rotate((i===6?-17:i===7?78:i===3?18:-7)*rad);
+ function ring(front){for(let j=0;j<32;j++){let R=r*(1.24+j*.027);if(j===22||j===23)continue;g.lineWidth=r*.029;g.strokeStyle='rgba(232,211,177,'+(.37+.18*sin(j*9)+(j>11?.23:0))+')';g.beginPath();g.ellipse(0,0,R,R*.225,0,front?0:pi,front?pi:2*pi);g.stroke()}}
+ if(i===6)ring(false);
+ if(i===0){let a=g.createRadialGradient(0,0,r*.6,0,0,r*5);['#ffde97e0','#ffb34560','#f77c181a','#fa8a1400'].forEach((c,j)=>a.addColorStop([0,.13,.4,1][j],c));g.fillStyle=a;g.fillRect(-5*r,-5*r,10*r,10*r)}
+ if(sprites[i])g.drawImage(sprites[i],-r,-r,r*2,r*2);else{g.fillStyle=colors[i];g.beginPath();g.arc(0,0,r,0,2*pi);g.fill()}
+ if(i===6)ring(true);g.restore()
+}
+function orbits(){
+ let T=(Date.parse(day+'T00:00:00Z')/86400000-10957.5)/36525;
+ points=[{name:'Sun',p:[0,0,0],d:0}];
+ for(let i=0;i<8;i++){
+ let [a,e,I,L,w,N]=Elements[2*i].map((v,k)=>v+T*Elements[2*i+1][k]);I*=rad;N*=rad;let M=((L-w)%360)*rad;w=w*rad-N;
+ let E=M;for(let j=0;j<8;j++)E-=(E-e*sin(E)-M)/(1-e*cos(E));
+ function pos(E){let X=a*(cos(E)-e),Y=a*Math.sqrt(1-e*e)*sin(E),x=X*cos(w)-Y*sin(w),y=X*sin(w)+Y*cos(w);return [x*cos(N)-y*cos(I)*sin(N),x*sin(N)+y*cos(I)*cos(N),y*sin(I)]}
+ points.push({name:solar[i+1],p:pos(E),d:Math.hypot(...pos(E)),a,e,I,orbit:Array.from({length:161},(_,k)=>pos(k*pi/80))})
+ }if(beltMode)minorPositions() }
+function project(p){let [x,y,z]=p;if(warp)z*=warp;if(active===0&&!linear){let d=Math.hypot(x,y,z)||1,f=31*Math.log1p(3*d)/Math.log(94)/d;x*=f;y*=f;z*=f}let u=x*cos(az)-y*sin(az),v=x*sin(az)+y*cos(az);return [CX+pan[0]+u*S*zoom,CY+pan[1]-(v*sin(tilt)+z*cos(tilt))*S*zoom,v*cos(tilt)-z*sin(tilt)]}
+function coords(r){let l=r.l*rad,b=r.b*rad,h=r.d*cos(b),p=[h*cos(l),h*sin(l),r.d*sin(b)];if(active===1&&year&&r.vx!=null){let f=year*1.022712165e-6;p[0]+=r.vx*f;p[1]+=r.vy*f;p[2]+=r.vz*f}return p}
+function visible(r){if(starMotion&&r.vx==null)return false;if(!warp)return true;let d=Math.hypot(r.p[0]-8.2,r.p[1]);return r.period&&d>=13&&d<18}
+function nextObj(){let j=chosen;do{j=(j+1)%points.length}while(!visible(points[j])&&j!==chosen);choose(j,true)}
+function pin(){anchor=anchor<0?chosen:-1;choose(chosen)}
+function choose(i,focus=false){flash=null;
+ chosen=i;let r=points[i];if(!r)return;
+ if(focus){pan=[0,0];let q=project(r.p);pan=[CX-q[0],CY-q[1]]}
+ txt('toggle','⌕ '+r.name);$('search').value='';html('hits','');
+ let st='',note='',kind='',tail='';
+ if(beltMode&&i>8){
+ kind='JPL small body  /  '+r.spkid;
+ st=stat('Sun distance',fmt(r.d,4)+' AU')+stat('Semimajor axis',fmt(r.a,4)+' AU')+stat('Perihelion · aphelion',fmt(r.q,2)+' / '+fmt(r.ad,2)+' AU')+stat('Orbital period',fmt(r.per/365.25,3)+' yr')+stat('Inclination',fmt(r.i,2)+'°')+stat('Eccentricity',fmt(r.e,5))+stat('Diameter',r.diameter==null?'Unlisted':fmt(r.diameter,2)+' km')+stat('Absolute magnitude H',fmt(r.H,2))+stat('Elements · JD',fmt(r.epoch,1));
+ note='Approximate two-body orbit at the selected date. Accuracy decreases away from the element epoch.';
+ tail='<button class=on onclick="openField(20)">Explore gaps →</button> <button onclick="frameMinor()">Frame orbit</button> <button onclick="scale(0)">Planets only</button>'
+ }else if(active===0){
+ kind=i?'Planet   /   0'+i:'G-type star';st=stat('Sun distance',fmt(r.d,4)+' AU')+(i?stat('Semimajor axis',fmt(r.a,4)+' AU')+stat('Orbital tilt',fmt(r.I/rad,3)+'°')+stat('Eccentricity',fmt(r.e,5)):'');
+ note=i===3?'The plotted position is the Earth–Moon barycenter.':i===0?'The Sun anchors the planetary orbits. Switch to nearby stars to see where it lies in the local neighborhood.':'Heliocentric orbit from the JPL approximate elements. Lighting and spin are illustrative.';
+ tail='<button onclick="choose((chosen+1)%9)">Next body →</button> <button onclick="scale(1)">Nearby stars</button>'
+ }else{
+ kind=['','CNS5 · Milky Way','Open cluster','Galaxy inventory','2MASS · Redshift','Spectroscopic target'][active];
+ st=stat(active>=4&&!diskMode?'Comoving distance':'Sun distance',fmt(r.d,4)+' '+units[active])+stat('RA · Dec',fmt(r.ra,5)+'°  /  '+fmt(r.dec,5)+'°')+stat('Galactic ℓ · b',fmt(r.l,3)+'°  /  '+fmt(r.b,3)+'°');
+ if(active===1){st+=stat('Light travel at catalog distance',fmt(r.d*3.261563777,3)+' yr')+stat('Radial speed',r.rv==null?'Unmeasured':fmt(r.rv)+' km/s')+stat('μ α* · δ   (mas/yr)',fmt(r.pmRA,1)+' / '+fmt(r.pmDec,1))+stat('Reference epoch',r.epoch??'—');
+ if(r.vx!=null)st+=stat('At slider offset',fmt(Math.hypot(...r.p),4)+' pc');
+ note=r.vx==null?'Missing velocity components. This marker stays at its catalog position.':'The line shows straight-line motion relative to the Sun. Acceleration and binary motion are omitted.'}
+ if(showGaia){kind='Gaia DR4 · catalog entry';st+=stat('System',r.archive_host||r.local||r.known_system||'—')+stat('Trial period',r.period?fmt(r.period,3)+' d':'—');note='Blue denotes catalog entries. Gold marks stars linked to NASA planet hosts. A host match alone cannot confirm a companion.'}
+ else if(r.name==='Crab Nebula'){kind='Supernova remnant';note='Hubble imaged the filaments with two cameras. The distance assumes 6,500 light-years.'}
+ else if(worlds){kind='Planet host · NASA archive';st+=stat('Listed planets',r.number)+stat('Light travel',fmt(r.d*3261.56,1)+' years');note='Gold marks systems with multiple entries. Survey selection strongly shapes this distribution.'+(r.flag?' Includes a disputed entry.':'')}
+ else if(active===2&&r.period){kind='Classical Cepheid';st+=stat('Distance error',fmt(r.err,3)+' kpc')+stat('Period',fmt(r.period,5)+' d')+stat('Age',r.age==null?'—':fmt(r.age)+' Myr');note='The WISE distance estimate uses the period and luminosity of a pulsating star.'}
+ else if(active===2){st+=stat('Catalog members',fmt(r.count))+stat('Age estimate',r.logAge==null?'—':fmt(10**r.logAge/1e6,1)+' Myr');note='The reference rings indicate the Galactic plane. The cluster sample traces just part of the disk.'}
+ if(dwarfMode){
+ kind=r.confirmed_galaxy?'LVDB · confirmed galaxy':'LVDB · classification uncertain';
+ st+=stat('Host key',r.host||'—')+stat('Distance error · kpc',r.distance_em==null||r.distance_ep==null?'Unspecified':'−'+fmt(r.distance_em,2)+' / +'+fmt(r.distance_ep,2))+stat('Line-of-sight speed',r.vlos_systemic==null?'—':fmt(r.vlos_systemic,1)+' km/s')+stat('Metallicity',r.metallicity==null?'—':fmt(r.metallicity,2)+' dex')+stat('Absolute V',r.M_V==null?'—':fmt(r.M_V,2))+stat('Local Group link',r.old_name||'—');
+ note='Pace et al. · Local Volume Database. Some distances assume a host association. Directional matches are provisional.'
+ }else if(active===3){st+=stat('Type',r.type)+stat('Heliocentric speed',fmt(r.rv,1)+' km/s')+stat('Stellar [Fe/H]',r.FeH==null?'—':fmt(r.FeH)+' dex');note='McConnachie catalog distances. Membership and physical association require separate evidence.'}
+ if(active===4){st+=stat('cz',fmt(r.cz)+' km/s')+stat('K magnitude',fmt(r.mag));note='Planck18 conversion from catalog redshift. The empty band near the Galactic plane reflects foreground dust and the survey mask.'}
+ if(active===5){st+=stat('Redshift z',fmt(r.z,6))+stat('Lookback time',fmt(r.time,4)+' Gyr');note='These are observations on our past light cone. The displayed positions use a comoving distance convention.';
+ if(r.name.startsWith('A2744')){kind='Abell 2744 • model';note='The lens marker is the mass-map reference direction. Source directions are estimated by CATS v4.1. Distances use Planck18.'}if(r.name.startsWith('goods-')){F??=load('fields');let q=F.meta[r.name];st+=stat('JADES quality',q[0])+stat('NIRSpec date',q[2])+stat('Detected lines',q[3].join(' · ')||'See catalog');note='Selected R1000 lines at S/N ≥ 5. O3 denotes doubly ionized oxygen. Line strengths alone do not give abundances.'}}
+ tail='<button onclick="nextObj()">Next object →</button> <button onclick="openField('+(r.name.startsWith('A2744')?6:[0,0,2,0,3,1][active])+')">Field research</button>'
+ }
+ if(active===5&&!candleMode&&r.name.startsWith('COSMOS ')){kind='COSMOS · WFI / COSMOS2025';tail='<button class=on onclick="goSky(2,points[chosen].name)">Image &amp; visits ↗</button>';st+=stat('Spectroscopic survey',r.credit)+stat('WFI dates ≥3σ',r.dates)}
+ if(active===5&&r.name.startsWith('goods-'))tail=spectralClock(r.name,r.z)+nebulaPanel(r.name)+tail;
+ if(active===2&&r.name==='NGC 3324')tail='<button class=on onclick="goSky(0)">View the Cliffs ↗</button>'+tail;
+ if(active===0&&i>0&&i<9){let au=Math.hypot(...r.p);st+=stat('Solar flux · Earth units',fmt(1/(au*au),5))+stat('Sun’s pull',fmt(.00593008/(au*au),8)+' m/s²');tail+='<button onclick="openPlanets(&quot;Proxima Cen&quot;)">Starlight at Proxima ↗</button>'}
+ if(r.name==='Crab Nebula')tail='<button class=on onclick="openField(15)">Compare Hubble images →</button> '+tail;
+ if(active===0&&i>0&&i<9&&!beltMode)tail+=sunEnergy(i);
+ if(active===0&&i>=3&&i<9)tail='<button class=on onclick="openMoons(solar[chosen])">Explore moons →</button> '+tail;
+ if(active===1&&r.pmRA!=null&&r.pmDec!=null)st+=stat('23 yr linear sky motion',fmt(.023*Math.hypot(r.pmRA,r.pmDec),3)+'″');
+ if(active===0||active===1)tail='<button class=on onclick="openField(60)">Across scales ↗</button> '+tail;
+ if(active===1)tail='<button onclick="selectPair16(5449)">Stellar passages ↗</button> '+tail;
+ if(active===1)tail+=binaryNotes(r)+travelNote(r);
+ if(active===1&&r.plx4)st+=stat('Gaia DR4 distance check',fmt(1000/r.plx4,4)+' pc');
+ if(active===1&&r.assoc)tail=r.assoc.map((id,j)=>'<button onclick="openGaia(points[chosen].assoc['+j+'])">'+id+'</button>').join(' ')+tail;
+ if(showGaia)tail='<button class=on onclick="openGaia(points[chosen].name)">Open Gaia record</button> <button onclick="nextObj()">Next →</button>';
+ else if(!dwarfMode&&(worlds||r.host))tail='<button class=on id=exploreWorlds onclick="openPlanets(points[chosen].host||points[chosen].name)">Explore planets →</button> '+tail;
+ if(active===0&&i!==3){
+ let dist=Math.hypot(...r.p.map((v,k)=>v-points[3].p[k]));st+=stat('From Earth system',fmt(dist,4)+' AU')+stat('One-way light time',fmt(dist*499.00478384/60,2)+' min');
+ tail='<button onclick="sendLight()">Send light from Earth</button> '+tail;
+ note+=' The signal uses fixed positions at the selected date. Playback is accelerated. Linear AU shows the straight path.'
+ }
+ if(active===1&&!lightMode&&r.vx!=null){
+ let [t,d]=flyBy();if(Math.abs(t)<=100000){
+ st+=stat('Linear closest pass',fmt(d,3)+' pc')+stat('From reference epoch',fmt(Math.round(Math.abs(t)))+' yr '+(t<0?'earlier':'later'));tail='<button onclick="pass()">Show closest pass</button> '+tail}
+ }
+ if(active===3&&r.name==='NGC 300')tail='<button onclick="openField(52)">ULX-1 history ↗</button><button onclick="volGo15(46)">NGC 55 pair ↗</button> '+tail;
+ if(active===3&&['NGC 3109','NGC 300'].includes(r.name)){let id=r.name==='NGC 3109'?'NGC3109':'NGC0300';tail='<button id=jumpCurve>Rotation curve</button> '+tail}
+ if(active===4&&diskMode){
+ kind='SPARC · Disk galaxy';note='Distances from SPARC, including redshift and independent estimates. Velocities come from rotation curves.';st=stat('SPARC distance',fmt(r.d,2)+' ± '+fmt(r.errD,2)+' Mpc')+stat('RA · Dec',fmt(r.ra,4)+'° / '+fmt(r.dec,4)+'°')+stat('Flat velocity',r.Vflat?fmt(r.Vflat,1)+' km/s':'Unavailable')+stat('Neutral H',fmt(r.MHI,3)+' billion M☉')+stat('Disk tilt',fmt(r.inc)+'°');tail='<button id=jumpCurve>Open rotation curve</button> <button onclick="nextObj()">Next galaxy →</button>'
+ }
+ if(active===5&&r.name.startsWith('Refsdal')){
+ kind='Hubble · apparent direction';note='One of five sightlines to a single lensed supernova. This point uses the observed image angle and approximate host redshift. Do not treat the angular separation as a physical distance between explosions.';tail='<button onclick="openField(7)">Compare arrival times</button>'}
+ if(!warp){tail+='<div style="margin-top:10px"><button onclick="pin()">'+(anchor>=0?'Clear ruler':'Measure from here')+'</button></div>';
+ if(anchor>=0){let a=points[anchor],dist=Math.hypot(...a.p.map((q,j)=>q-r.p[j]));tail+='<p class=warn>From '+a.name+' · choose another object</p>'+stat(active>=4&&!diskMode?'Comoving interval':'3D separation',fmt(dist,5)+' '+units[active]);
+ if(active===5)tail+=stat('Lookback difference',fmt(Math.abs(a.time-r.time)*1000,2)+' Myr');
+ if(active===1&&a.vx!=null&&r.vx!=null&&anchor!==chosen){let dp=r.p.map((v,j)=>v-a.p[j]),dv=['vx','vy','vz'].map(q=>r[q]-a[q]);tail+=stat('Relative speed',fmt(Math.hypot(...dv))+' km/s');}
+ }}else tail+='<p class=warn>Y &lt; 0 in amber, Y &gt; 0 in teal. The height difference traces sample geometry. Survey coverage and dust can bias the medians. Reset to show all tracers.</p>';
+ if(!active&&i<9)tail='<button class=on onclick="openGlobe(chosen)">Inspect globe ↗</button> '+tail;
+ if(!active&&i<9)tail='<button class=on onclick="openField(23)">Track sunspots →</button> '+tail;
+ if(!active&&i<9)tail+='<button onclick="openField(20)">Asteroid gaps</button>';
+ if(active===3&&r.name==='LMC')tail='<button class=on onclick="openField(19)">SN 1987A →</button> '+tail;
+ if(active===4&&!diskMode){let link=load('sibs').find(a=>a.candidate===r.name);if(link){kind=link.host+' · 2MASS';tail='<button class=on onclick="siblingAt('+link.early+')">Compare supernovae →</button> '+tail}}
+ if(candleMode){kind='Pantheon+ · Type Ia';st+=stat('Modulus · SH0ES',fmt(r.mu,3)+' mag')+stat('Luminosity distance',fmt(r.dL_mpc,2)+' Mpc')+stat('Light curves',r.n_obs)+stat('Host candidate',r.candidate||'—');tail='<button class=on onclick="candleAt('+r.event+')">Distance chart →</button> '+(r.sibling!=null?'<button onclick="siblingAt('+r.event+')">Host image</button> ':'')+'<button onclick="nextObj()">Next object →</button>';note='Comoving coordinates use Planck18 at corrected redshift. Brightness gives a separate, calibrated luminosity distance.'}
+ if(active===3&&r.name!=='LMC')tail='<button class=on onclick="toM31()">Andromeda in depth →</button> '+tail;
+ if(dwarfMode)tail=dwarfPanel(r.key)+tail;
+ if(active===5&&!candleMode&&r.name.startsWith('COSMOS '))tail+='<button onclick="beamOpen(skyRows(&quot;COSMOS&quot;).findIndex(r=>r.name===points[chosen].name))">Four filters ↗</button>';
+ if(active===5&&r.name.startsWith('COSMOS '))tail='<button class=on onclick="openCos11(points[chosen].name)">Six images &amp; field depth ↗</button>'+tail;
+ if(r.gc12){
+ kind='Milky Way / Globular cluster';note='Baumgardt compilation. The model integrates three dark halo normalizations using the same present motion.';
+ st=stat('Distance from Sun',fmt(r.d,2)+' kpc')+stat('Galactic speed',fmt(r.speed,2)+' km/s')+stat('RA / Dec',fmt(r.ra,5)+'° / '+fmt(r.dec,5)+'°')+stat('Mass estimate',r.mass_msun?fmt(r.mass_msun,0)+' M☉':'Unlisted');
+ tail='<button class=on onclick="haloHome(points[chosen].key)">Follow this cluster ↗</button>'
+ }
+ if(active===0&&i>0&&i<9)tail='<button onclick="shadow12(&quot;sun&quot;,solar[chosen])">Transit from afar ↗</button>'+tail;
+ if((active===0&&i<9)||(!worlds&&!dwarfMode&&!diskMode&&!candleMode&&!showGaia&&active>0&&Number.isFinite(r.ra)&&Number.isFinite(r.d)))tail='<button onclick="jump13()">Place in One sky ↗</button> '+tail;
+ if(r.name==='Jupiter'||r.name==='SDSS J114356.35+025954.7')tail='<button class=on onclick="openField(43)">Jupiter crossing ↗</button> '+tail;
+ if(r.name==='COSMOS 388757')tail='<button class=on onclick="openField(44)">Detector evidence ↗</button> '+tail;
+ tail+=rulerPanel11(r,i);
+ html('detail',(active===0&&i<9?'<canvas id=photo style="cursor:pointer" title="Inspect globe" onclick="openGlobe(chosen)" width=240 height=240></canvas>':'')+'<div class=ey>'+kind+'</div><h2>'+r.name+'</h2><div style="clear:both">'+st+'</div><p style="margin-top:12px">'+note+'</p>'+tail);
+ if($('jumpCurve'))$('jumpCurve').onclick=()=>rotationAt(active===4?r.name:r.name==='NGC 3109'?'NGC3109':'NGC0300');
+ if(active===0&&i<9)ball($('photo').getContext('2d'),i,120,120,i===6?56:103);
+ queue()
+}
+</script>

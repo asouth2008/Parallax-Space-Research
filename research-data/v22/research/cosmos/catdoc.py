@@ -1,0 +1,2 @@
+from oldlight import *
+fm.run({'irsa_meta.csv':tap("SELECT table_name,column_name,description FROM TAP_SCHEMA.columns WHERE table_name IN ('cosmos2020c','cosmos2020f','cosmos2015') AND column_name IN ('lp_type','type','lp_zpdf','lp_zbest','lp_chis','lp_mods')","https://irsa.ipac.caltech.edu/TAP/sync"),'cosdoc':'https://irsa.ipac.caltech.edu/data/COSMOS/gator_docs/cosmos2020c.html','cos15':'https://irsa.ipac.caltech.edu/data/COSMOS/gator_docs/cosmos2015.html'})

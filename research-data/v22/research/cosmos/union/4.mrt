@@ -1,0 +1,63 @@
+Title: Climbing the Cliffs: Classifying YSOs in the Cosmic Cliffs JWST Data 
+       using a Probabilistic Random Forest 
+Authors: Crompvoets B.L., Di Francesco J., Teimoorinia H., Preibisch T. 
+Table: Candidate YSOs from other works matched to our candidate YSOs
+================================================================================
+Byte-by-byte Description of file: ajad51fct4_mrt.txt
+--------------------------------------------------------------------------------
+   Bytes Format Units Label   Explanations
+--------------------------------------------------------------------------------
+   1- 16 A16    ---   cYSO    cYSO position-based name
+  18- 56 A39    ---   Prior   Previous Works (1)
+  58- 61 F4.2   ---   Prob    ?="" Probability
+  63- 66 F4.2   ---   Nearby  ?="" Nearby Probability (2)
+--------------------------------------------------------------------------------
+Note (1): The different catalog matches (OHL*, Ohlendorf et al. 2013
+    [2013A&A...552A..14O]; CXOU, Preibisch et al. 2014
+    [2014A&A...564A.120P]; SPICY, Kuhn et al. 2021
+    [2021ApJS..254...33K]) and outflow (MHO ####, Reiter et al. 2022
+    [2022MNRAS.517.5382R]) numbers or other HH object designations
+    associated with each object are labelled.
+Note (2): If this probability is less than 50% or not found in at
+    least 4 of 6 runs, we also check for nearby (within FWHM of
+    original detector) sources of higher probability due to
+    resolution differences in previous surveys. The J-2000
+    designation is marked as the object with greater probability in
+    these cases.
+--------------------------------------------------------------------------------
+J103652.3-583809 HH 1219; SPICY 7434; OHL*               1.00      
+J103702.1-583658 HH c-4; SPICY 7467                      1.00      
+J103647.3-583810 MHO 1634; SPICY 7423; OHL*              0.63      
+J103650.5-583752 MHO 1637; OHL*                          1.00      
+J103652.3-583809 MHO 1638                                0.01 1.00 
+J103653.8-583748 MHO 1639; HH 1221; HH 1003 Aa           0.78      
+J103651.3-583709 MHO 1640                                0.52 0.87 
+J103654.4-583618 MHO 1645; MHO 1646                      0.66      
+J103654.0-583720 MHO 1647; HH 1002a; SPICY 7441; OHL*    0.99      
+J103652.9-583737 MHO 1650                                0.01 0.70 
+J103653.3-583754 MHO 1651; HH 1003B/Ca; SPICY 7438; OHL* 1.00      
+J103652.7-583805 MHO 1652                                0.67      
+J103649.0-584010 OHL*                                    0.67      
+J103649.2-583821 OHL*                                    0.99      
+J103648.9-583805 SPICY 7428; CXOU J103648.8-583804; OHL* 1.00      
+J103652.5-583725 SPICY 7435; OHL*                        1.00      
+J103656.6-583659 SPICY 7444                              0.66      
+J103658.4-583619 SPICY 7448                              1.00      
+J103659.1-583525 SPICY 7454                              1.00      
+J103700.1-583528 SPICY 7461                              1.00      
+J103700.3-583830 SPICY 7462; CXOU J103700.4-583829       1.00      
+J103700.7-583545 SPICY 7464                              1.00      
+J103700.9-583623 SPICY 7465                              1.00      
+J103706.4-583518 SPICY 7475; OHL*                        1.00      
+J103706.7-583420 SPICY 7476                              1.00      
+J103708.4-583655 SPICY 7479                              1.00      
+J103711.3-583445 SPICY 7481; CXOU J103711.4-583442; OHL* 1.00      
+J103711.7-583424 SPICY 7482                              1.00      
+J103652.4-583627 CXOU J103652.5-583627                        0.81 
+J103653.9-584055 CXOU J103653.9-584054                   0.64      
+J103654.8-583733 CXOU J103654.7-583731                        0.64 
+J103656.3-583705 CXOU J103656.2-583706                        0.77 
+J103658.7-583518 CXOU J103658.8-583517                        0.99 
+J103700.6-583807 CXOU J103700.6-583807                   0.78      
+J103704.1-583500 CXOU J103704.0-583501                        0.81 
+J103705.9-583518 CXOU J103705.9-583520                        0.78 

@@ -1,0 +1,161 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - name: fileSetName
+#   datatype: string
+#   meta: !!omap
+#   - {description: The unique string-based identifier assigned to each data set.}
+# - name: dataset_category
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'Associated category of this data set. Possible values are ''detector'', ''skycell'', ''microlensing'', or ''spectra''.'}
+# - name: productLevel
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'Product level: 1 = uncalibrated detector data (e.g. ramps), 2 = calibrated detector rate images, 3 = re-pixellated
+#       data including co-additions and mosaics, 4 = information extracted from pixel-level data (e.g., source catalogs, 1-D extracted
+#       spectra, and light curves)'}
+# - name: optical_element
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'Name of the optical element used to take the science data. View the Roman Archive Manual <a href="https://roman-docs.stsci.edu/roman-instruments/the-wide-field-instrument/observing-with-the-wfi/wfi-optical-elements"
+#       target="help" rel="noopener noreferrer">Optical Elements page</a> for more information.'}
+# - name: exposure_time
+#   datatype: float64
+#   meta: !!omap
+#   - {description: The difference in time (in units of seconds) between the start of the first reset/read and end of the last read in
+#       the readout pattern.}
+# - name: visit_start_time
+#   datatype: string
+#   meta: !!omap
+#   - {description: The UTC time at the beginning of the visit.}
+# - name: program
+#   datatype: int64
+#   meta: !!omap
+#   - {description: 'ID number (integer) assigned to the proposal (e.g. 1012, 12045)'}
+# - name: pass
+#   datatype: string
+#   meta: !!omap
+#   - {description: The collection of activities generated from each iteration of a Pass Plan. Multiple Passes may be generated from the
+#       same Pass Plan to allow repetition or execute at different orientations}
+# - name: segment
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'Identifier for the segment. A segment is the sequence of activities produced by each iteration of an Astronomer''s
+#       Proposal Tool (APT) segment plan in a pass. A segment may include multiple traversals of mosaic pattern(s), with element wheel
+#       moves occurring between observations. The allowed range of segment numbers is 001 to 999 inclusive.'}
+# - name: exposure_type
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'The type of data in the exposure. Possible values are ''WFI_IMAGE'', ''WFI_SPECTRAL'', ''WFI_IM_DARK'', ''WFI_SP_DARK'',
+#       ''WFI_FLAT'', ''WFI_LOLO'', or ''WFI_WFSC''.'}
+# - name: program_category
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'The submitted proposal category of the program. The categories include calibration (CAL), core community survey (CCS),
+#       coronagraph technology demonstration (CGI), observatory commissioning (COM), engineering (ENG), general astrophysics survey (GAS),
+#       general investigator (GI), and observing conducted at the direction of the National Aeronautics and Space Administration (NASA).'}
+# - name: program_subcategory
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'The submitted proposal subcategory of the program. The subcategories include calibration (CAL), coronagraph technology
+#       demonstration (CGI), community research programs (CR), discretionary research programs (DR), Galactic Bulge Time Domain Survey
+#       (GBTD), High-Latitude Time Domain Survey (HLTD), High-Latitude Wide-Area Survey (HLWA), observational research program (OR), Wide
+#       Field Instrument (WFI), and Wavefront Sensing and Control (WFSC). All subcategories belong to only a subset of the program.category
+#       values.'}
+# - name: program_title
+#   datatype: string
+#   meta: !!omap
+#   - {description: Program Title}
+# - name: detector
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'Name of the Wide Field Instrument (WFI) detector used to take the science data in this file. Allowable values are
+#       ''WFI'' followed by a zero-padded number from 01 to 18 (for example, ''WFI01'').'}
+# - name: origin
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'The name of the institution or organization responsible for creating this file: ''STSCI/SOC'' or ''IPAC/SSC''.'}
+# - name: calibration_software_version
+#   datatype: string
+#   meta: !!omap
+#   - {description: The version of the calibration software used to generate the product}
+# - name: ArchiveFileID
+#   datatype: string
+#   meta: !!omap
+#   - {description: ArchiveFileID}
+# - name: ra
+#   datatype: float64
+#   meta: !!omap
+#   - {description: 'Right ascension at the center of the image or skycell, in degrees.'}
+# - name: dec
+#   datatype: float64
+#   meta: !!omap
+#   - {description: 'Declination at the center of the image or skycell, in degrees.'}
+# - name: exposure_start_time
+#   datatype: string
+#   meta: !!omap
+#   - {description: 'The UTC time at the beginning of an exposure, or the UTC start time of the first exposure used to create a co-added
+#       product.'}
+# - name: ang_sep
+#   datatype: float64
+#   meta: !!omap
+#   - {description: Angular Separation}
+# - name: s_region
+#   datatype: string
+#   meta: !!omap
+#   - {description: The region of the sky enclosed by the pixel data contained within this file. This is given as a polygon stored as
+#       a string with the vertices defined by a list of right ascension and declination pairs in units of degrees.}
+# meta: !!omap
+# - search_params:
+#     conditions: []
+#     count_only: false
+#     limit: 3000
+#     offset: 0
+#     radius: 5.0
+#     radius_units: arcseconds
+#     search_key: []
+#     select_cols: [fileSetName, dataset_category, productLevel, optical_element, exposure_time, visit_start_time, program, pass, segment,
+#       exposure_type, program_category, program_subcategory, program_title, detector, origin, calibration_software_version, ArchiveFileID,
+#       ra, dec, exposure_start_time, ang_sep, fileType, includedLevels, s_region]
+#     skip_count: true
+#     sort_by: [ang_sep, fileSetName]
+#     sort_desc: [false, false]
+#     target: [83.842 -5.4215]
+#     user_fields: []
+# schema: astropy-2.0
+fileSetName dataset_category productLevel optical_element exposure_time visit_start_time program pass segment exposure_type program_category program_subcategory program_title detector origin calibration_software_version ArchiveFileID ra dec exposure_start_time ang_sep s_region
+r01028_p_v08009001001001_083m06x40y56_f146 skycell "3, 4" F146 60.08694076409341 "" 1028 9 1 "" COM WFI "CAR-086 Alignment Star Tracker to WFI" "" STSCI/SOC 1.2.0 14776376 83.81352035981571 -5.44640337860289 2026-10-08T20:24:06.0130000 0.0 "POLYGON ICRS  83.851933459 -5.484544450 83.851827025 -5.408167074 83.775111874 -5.408259614 83.775207774 -5.484638307"
+r01028_p_v08009001002001_083m06x40y56_f146 skycell "3, 4" F146 60.08694076564499 "" 1028 9 1 "" COM WFI "CAR-086 Alignment Star Tracker to WFI" "" STSCI/SOC 1.2.0 14942260 83.81352035981571 -5.44640337860289 2026-10-08T20:32:51.7400000 0.0 "POLYGON ICRS  83.851933459 -5.484544450 83.851827025 -5.408167074 83.775111874 -5.408259614 83.775207774 -5.484638307"
+r0102808009001001001_0001_wfi10_f146 detector "1, 2, 4" F146 60.08694 2026-10-08T20:23:11.9550000 1028 9 1 WFI_IMAGE COM WFI "CAR-086 Alignment Star Tracker to WFI" WFI10 STSCI/SOC 1.2.0 14729585 83.89535159043763 -5.390448539677767 2026-10-08T20:24:06.0130000 0.0 "POLYGON ICRS  83.919050056 -5.474108335 83.980995945 -5.368131470 83.871631103 -5.305972003 83.810199554 -5.412358176"
+r0102808009001002001_0001_wfi10_f146 detector "1, 2, 4" F146 60.08694 2026-10-08T20:32:24.0770000 1028 9 1 WFI_IMAGE COM WFI "CAR-086 Alignment Star Tracker to WFI" WFI10 STSCI/SOC 1.2.0 14801696 83.89535107331302 -5.390449737648996 2026-10-08T20:32:51.7400000 0.0 "POLYGON ICRS  83.919049534 -5.474109534 83.980995429 -5.368132673 83.871630590 -5.305973200 83.810199036 -5.412359370"
+r01083_p_v03005001001002_083m06x40y56_f213 skycell "3, 4" F213 506.000341977791 "" 1083 5 1 "" COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" "" STSCI/SOC 1.2.0 13184159 83.81352035981571 -5.44640337860289 2026-10-08T07:56:55.8720000 0.0 "POLYGON ICRS  83.851933459 -5.484544450 83.851827025 -5.408167074 83.775111874 -5.408259614 83.775207774 -5.484638307"
+r01083_p_v03005001001006_083m06x40y56_f213 skycell "3, 4" F213 294.1097411762991 "" 1083 5 1 "" COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" "" STSCI/SOC 1.2.0 13184549 83.81352035981571 -5.44640337860289 2026-10-08T09:04:33.1770000 0.0 "POLYGON ICRS  83.851933459 -5.484544450 83.851827025 -5.408167074 83.775111874 -5.408259614 83.775207774 -5.484638307"
+r01083_p_v03005001001007_083m06x40y56_f213 skycell "3, 4" F213 375.5781918750838 "" 1083 5 1 "" COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" "" STSCI/SOC 1.2.0 13160122 83.81352035981571 -5.44640337860289 2026-10-08T09:21:27.9330000 0.0 "POLYGON ICRS  83.851933459 -5.484544450 83.851827025 -5.408167074 83.775111874 -5.408259614 83.775207774 -5.484638307"
+r01083_p_v03005001002002_083m06x40y56_f062 skycell "3, 4" F062 341.2377006741622 "" 1083 5 1 "" COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" "" STSCI/SOC 1.2.0 13039418 83.81352035981571 -5.44640337860289 2026-10-08T10:11:57.2140000 0.0 "POLYGON ICRS  83.851933459 -5.484544450 83.851827025 -5.408167074 83.775111874 -5.408259614 83.775207774 -5.484638307"
+r01083_p_v03005001002003_083m06x40y56_f062 skycell "3, 4" F062 294.109741233016 "" 1083 5 1 "" COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" "" STSCI/SOC 1.2.0 13217730 83.81352035981571 -5.44640337860289 2026-10-08T10:28:43.1500000 0.0 "POLYGON ICRS  83.851933459 -5.484544450 83.851827025 -5.408167074 83.775111874 -5.408259614 83.775207774 -5.484638307"
+r01083_p_v03005001002007_083m06x40y56_f062 skycell "3, 4" F062 494.7524838239843 "" 1083 5 1 "" COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" "" STSCI/SOC 1.2.0 13166157 83.81352035981571 -5.44640337860289 2026-10-08T11:36:32.0080000 0.0 "POLYGON ICRS  83.851933459 -5.484544450 83.851827025 -5.408167074 83.775111874 -5.408259614 83.775207774 -5.484638307"
+r01083_p_v03005001003002_083m06x40y56_f106 skycell "3, 4" F106 507.5854042722129 "" 1083 5 1 "" COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" "" STSCI/SOC 1.2.0 13173348 83.81352035981571 -5.44640337860289 2026-10-08T12:27:01.1340000 0.0 "POLYGON ICRS  83.851933459 -5.484544450 83.851827025 -5.408167074 83.775111874 -5.408259614 83.775207774 -5.484638307"
+r01083_p_v03005001003006_083m06x40y56_f106 skycell "3, 4" F106 294.1097412069777 "" 1083 5 1 "" COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" "" STSCI/SOC 1.2.0 13177028 83.81352035981571 -5.44640337860289 2026-10-08T13:42:45.5820000 0.0 "POLYGON ICRS  83.851933459 -5.484544450 83.851827025 -5.408167074 83.775111874 -5.408259614 83.775207774 -5.484638307"
+r01083_p_v03005001003007_083m06x40y56_f106 skycell "3, 4" F106 375.6794276328764 "" 1083 5 1 "" COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" "" STSCI/SOC 1.2.0 13167797 83.81352035981571 -5.44640337860289 2026-10-08T13:59:40.3380000 0.0 "POLYGON ICRS  83.851933459 -5.484544450 83.851827025 -5.408167074 83.775111874 -5.408259614 83.775207774 -5.484638307"
+r01083_p_v03005001004002_083m06x40y56_f158 skycell "3, 4" F158 375.7206924440863 "" 1083 5 1 "" COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" "" STSCI/SOC 1.2.0 13080967 83.81352035981571 -5.44640337860289 2026-10-08T14:50:47.3980000 0.0 "POLYGON ICRS  83.851933459 -5.484544450 83.851827025 -5.408167074 83.775111874 -5.408259614 83.775207774 -5.484638307"
+r01083_p_v03005001004003_083m06x40y56_f158 skycell "3, 4" F158 294.1097412140416 "" 1083 5 1 "" COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" "" STSCI/SOC 1.2.0 13166297 83.81352035981571 -5.44640337860289 2026-10-08T15:07:39.6550000 0.0 "POLYGON ICRS  83.851933459 -5.484544450 83.851827025 -5.408167074 83.775111874 -5.408259614 83.775207774 -5.484638307"
+r01083_p_v03005001004007_083m06x40y56_f158 skycell "3, 4" F158 491.5126254565844 "" 1083 5 1 "" COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" "" STSCI/SOC 1.2.0 13079843 83.81352035981571 -5.44640337860289 2026-10-08T16:15:25.4700000 0.0 "POLYGON ICRS  83.851933459 -5.484544450 83.851827025 -5.408167074 83.775111874 -5.408259614 83.775207774 -5.484638307"
+r01083_p_v03005001005002_083m06x40y56_f146 skycell "3, 4" F146 503.4116818378598 "" 1083 5 1 "" COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" "" STSCI/SOC 1.2.0 13195659 83.81352035981571 -5.44640337860289 2026-10-08T17:06:07.3180000 0.0 "POLYGON ICRS  83.851933459 -5.484544450 83.851827025 -5.408167074 83.775111874 -5.408259614 83.775207774 -5.484638307"
+r01083_p_v03005001005006_083m06x40y56_f146 skycell "3, 4" F146 294.1097412228326 "" 1083 5 1 "" COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" "" STSCI/SOC 1.2.0 13068961 83.81352035981571 -5.44640337860289 2026-10-08T18:13:50.9460000 0.0 "POLYGON ICRS  83.851933459 -5.484544450 83.851827025 -5.408167074 83.775111874 -5.408259614 83.775207774 -5.484638307"
+r01083_p_v03005001005007_083m06x40y56_f146 skycell "3, 4" F146 375.6071764347753 "" 1083 5 1 "" COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" "" STSCI/SOC 1.2.0 13195146 83.81352035981571 -5.44640337860289 2026-10-08T18:30:49.0580000 0.0 "POLYGON ICRS  83.851933459 -5.484544450 83.851827025 -5.408167074 83.775111874 -5.408259614 83.775207774 -5.484638307"
+r0108303005001001002_0002_wfi16_f213 detector "1, 2, 4" F213 294.10974 2026-10-08T07:56:13.6250000 1083 5 1 WFI_IMAGE COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" WFI16 STSCI/SOC 1.2.0 11815183 83.80012019029004 -5.401983405489624 2026-10-08T08:02:27.8790000 0.0 "POLYGON ICRS  83.822436779 -5.484806904 83.885807349 -5.379044796 83.777546846 -5.318140977 83.714365368 -5.424554629"
+r0108303005001001002_0003_wfi16_f213 detector "1, 2, 4" F213 294.10974 2026-10-08T07:56:13.6250000 1083 5 1 WFI_IMAGE COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" WFI16 STSCI/SOC 1.2.0 11810393 83.86387766223355 -5.384804459687782 2026-10-08T08:07:59.8870000 0.0 "POLYGON ICRS  83.886202273 -5.467625650 83.949560010 -5.361856988 83.841296180 -5.300964368 83.778127633 -5.407384591"
+r0108303005001001007_0001_wfi07_f213 detector "1, 2, 4" F213 294.10974 2026-10-08T09:20:39.9180000 1083 5 1 WFI_IMAGE COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" WFI07 STSCI/SOC 1.2.0 11811497 83.83248327025835 -5.474433095798234 2026-10-08T09:21:27.9330000 0.0 "POLYGON ICRS  83.855680616 -5.559649188 83.916741053 -5.452061989 83.809626482 -5.389079672 83.749214429 -5.496505464"
+r0108303005001002002_0001_wfi07_f062 detector "1, 2, 4" F062 294.10974 2026-10-08T10:11:14.7450000 1083 5 1 WFI_IMAGE COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" WFI07 STSCI/SOC 1.2.0 11794850 83.83248325470056 -5.474433099421132 2026-10-08T10:11:57.2140000 0.0 "POLYGON ICRS  83.855680599 -5.559649190 83.916741036 -5.452061994 83.809626468 -5.389079677 83.749214415 -5.496505466"
+r0108303005001002007_0002_wfi16_f062 detector "1, 2, 4" F062 294.10974 2026-10-08T11:35:44.0620000 1083 5 1 WFI_IMAGE COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" WFI16 STSCI/SOC 1.2.0 11797328 83.8001198422102 -5.401983624268062 2026-10-08T11:42:00.8940000 0.0 "POLYGON ICRS  83.822436431 -5.484807115 83.885806993 -5.379045015 83.777546498 -5.318141203 83.714365027 -5.424554848"
+r0108303005001002007_0003_wfi16_f062 detector "1, 2, 4" F062 294.10974 2026-10-08T11:35:44.0620000 1083 5 1 WFI_IMAGE COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" WFI16 STSCI/SOC 1.2.0 11806307 83.86387790979178 -5.384804260916141 2026-10-08T11:47:32.9020000 0.0 "POLYGON ICRS  83.886202515 -5.467625445 83.949560252 -5.361856794 83.841296432 -5.300964175 83.778127887 -5.407384388"
+r0108303005001003002_0002_wfi16_f106 detector "1, 2, 4" F106 294.10974 2026-10-08T12:26:18.8860000 1083 5 1 WFI_IMAGE COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" WFI16 STSCI/SOC 1.2.0 11715268 83.80011996682535 -5.401983391026018 2026-10-08T12:32:33.1410000 0.0 "POLYGON ICRS  83.822436553 -5.484806881 83.885807117 -5.379044785 83.777546625 -5.318140971 83.714365153 -5.424554611"
+r0108303005001003002_0003_wfi16_f106 detector "1, 2, 4" F106 294.10974 2026-10-08T12:26:18.8860000 1083 5 1 WFI_IMAGE COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" WFI16 STSCI/SOC 1.2.0 11796988 83.86387759056625 -5.384804458427134 2026-10-08T12:38:05.1490000 0.0 "POLYGON ICRS  83.886202198 -5.467625641 83.949559930 -5.361856989 83.841296110 -5.300964375 83.778127570 -5.407384588"
+r0108303005001003007_0001_wfi07_f106 detector "1, 2, 4" F106 294.10974 2026-10-08T13:58:52.2450000 1083 5 1 WFI_IMAGE COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" WFI07 STSCI/SOC 1.2.0 11794603 83.83248309534302 -5.47443328095065 2026-10-08T13:59:40.3380000 0.0 "POLYGON ICRS  83.855680436 -5.559649365 83.916740870 -5.452062178 83.809626312 -5.389079866 83.749214262 -5.496505644"
+r0108303005001004002_0001_wfi07_f158 detector "1, 2, 4" F158 294.10974 2026-10-08T14:49:58.7510000 1083 5 1 WFI_IMAGE COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" WFI07 STSCI/SOC 1.2.0 11798941 83.83248292938207 -5.474433078030314 2026-10-08T14:50:47.3980000 0.0 "POLYGON ICRS  83.855680273 -5.559649159 83.916740701 -5.452061973 83.809626143 -5.389079665 83.749214098 -5.496505444"
+r0108303005001004007_0002_wfi16_f158 detector "1, 2, 4" F158 294.10974 2026-10-08T16:14:37.4200000 1083 5 1 WFI_IMAGE COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" WFI16 STSCI/SOC 1.2.0 11799363 83.80011983803816 -5.401983640343036 2026-10-08T16:20:57.4770000 0.0 "POLYGON ICRS  83.822436424 -5.484807123 83.885806980 -5.379045034 83.777546496 -5.318141228 83.714365032 -5.424554861"
+r0108303005001004007_0003_wfi16_f158 detector "1, 2, 4" F158 294.10974 2026-10-08T16:14:37.4200000 1083 5 1 WFI_IMAGE COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" WFI16 STSCI/SOC 1.2.0 11798565 83.86387672920318 -5.384804314882218 2026-10-08T16:26:32.6070000 0.0 "POLYGON ICRS  83.886201343 -5.467625488 83.949559059 -5.361856839 83.841295243 -5.300964241 83.778126718 -5.407384450"
+r0108303005001005002_0002_wfi16_f146 detector "1, 2, 4" F146 294.10974 2026-10-08T17:05:24.9700000 1083 5 1 WFI_IMAGE COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" WFI16 STSCI/SOC 1.2.0 11806165 83.80011988155441 -5.401983759955018 2026-10-08T17:11:42.4470000 0.0 "POLYGON ICRS  83.822436467 -5.484807241 83.885807022 -5.379045154 83.777546540 -5.318141349 83.714365077 -5.424554980"
+r0108303005001005002_0003_wfi16_f146 detector "1, 2, 4" F146 294.10974 2026-10-08T17:05:24.9700000 1083 5 1 WFI_IMAGE COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" WFI16 STSCI/SOC 1.2.0 11804171 83.86387742906768 -5.38480440564024 2026-10-08T17:17:14.4550000 0.0 "POLYGON ICRS  83.886202034 -5.467625579 83.949559760 -5.361856939 83.841295952 -5.300964331 83.778127417 -5.407384531"
+r0108303005001005007_0001_wfi07_f146 detector "1, 2, 4" F146 294.10974 2026-10-08T18:30:00.8130000 1083 5 1 WFI_IMAGE COM WFI "CAR-916.5: Orion Nebula/Trapezium Cluster" WFI07 STSCI/SOC 1.2.0 12085321 83.83248312678548 -5.474433533511435 2026-10-08T18:30:49.0580000 0.0 "POLYGON ICRS  83.855680468 -5.559649608 83.916740892 -5.452062430 83.809626343 -5.389080128 83.749214303 -5.496505898"

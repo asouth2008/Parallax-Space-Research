@@ -1,0 +1,2 @@
+object,instrument,au,species,ratio,uncertainty,sample,reference
+3I,JWST NIRSpec,3.32,CO2/H2O,8.0,1.0,coma,https://arxiv.org/abs/2508.18209

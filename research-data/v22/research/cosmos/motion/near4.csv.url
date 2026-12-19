@@ -1,0 +1,1 @@
+https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+g.source_id%2C+g.ra%2C+g.dec%2C+g.parallax%2C+g.parallax_error%2C+g.pmra%2C+g.pmdec%2C+g.phot_g_mean_mag%2C+g.bp_rp+FROM+gaiadr4.gaia_source+AS+g+WHERE+g.parallax%3E100+AND+g.parallax_over_error%3E30
