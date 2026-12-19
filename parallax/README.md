@@ -1,5 +1,11 @@
 # Parallax atlas
 
+**[Download v26](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v26-data/Parallax-v26.html)** · [Rebuild latest](../research-data/v26/REBUILD.md) · [Source](v26/) · [Figure guide](../research-data/v26/FIGURES.md)
+
+Open the download locally, then choose **Field research**. Select a star in the Cygnus image or move the divider between filters. **Stellar colors** compares central and outer Pegasus W sources. **3I at 13 AU** connects a spectrum to the emission time on the orbit. **Pablo’s Galaxy** tests two wavelength predictions.
+
+## Earlier releases and legacy methods
+
 [Download Parallax v25](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v25-data/Parallax-v25.html). Open it locally and choose **Field research** to blink the Roman images, move the selection window or follow an oxygen line into the early universe. [Studies and rebuild](../research-data/v25/) · [New source files](v25/) · [Earlier v24](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v24-data)
 
 [Download Parallax v24](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v24-data/Parallax-v24.html) and open it locally. Select **Field research → The Antennae** to change the smoothing scale, or **A Roman dip** for the repeat sequence. [Eight studies and rebuild instructions](../research-data/v24/) · [Source overlay](v24/) · [Earlier v23 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v23-data)
@@ -18,4 +24,4 @@ Under **Field research**, start with **Roman controls** to compare brightness me
 
 **Large Magellanic Cloud, source L20186.** The panels show the brighter frames, fainter frames, and their difference, from left to right. The crosshairs stay on the same location: **RA 80.458421°, Dec −69.621251°**. The difference panel helps localize the changing light; it does not establish the source’s period or classification. *Roman WFI data: NASA, STScI, Caltech/IPAC, via MAST. Panel assembly and marks: Parallax.*
 
-[See repeat exposures and the methods](../research-data/IMAGE-GUIDE.md#large-magellanic-cloud-marking-the-same-source-over-time) · [Rebuild the v22 viewer](REBUILD.md) · [Browse the source](cosmos/)
+[See repeat exposures and the methods](../research-data/IMAGE-GUIDE.md#large-magellanic-cloud-marking-the-same-source-over-time) · [Legacy v22 instructions](REBUILD.md) · [Browse the source](cosmos/)

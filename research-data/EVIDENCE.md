@@ -1,6 +1,12 @@
 # Follow the evidence
 
-## New in v25 · December 19
+## New in v26 · December 19
+
+[Cygnus](v26/FIGURES.md#cygnus) · [Pegasus W](v26/FIGURES.md#pegasus-w) · [3I/ATLAS](v26/FIGURES.md#3iatlas) · [Pablo’s Galaxy](v26/FIGURES.md#pablos-galaxy)
+
+Follow [Roman placements](v26/placements.csv), [repeat matches](v26/matches.csv), [Webb colors](v26/cmd.csv), [depth tests](v26/depth.csv) and [spectral apertures](v26/apertures.csv) back to the [source records](v26/products.csv). [Rebuild latest](v26/REBUILD.md)
+
+## Earlier v25 · December 19
 
 [AT 2026anyj and SN 2026ahvu](v25/FIGURES.md#two-objects-in-the-ngc-1433-field) · [AT 2026aobq](v25/FIGURES.md#an-apparent-rise-near-a-bright-star) · [Candidate on three detectors](v25/FIGURES.md#one-sky-position-on-three-detectors) · [Pegasus W](v25/FIGURES.md#pegasus-w) · [Skyfire lines](v25/FIGURES.md#skyfire) · [Products](v25/products.csv)
 

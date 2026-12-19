@@ -1,5 +1,11 @@
 # Parallax research data
 
+## December 2026 · v26
+
+[Six interactive studies](v26/FIGURES.md) · [Rebuild latest](v26/REBUILD.md) · [Full SQLite](v26/sky.sqlite) · [Products](v26/products.csv) · [Measurements](v26/README.md) · [Checksums](v26/RELEASE.json)
+
+The viewer and cumulative research ZIP are in the [v26 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v26-data). Use the original Sky-data.zip unchanged. Earlier methods below reproduce their own versions.
+
 ## December 2026 · v25
 
 [View six studies](v25/FIGURES.md) · [Methods and checks](v25/) · [Measurements](v25/photometry.csv) · [Products](v25/products.csv) · [SQLite](v25/sky.sqlite) · [Checksums](v25/RELEASE.json)
