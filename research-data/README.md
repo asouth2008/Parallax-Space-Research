@@ -1,5 +1,7 @@
 # Parallax research data
 
+New here? Start with the [visual evidence guide](v23/FIGURES.md) or [follow a finding back to its data](EVIDENCE.md). The versioned folders below keep the original archive paths and methods intact.
+
 ## One field, five filters
 
 ![Five Roman cutouts centered on the same Abell 3128 galaxy, from F062 to F213](v22/research/log/images/A.png)

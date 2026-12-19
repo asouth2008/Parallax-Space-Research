@@ -1,0 +1,24 @@
+# Follow the evidence
+
+Start with a [figure you can inspect](v23/FIGURES.md), then follow the measurements, method, and original observations. The **published snapshots stay in their original layout** so the rebuilds and references still work.
+
+## See the same sky in different ways
+
+- **Two telescopes, same field:** [Webb and Roman in Orion](IMAGE-GUIDE.md#orion-same-field-two-telescopes) → [alignment and source notes](v22/research/log/Methods.md). Matching the stars puts both views on the same patch of sky. Different filters and resolution mean the comparison alone does not measure motion.
+- **One patch in different filters:** [Webb’s three-band view of MZS-1](v23/FIGURES.md#compare-filters-on-the-same-target) → [calibrated measurements and limits](v23/README.md#research-ledger) → [measurement code](v23/measure23.py) → [ESA/Webb source view](https://esawebb.org/images/comparisons/potm2612/).
+- **Five filters around a possible lens:** [Roman cutouts in Abell 3128](IMAGE-GUIDE.md#abell-3128-one-field-five-filters) → [positions](v22/research/log/feature.csv), [separations](v22/research/log/pair.csv) and [measured contrasts](v22/research/log/contrast.csv) → [archive methods](v22/research/log/Methods.md) → [Roman program 1061](https://www.stsci.edu/contents/media/images/01M8PR7VW15VN734N59F9GHHET). Similar distances from the center do not confirm a lens.
+
+## Follow a target and test a change
+
+- **Locate the changing light:** [L20186 marked across time](IMAGE-GUIDE.md#large-magellanic-cloud-marking-the-same-source-over-time) → [difference-image code](v22/research/cosmos/difference.py) → [time-series methods](v22/research/photometry/Methods.md). Subtracting the faint view from the bright one helps locate where the light changed; it does not settle the source’s period.
+- **Check whether the measurement is fooling us:** [Roman crowding comparison](v23/FIGURES.md#check-what-looks-like-a-fade) → [relative star measurements](v23/relative23.csv) → [control script](v23/controls23.py) → [Roman product IDs in the ledger](v23/README.md#research-ledger). The result warns against calling a fade from one aperture measurement.
+- **Check whether the camera missed part of the light:** [C26202 and the edge of the camera window](v23/FIGURES.md#spot-an-instrument-effect) → [measurement code](v23/measure23.py) → [Webb calibration program 12537](https://www.stsci.edu/jwst-program-info/download/jwst/pdf/12537/). An aperture partly outside the recorded field can bias the total.
+- **Check whether a repeat observation really covers the target:** [Brick and Sagittarius B2 footprint audit](v23/README.md#research-ledger) → [query and polygons in the v23 evidence](v23/evidence23) → [MAST association for the apparent September overlap](https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:ROMAN/product/r01054_p_v01002001003006_267m27x50y33_f213_asn.json). A mosaic outline is not proof that its contributing detectors covered the target.
+
+## Connect a measurement to time and distance
+
+- **Trace an apparent path:** [Barnard’s star from two viewpoints](v23/FIGURES.md#track-the-same-pair-from-two-viewpoints) → [sampled model paths and assumptions](v23/evidence23) → [Gaia DR3](https://www.cosmos.esa.int/web/gaia/data-release-3).
+- **Predict a timed event:** [Earth and Earth–Moon perihelion](v23/README.md#research-ledger) → [ephemeris request and checks](v23/evidence23) → [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/).
+- **Connect light to the distant universe:** [J0100+2802’s infrared color](v23/README.md#research-ledger) → [aperture measurements and tests](v23/evidence23) → [Webb program 6827](https://www.stsci.edu/jwst-program-info/download/jwst/pdf/6827/). See also the smaller [Hebe wavelength check](hebe.md).
+
+[Open the atlas](../parallax/) · [Reproduce v23](v23/README.md#reproduction-and-access) · [Source credit and reuse](SOURCES.md)

@@ -8,12 +8,12 @@
 
 *Webb: NASA, ESA, CSA. Science leads and image processing: M. McCaughrean, S. Pearson. Roman: NASA, STScI, Caltech/IPAC. Parallax crop and alignment.*
 
-## Explore Parallax
+## Start with what you want to do
 
-- **[Download the v23 offline viewer](parallax/Parallax-v23.html)** and open it locally. Try **Field research → Roman controls** to see how neighboring stars affect a brightness measurement. [Six new studies and the v23 rebuild](research-data/v23/)
-- **[Download the v22 atlas and data](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v22-data)**. Open `Parallax.html` locally. For individual Roman detections, load the intact `Sky-data.zip` in **Observations**.
-- **[Find a target in the images](research-data/IMAGE-GUIDE.md)**. See one field through five filters, then follow a marked source across repeat exposures.
-- **[Viewer and build tools](parallax/)** · **[Unpacked research data and methods](research-data/)** · **[Hebe wavelength check](research-data/hebe.md)**
+- **[Open the atlas](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v23-data)**. Download `Parallax-v23.html` and open it locally. Load `Sky-data.zip` in **Observations** to explore individual Roman detections.
+- **[See the new figures](research-data/v23/FIGURES.md)**. Compare three Webb filters at the same marked target, see how a Roman measurement changes with method, and follow Barnard’s star from two viewpoints.
+- **[Trace a finding to its evidence](research-data/EVIDENCE.md)**. Follow each result back through its image, measurements, method, and source observations.
+- **[Rebuild the viewer](parallax/)** · **[Browse the data](research-data/)** · **[Earlier v22 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v22-data)**
 
 ## Reuse and credit
 

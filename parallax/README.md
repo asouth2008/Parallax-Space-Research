@@ -4,6 +4,10 @@
 
 [Download the earlier v22 atlas and data](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v22-data) and open `Parallax.html` locally. No web server is needed. To browse individual Roman detections, open **Observations** and select the intact `Sky-data.zip`.
 
+## Find a study in the atlas
+
+Under **Field research**, start with **Roman controls** to compare brightness measurements, **MZS-1** to switch Webb filters on the same target, or **Barnard’s path** to compare two viewpoints. [See the figures](../research-data/v23/FIGURES.md) · [Follow the evidence](../research-data/EVIDENCE.md)
+
 ## Try a field that changes
 
 ![Roman images of source L20186 at higher brightness, lower brightness, and their difference, with the same target marked](../research-data/v22/research/cosmos/records/L20186.png)
