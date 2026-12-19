@@ -10,10 +10,9 @@ Provide control samples, uncertainties and alternative explanations for claims
 about new signals.
 
 **Media and data.** Link first. If you want to redistribute a file, record its
-allowed terms, exact credit, required notices, and any modifications. Do not add
-bulk assets, generated viewer builds, secrets, or credentials to Git history.
+allowed terms, exact credit, required notices, and any modifications. Keep bulk assets and generated viewer builds separate from the source tree. Never add secrets or credentials to Git history.
 
-**Check before review.** Run `python3 -m unittest discover -s tests -v`.
+**Check before review.** Run `python3 -m unittest discover -s parallax/tests -v`.
 When changing the v22 viewer, also rebuild from the pinned input and check the
 affected view at phone and desktop widths. Note which checks could not run.
 

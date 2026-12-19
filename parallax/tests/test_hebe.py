@@ -1,7 +1,12 @@
 from decimal import Decimal
 from unittest import TestCase
 
-from research.hebe import REDSHIFT, observed_microns
+from pathlib import Path
+from runpy import run_path
+
+hebe = run_path(str(Path(__file__).resolve().parents[2] / 'research-data' / 'hebe.py'))
+REDSHIFT = hebe['REDSHIFT']
+observed_microns = hebe['observed_microns']
 
 
 class HebeCheck(TestCase):

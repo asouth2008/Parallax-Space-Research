@@ -22,7 +22,7 @@ uncleared assets rather than re-hosting them. Do not relicense them under
 Parallax's code license.
 
 **Bundled software:** the fflate license is preserved in
-[cosmos/vista/LICENSE.fflate](../cosmos/vista/LICENSE.fflate).
+[parallax/cosmos/vista/LICENSE.fflate](../parallax/cosmos/vista/LICENSE.fflate).
 
 ## First linked research note
 

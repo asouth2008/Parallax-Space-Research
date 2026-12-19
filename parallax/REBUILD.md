@@ -5,8 +5,8 @@ The input archive is not bundled or mirrored with the source checkout.
 The public research note and unit tests work without that archive.
 
 ```sh
-python3 -m unittest discover -s tests -v
-python3 tools/build_viewer.py /path/to/Sky-research.zip
+python3 -m unittest discover -s parallax/tests -v
+python3 parallax/tools/build_viewer.py /path/to/Sky-research.zip
 ```
 
 The helper checks that the archive matches the pinned v22 snapshot, extracts
