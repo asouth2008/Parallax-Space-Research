@@ -1,4 +1,0 @@
-host,date,band,ra,dec,url,sha256
-Kepler-66,2026-11-14T12:17:32.4920000,f213,293.9815236263853,46.687703999396895,https://mast.stsci.edu/search/roman_wfi/api/v0.1/retrieve_product?product_name=r01007_p_v01001001001001_292p46x36y63_f213_coadd.asdf,4398f361b98d3a9745193e32de68f818eaa8ddc154fc53c0ddddeda5962a1361
-Kepler-66,2026-11-14T14:00:42.7990000,f062,293.9815226531829,46.68769935407771,https://mast.stsci.edu/search/roman_wfi/api/v0.1/retrieve_product?product_name=r01007_p_v01001001003001_292p46x36y63_f062_coadd.asdf,cbdfbac575a947c1a1429bedecda8dfe53ea5691cced852ca654716e4ad1cadb
-Kepler-67,2026-11-14T17:08:50.0800000,f106,294.1533433703624,46.16636715651369,https://mast.stsci.edu/search/roman_wfi/api/v0.1/retrieve_product?product_name=r01007_p_v01001001006001_292p46x34y56_f106_coadd.asdf,05de9c0b7c25956c80dbe1fb4afa3dab8172664c505922b2e4e257204899dcf2
