@@ -1,0 +1,13 @@
+name: Parallax v22 archive assembly
+on:
+  push:
+    branches: [parallax-v22-bulk]
+    paths: ['.parallax-transfer/READY']
+permissions:
+  contents: write
+jobs:
+  assemble:
+    if: ${{ false }}
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo 'Assembly is not enabled until verified inputs are staged.'
