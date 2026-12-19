@@ -19,7 +19,9 @@ jobs:
           test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
       - name: Check transfer and assemble publication files
         working-directory: checkout
-        run: python3 .parallax-transfer/materialize.py "$RUNNER_TEMP/parallax-v22"
+        run: |
+          python3 .parallax-transfer/materialize.py "$RUNNER_TEMP/parallax-v22"
+          cp .parallax-transfer/compare_viewers.py "$RUNNER_TEMP/parallax-compare-viewers.py"
       - name: Publish verified files to main
         working-directory: checkout
         env:
@@ -42,7 +44,7 @@ jobs:
           fi
           if test -f "$RUNNER_TEMP/parallax-v22/downloads/Sky-research.zip"; then
             python3 parallax/tools/build_viewer.py --unpacked research-data/v22/research -o "$RUNNER_TEMP/parallax-rebuilt/viewer.html"
-            printf '%s  %s\n' 'a81346ff591fa7b00b80906dc77846deebe1a5a449c172dc1e1476726dc48fc7' "$RUNNER_TEMP/parallax-rebuilt/viewer.html" | sha256sum -c -
+            python3 "$RUNNER_TEMP/parallax-compare-viewers.py" parallax/Parallax.html "$RUNNER_TEMP/parallax-rebuilt/viewer.html"
           fi
           if ! git diff --cached --quiet; then
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publish verified Parallax v22 files'
