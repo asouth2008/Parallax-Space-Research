@@ -40,7 +40,30 @@ jobs:
             if test -d research-data/v22/research; then git add -f -- research-data/v22/research; fi
             git add -- README.md parallax/README.md research-data/README.md research-data/v22/README.md parallax/REBUILD.md parallax/tools/rebuild_sky_data.py parallax/tools/build_viewer.py research-data/v22/sky-data-zip-layout.json
           fi
+          if test -f "$RUNNER_TEMP/parallax-v22/downloads/Sky-research.zip"; then
+            python3 parallax/tools/build_viewer.py --unpacked research-data/v22/research -o "$RUNNER_TEMP/parallax-rebuilt/viewer.html"
+            printf '%s  %s\n' 'a81346ff591fa7b00b80906dc77846deebe1a5a449c172dc1e1476726dc48fc7' "$RUNNER_TEMP/parallax-rebuilt/viewer.html" | sha256sum -c -
+          fi
           if ! git diff --cached --quiet; then
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publish verified Parallax v22 files'
             git -c credential.helper= -c 'credential.helper=!f() { if [ "$1" = get ]; then printf "username=x-access-token\npassword=%s\n" "$GH_TOKEN"; fi; }; f' push origin HEAD:refs/heads/main
           fi
+      - name: Offer the exact original files as release downloads
+        if: ${{ success() }}
+        continue-on-error: true
+        working-directory: checkout
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          bundle="$RUNNER_TEMP/parallax-v22"
+          if ! test -f "$bundle/downloads/Sky-research.zip"; then exit 0; fi
+          tag=parallax-v22-data
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo 'This release already exists; leaving it unchanged.'
+            exit 0
+          fi
+          gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "$(git rev-parse HEAD)" --draft --title 'Parallax v22: atlas and scientific data' --notes 'Exact v22 atlas and original science archives. See research-data/SOURCES.md and research-data/v22/ARTIFACTS.json for source credit, scope, and checksums.' "$bundle/tree/parallax/Parallax.html" "$bundle/downloads/Sky-data.zip" "$bundle/downloads/Sky-research.zip"
+          gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets | map({name,size})' > "$RUNNER_TEMP/parallax-release-assets.json"
+          python3 -c 'import json,sys; x={v["name"]:v["size"] for v in json.load(open(sys.argv[1]))}; assert x=={"Parallax.html":70970493,"Sky-data.zip":460390928,"Sky-research.zip":534415020},x' "$RUNNER_TEMP/parallax-release-assets.json"
+          gh release edit "$tag" --repo "$GITHUB_REPOSITORY" --draft=false
