@@ -1,0 +1,9 @@
+Parallax Space Research
+Project creator and maintainer: Aaron South
+Copyright 2026 Aaron South (original Parallax contributions to the extent covered by copyright).
+
+This project includes fflate, Copyright (c) 2023 Arjun Barrett,
+under the MIT License. See cosmos/vista/LICENSE.fflate.
+
+Telescope imagery, catalogs, measurements, and other third-party materials
+are not covered by any Parallax code license. See docs/SOURCES.md.

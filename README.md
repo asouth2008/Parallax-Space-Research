@@ -4,9 +4,16 @@ Created and maintained by **Aaron South**. Parallax is an exploratory atlas that
 
 ## Start here
 
-- [Hebe: a wavelength check on early starlight](research/hebe.md) is the first lightweight research note in this repository. It includes a calculation that can be checked without a data download.
-- The v22 viewer source is being prepared for this repository. The code license has not yet been published.
+- [Hebe: a wavelength check on early starlight](research/hebe.md) is the first lightweight research note in this repository. It can be checked without an astronomy data download.
+- [The v22 viewer source](cosmos/) is kept separate from the large evidence archive. Building the full offline viewer requires the v22 input archive; the source-only checkout is not a playable copy. See [Rebuild v22](docs/REBUILD.md).
 - [Source credit and reuse](docs/SOURCES.md) explains which material comes from which provider. Parallax is an independent project, not a NASA, ESA, or STScI product.
 - [How to cite Parallax](CITATION.cff) and [how to contribute](CONTRIBUTING.md).
 
 No raw telescope products, research database, or generated atlas are bundled with this source snapshot. Follow the source terms before redistributing any of them. A candidate in Parallax is not a confirmed discovery.
+
+## License
+
+Parallax's original software is available under the [Apache License 2.0](LICENSE).
+See [NOTICE](NOTICE) for project and third-party software credit. Telescope
+data, images, catalogs and third-party text are not relicensed by Parallax.
+The bundled fflate code retains its own MIT license.

@@ -13,7 +13,7 @@ about new signals.
 allowed terms, exact credit, required notices, and any modifications. Do not add
 bulk assets, generated viewer builds, secrets, or credentials to Git history.
 
-**Check before review.** When the source is available, run its unit tests.
+**Check before review.** Run `python3 -m unittest discover -s tests -v`.
 When changing the v22 viewer, also rebuild from the pinned input and check the
 affected view at phone and desktop widths. Note which checks could not run.
 

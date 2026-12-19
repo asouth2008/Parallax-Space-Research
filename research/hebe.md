@@ -24,3 +24,5 @@ Hebe's emission is consistent with light from Population III stars, possibly
 mixed with later stars. The reported limit on gas metallicity is less than 2%
 of the solar value at 3σ; a limit is not evidence that the abundance is exactly
 zero. Individual Population III stars were not resolved by this analysis.
+
+Reproduce locally: `python3 research/hebe.py`. No network or data download.
