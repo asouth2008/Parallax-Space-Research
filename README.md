@@ -1,9 +1,12 @@
 # Parallax Space Research
 
-Created and maintained by **Aaron South**.
+Created and maintained by **Aaron South**. Parallax is an exploratory atlas that connects observations, calculations, and interactive views across the Solar System, the Milky Way, and the wider universe.
 
-Parallax is an exploratory astronomy atlas that links observations across distance and time, from the Solar System to the early universe.
+## Start here
 
-The project keeps observation records, calculations, and visual explanations together. A candidate is not a confirmed discovery, and reprocessing an exposure is not a new observation.
+- [Hebe: a wavelength check on early starlight](research/hebe.md) is the first lightweight research note in this repository. It includes a calculation that can be checked without a data download.
+- The v22 viewer source is being prepared for this repository. The code license has not yet been published.
+- [Source credit and reuse](docs/SOURCES.md) explains which material comes from which provider. Parallax is an independent project, not a NASA, ESA, or STScI product.
+- [How to cite Parallax](CITATION.cff) and [how to contribute](CONTRIBUTING.md).
 
-This repository is being initialized from the v22 research snapshot. The large offline viewer, database, and original telescope products are not part of this initial commit.
+No raw telescope products, research database, or generated atlas are bundled with this source snapshot. Follow the source terms before redistributing any of them. A candidate in Parallax is not a confirmed discovery.

@@ -1,0 +1,14 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+.env.*
+work/
+dist/
+Parallax.html
+Sky-*.zip
+*.sqlite
+*.sqlite-*
+*.fits
+*.fits.gz
+*.asdf
