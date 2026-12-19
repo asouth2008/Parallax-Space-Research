@@ -1,8 +1,14 @@
 # Parallax research data
 
+## December 2026 · v28
+
+[Light paths and model tests](v28/README.md) · [Rebuild latest](v28/REBUILD.md) · [Figures](v28/FIGURES.md) · [Full SQLite](v28/sky.sqlite) · [Product ledger](v28/products.csv) · [Checksums](v28/RELEASE.json)
+
+Use the [v28 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v28-data) for Aaron South’s viewer and the cumulative science archive. The original Sky-data.zip remains compatible. The new path view joins earlier object identities to observed, inferred and projected states.
+
 ## December 2026 · v27
 
-[Six interactive studies](v27/FIGURES.md) · [Rebuild latest](v27/REBUILD.md) · [Full SQLite](v27/sky.sqlite) · [Product ledger](v27/products.csv) · [Methods](v27/README.md) · [Checksums](v27/RELEASE.json)
+[Six interactive studies](v27/FIGURES.md) · [Rebuild v27](v27/REBUILD.md) · [Full SQLite](v27/sky.sqlite) · [Product ledger](v27/products.csv) · [Methods](v27/README.md) · [Checksums](v27/RELEASE.json)
 
 Use the [v27 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v27-data) for the viewer and cumulative research ZIP. The observation ZIP is unchanged.
 

@@ -1,10 +1,16 @@
 # Follow the evidence
 
-## New in v27 · December 19
+## New in v28 · December 19
+
+[Orion knots](v28/FIGURES.md#orion) · [Jupiter and a quasar](v28/FIGURES.md#a-foreground-test) · [M31 motion trials](v28/gravity.csv) · [Rebuild latest](v28/REBUILD.md)
+
+Follow the [scientific argument](v28/README.md) through [motion forecasts](v28/epochs.csv), [controls](v28/registration.csv), [contact times](v28/contacts.csv), [spectral windows](v28/lines.csv) and [encounter sensitivity](v28/sensitivity.csv). Each [input record](v28/products.csv) includes a checksum. [Replay the models offline](v28/audit28.py).
+
+## Earlier v27 · December 19
 
 [Cygnus depth and selection](v27/FIGURES.md#cygnus) · [Injection and transit tests](v27/FIGURES.md#pegasus-w-and-wasp-4-b) · [Infrared fluxes and line controls](v27/FIGURES.md#miri)
 
-Trace [Gaia distances](v27/stars.csv), [registered stars](v27/registered.csv), [recovery fractions](v27/recovery.csv), [transit times](v27/events.csv), [MIRI apertures](v27/photometry.csv) and [line controls](v27/windows.csv) through the [methods](v27/README.md) to [source records and hashes](v27/products.csv). [Rebuild latest](v27/REBUILD.md)
+Trace [Gaia distances](v27/stars.csv), [registered stars](v27/registered.csv), [recovery fractions](v27/recovery.csv), [transit times](v27/events.csv), [MIRI apertures](v27/photometry.csv) and [line controls](v27/windows.csv) through the [methods](v27/README.md) to [source records and hashes](v27/products.csv). [Rebuild v27](v27/REBUILD.md)
 
 ## Earlier v26 · December 19
 
