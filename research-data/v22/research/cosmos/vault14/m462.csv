@@ -1,6 +1,0 @@
-target_name,dp_id,obs_collection,dataproduct_type,access_url,access_estsize
-NGC1433_Pri01,ADP.2021-07-16T10:20:56.393,PHANGS,cube,https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2021-07-16T10:20:56.393,45838362
-NGC1433_Pri01,ADP.2021-07-16T10:20:56.399,PHANGS,cube,https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2021-07-16T10:20:56.399,45838356
-NGC1433_Pri09,ADP.2019-12-22T01:22:27.741,MUSE,cube,https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2019-12-22T01:22:27.741,2878862
-NGC1433_Pri09,ADP.2019-12-22T01:43:14.831,MUSE,cube,https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2019-12-22T01:43:14.831,3019881
-NGC1433_Pri01,ADP.2025-05-14T09:12:30.223,PHANGS,measurements,https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2025-05-14T09:12:30.223,1082
