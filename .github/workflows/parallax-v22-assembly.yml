@@ -13,13 +13,18 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: refs/heads/parallax-v22-bulk
-          fetch-depth: 1
+      - name: Clone staging branch with its native object format
+        run: |
+          git clone --single-branch --branch parallax-v22-bulk --depth 1 "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" checkout
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
       - name: Check transfer and assemble publication files
+        working-directory: checkout
         run: python3 .parallax-transfer/materialize.py "$RUNNER_TEMP/parallax-v22"
       - name: Publish verified files to main
+        working-directory: checkout
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GIT_TERMINAL_PROMPT: '0'
         run: |
           set -euo pipefail
           git fetch origin main
@@ -34,5 +39,5 @@ jobs:
           fi
           if ! git diff --cached --quiet; then
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publish verified Parallax v22 files'
-            git push origin HEAD:refs/heads/main
+            git -c credential.helper= -c 'credential.helper=!f() { if [ "$1" = get ]; then printf "username=x-access-token\npassword=%s\n" "$GH_TOKEN"; fi; }; f' push origin HEAD:refs/heads/main
           fi
