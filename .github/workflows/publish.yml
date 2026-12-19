@@ -1,0 +1,55 @@
+name: Publish verified Parallax v25
+on:
+  push:
+    branches: [parallax-v25-publish]
+permissions:
+  contents: write
+concurrency:
+  group: parallax-v25-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      BASE: 36ef10d93828e0547cf360859292fe9676c6ceadf6cd1e2b8e3d86d2ed615560
+      TAG: parallax-v25-data
+    steps:
+      - name: Verify, install and publish the complete research round
+        shell: bash
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/p25"
+          mkdir -p "$work"/{handoff,inputs,out}
+          cd "$work"
+          git clone --depth 1 --single-branch --branch parallax-v25-publish "https://github.com/$GH_REPO.git" transport
+          echo '9ccd935a80164e895518dac8cf871dccb9dc8c55d9ef35c4bc6c1fd13c976a22  transport/Parallax-v25-GitHub.zip' | sha256sum -c
+          python3 -m zipfile -e transport/Parallax-v25-GitHub.zip handoff
+          git clone --depth 1 --single-branch --branch main "https://github.com/$GH_REPO.git" checkout
+          test "$(git -C checkout rev-parse HEAD)" = "$BASE"
+          gh release download parallax-v24-data -p Sky-data.zip -p Sky-research-v24.zip -D inputs
+          cd "$work"
+          python3 handoff/apply25.py checkout overlay
+          cp -R overlay/. checkout/
+          cd checkout
+          python3 parallax/tools/pack25.py ../inputs/Sky-research-v24.zip parallax/Parallax-v25.html research-data/v25/sky.sqlite ../out/Sky-research-v25.zip
+          python3 research-data/v25/verify25.py ../out/Sky-research-v25.zip parallax/Parallax-v25.html ../inputs/Sky-data.zip research-data/v25/sky.sqlite
+          python3 ../handoff/check25.py . ../out/Sky-research-v25.zip ../inputs/Sky-data.zip
+          python3 - <<'PY'
+          import hashlib, json, pathlib, subprocess
+          m=json.loads(pathlib.Path('../handoff/manifest.json').read_text())['files']
+          assert len(m)==64 and all(p in ('README.md',) or p.startswith(('parallax/','research-data/')) for p in m)
+          subprocess.run(['git','add','-f','--',*m],check=True)
+          assert set(subprocess.check_output(['git','diff','--cached','--name-only','-z']).decode().strip('\0').split('\0'))==set(m)
+          for path, meta in m.items():
+              blob=subprocess.check_output(['git','show',':'+path])
+              assert len(blob)==meta['bytes'] and hashlib.sha256(blob).hexdigest()==meta['sha256'],path
+          PY
+          gh auth setup-git
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publish Parallax v25 atlas, Roman observations and visual evidence'
+          git push origin HEAD:refs/heads/main
+          release_commit="$(git rev-parse HEAD)"
+          gh release create "$TAG" parallax/Parallax-v25.html ../out/Sky-research-v25.zip ../inputs/Sky-data.zip --repo "$GH_REPO" --target "$release_commit" --draft --title "Parallax v25 | Roman transients and Webb spectra" --notes 'Parallax by Aaron South. Six new interactive studies, including cross-detector Roman follow-up, two transient light curves, Pegasus W stellar populations, and three measured high-redshift systems. Download the HTML and open it locally. Load the unchanged Sky-data.zip under Observations for the 414 historical Roman catalogs. Sky-research-v25.zip contains the cumulative science archive, including SQLite, methods and source provenance. Earlier releases remain unchanged.'
+          gh release edit "$TAG" --repo "$GH_REPO" --draft=false --latest

@@ -1,2 +1,0 @@
-from gaiaquery import *
-run({'cross4.csv':tap('SELECT TOP 30000 c.gaia_candidate_id, n.* FROM gaiadr4.gaia_exoplanet_candidates AS c JOIN gaiadr4.dr3_neighbourhood AS n ON c.source_id=n.source_id'),'crosshead.csv':tap('SELECT TOP 1 * FROM gaiadr4.dr3_neighbourhood'),'quality4.csv':tap('SELECT TOP 12000 c.gaia_candidate_id,g.unreliable_astrometry,g.ruwe,g.ref_epoch FROM gaiadr4.gaia_exoplanet_candidates AS c JOIN gaiadr4.gaia_source AS g ON g.source_id=c.source_id')})

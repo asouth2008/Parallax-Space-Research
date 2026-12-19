@@ -1,6 +1,0 @@
-product,date,sha256,url
-hst_12440_26_acs_wfc_f814w_jboa26.fits,2011-12-30,b1e726ca1aa0144d25f26539dd99b3df06ebcdb8888b8596914709b326a69c8d,https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_12440_26_acs_wfc_f814w_jboa26_drc.fits
-hst_12440_66_acs_wfc_f814w_jboa66.fits,2012-01-28,8a0a4c02a0fe4309e31cffbfca4081d75d15208573737edff13c99d7a3dc0b89,https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_12440_66_acs_wfc_f814w_jboa66_drc.fits
-hst_12440_70_acs_wfc_f814w_jboa70.fits,2012-01-26,7697c0dc1de3bf6af3c6c686d27ac45a9839abcca98e7a56d59dcbe398eda687,https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_12440_70_acs_wfc_f814w_jboa70_drc.fits
-hst_9822_3z_acs_wfc_f814w_j8pu3z.fits,2003-10-18,67e11804584638cb5d91e334fadea9643ee767319e90e03d28817cb5d78b8bab,https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_9822_3z_acs_wfc_f814w_j8pu3z_drc.fits
-hst_9822_47_acs_wfc_f814w_j8pu47.fits,2003-10-15,19e597047c4f44c5dac474462f7b174aa7fea96422244dc711d610024c9c2097,https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_9822_47_acs_wfc_f814w_j8pu47_drc.fits

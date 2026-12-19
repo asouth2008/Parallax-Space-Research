@@ -1,2 +1,0 @@
-from hostfetch import *
-many({'hst': 'https://science.nasa.gov/asset/hubble/hr-8799-exoplanet-system/','keck.pdf':'https://arxiv.org/pdf/1604.08157','old.pdf':'https://arxiv.org/pdf/1110.1382','pslabels.csv':tap('select pl_name,pl_orbsmax_reflink,pl_orbper_reflink,pl_rade_reflink,pl_bmasse_reflink,pl_radelim,pl_bmasselim,pl_orbperlim,pl_orbsmaxlim,pl_orbeccenlim,st_mass_reflink,pl_orbsmaxerr1,pl_radeerr1,pl_radeerr2,pl_bmasseerr1,pl_bmasseerr2 from pscomppars')})
