@@ -1,0 +1,534 @@
+{
+  "viewer": {
+    "filename": "Parallax.html",
+    "sha256": "a81346ff591fa7b00b80906dc77846deebe1a5a449c172dc1e1476726dc48fc7",
+    "size": 70970493,
+    "transport_sha256": "8083a84fe5bef9d77982d80cd28b62f376b3f72458837bb9dd523db5ebe5d77e",
+    "encoding": "gzip",
+    "parts": [
+      {
+        "path": ".parallax-transfer/assets/viewer-000.bin",
+        "size": 10485760,
+        "sha256": "915da4ab3724f2aec325df437682255b3b46e8e2bb0d593f25c6f7b204cd3e9f"
+      },
+      {
+        "path": ".parallax-transfer/assets/viewer-001.bin",
+        "size": 10485760,
+        "sha256": "b674c232522e026a327a63898c100f7cf3beb1f36cc812582c68f011484ea095"
+      },
+      {
+        "path": ".parallax-transfer/assets/viewer-002.bin",
+        "size": 10485760,
+        "sha256": "c4168b337599a92a9c9fe5a57818ebe76c34384b34e0aa47727a2566461932ea"
+      },
+      {
+        "path": ".parallax-transfer/assets/viewer-003.bin",
+        "size": 10485760,
+        "sha256": "543ff64fcdbabeeb499e4c864d59ace11dbc101ec723715cc938eaa51f8fb28a"
+      },
+      {
+        "path": ".parallax-transfer/assets/viewer-004.bin",
+        "size": 10485760,
+        "sha256": "e61897b1cb688090d9d5c816553654cb12b5178e5329905834ead6e182df9300"
+      },
+      {
+        "path": ".parallax-transfer/assets/viewer-005.bin",
+        "size": 1447469,
+        "sha256": "37be09f3892e83eff130fda504efb5fbbb1eda847b4d354a295d791509e18bd2"
+      }
+    ]
+  },
+  "observations": {
+    "filename": "Sky-data.zip",
+    "sha256": "0d30d28771bd310da0088288b7a0bdf9febda077286838a1626e55c358c0e4c1",
+    "size": 460390928,
+    "transport_sha256": "0d30d28771bd310da0088288b7a0bdf9febda077286838a1626e55c358c0e4c1",
+    "encoding": "identity",
+    "parts": [
+      {
+        "path": ".parallax-transfer/assets/observations-000.bin",
+        "size": 10485760,
+        "sha256": "26aefabf94160249f7d7a3cb5f07565b60ab31d6eb64854d331a402de73ac92e"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-001.bin",
+        "size": 10485760,
+        "sha256": "be8cb0a7814bd50f7a89b0235cef24ec12a91a5a93c5b426f586e99467e3ad0a"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-002.bin",
+        "size": 10485760,
+        "sha256": "070b2c488af8a34332739a4e276fb5f721c23e49796d53d97077ea629cd60a3b"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-003.bin",
+        "size": 10485760,
+        "sha256": "db42c0e2b5f518f1e7c112d94916aca6142de7e1eb078175b327528a73ae0765"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-004.bin",
+        "size": 10485760,
+        "sha256": "ff027effb0890ab8001f0f16038013811c37f5289967c5a3bf545c87ed9954ee"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-005.bin",
+        "size": 10485760,
+        "sha256": "42de5cd97dac2476534b97f8cabd2690fe61f440ef15f7dc733f5c76b6847c8c"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-006.bin",
+        "size": 10485760,
+        "sha256": "b17a0c8c08d2a6add23e44e7ec471b0419a49640d55ce79fea1d8670992ee448"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-007.bin",
+        "size": 10485760,
+        "sha256": "d5f5d68b0f403304cb93962b9714445c25a6d782783a1faca2b11372ebcea4ed"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-008.bin",
+        "size": 10485760,
+        "sha256": "fa27209fa17bbee11b35ea480264634eda7f14e857365c78e6cb1ca4560df383"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-009.bin",
+        "size": 10485760,
+        "sha256": "a5b85e29e176ed59894f182f8a1ccdc33f6b479bc205cfde9c1213ab8db82de5"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-010.bin",
+        "size": 10485760,
+        "sha256": "a3426d2d67084fbb12881b59cd64ef68be3dcbfcae7459435fd4788c2de9a92a"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-011.bin",
+        "size": 10485760,
+        "sha256": "27bf4b65fc7c567fd1b48cdd9e0fe45deee4c30349d299d07683cb8b40584ca0"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-012.bin",
+        "size": 10485760,
+        "sha256": "80d3328852fb4dd73ae792caa92142ca67dae6d5f476c4e1ebbebff8ca22b0dc"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-013.bin",
+        "size": 10485760,
+        "sha256": "cca3a38bc356ddd4efb40b5ff27cced3a76418b601f1e5ce75d4729333bf3b0b"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-014.bin",
+        "size": 10485760,
+        "sha256": "bb6120be3a4bb71ced3618bc81a1c4cbbf392ddcebb7073eff530726157c6ee3"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-015.bin",
+        "size": 10485760,
+        "sha256": "049da93101a7053fed16e6187b7e41b72f49e393a7bfbb5749d4caa7561fcd8d"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-016.bin",
+        "size": 10485760,
+        "sha256": "bd1006535830e653554deb0da58a8ca017795deb60265a552c6ba288b617177d"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-017.bin",
+        "size": 10485760,
+        "sha256": "0f693bc626bd56a847871b0ec5acccc15f9caa2175914d9a614946ed837ed9bd"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-018.bin",
+        "size": 10485760,
+        "sha256": "ec27062e7251aefb3e6ab599536e9b1898d76119b4beb14eb41832acff466e4f"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-019.bin",
+        "size": 10485760,
+        "sha256": "a14a4bb10029db895320ed642bbb258c73c5ed2466728504fbc6d9fec7de4036"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-020.bin",
+        "size": 10485760,
+        "sha256": "2912d4dd45ef4058437519370bc434f1f3965e2068580aa7af69c095143d890e"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-021.bin",
+        "size": 10485760,
+        "sha256": "9e219235ab84759c56d4b411680b3383c561264c76cc792eb0f040a70fd80c42"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-022.bin",
+        "size": 10485760,
+        "sha256": "cfd5b2c6d18bfb0c67299e5f5c8ac8b33052eeb482bc0fff270e4f957151fc2e"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-023.bin",
+        "size": 10485760,
+        "sha256": "5b1323e8afcc40a19fb1e6afda0215720f928c3fbc76a4d25487659e30d5b99d"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-024.bin",
+        "size": 10485760,
+        "sha256": "56ea1e6092fb0fd1e08c4d440e9d303ca4618cbe58e720187099d359d39f5d40"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-025.bin",
+        "size": 10485760,
+        "sha256": "ebaf3086d07c76723fb52b57e688ca56bbfcb78d30eb3658d7ec0580b99dceb0"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-026.bin",
+        "size": 10485760,
+        "sha256": "99aad191b7a2ab07fcfe8c069709aba760c7e51485a5686fcc69d6ac881dbad0"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-027.bin",
+        "size": 10485760,
+        "sha256": "6894bc3dbe691bcfe8a992fdb7b16c821c8dd5c4b674d96ede67540ab3ea9634"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-028.bin",
+        "size": 10485760,
+        "sha256": "1f9d9cceb8bb558041487f179bb8374d802ed1e016c8a06692dc02dbcad7230f"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-029.bin",
+        "size": 10485760,
+        "sha256": "7ace0844958aabb17ada56675bd7c2794eb8ea304842253df409648860405a5c"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-030.bin",
+        "size": 10485760,
+        "sha256": "dc8855274a39c78227e8c3de5b8d7b62128432f2466998db18074f35e2b347e6"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-031.bin",
+        "size": 10485760,
+        "sha256": "48cb00d8e8644c17b358e03eb4c1e746df9dce0dadbe58f10bcb9e302e78e62b"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-032.bin",
+        "size": 10485760,
+        "sha256": "d39fd6f56fd7d20b25c2958d3e21d3db2cd8423f2eac2055e943c97bbf4078b1"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-033.bin",
+        "size": 10485760,
+        "sha256": "e2ed9d525519a2f677ce2ba6e4c4cc2ebe96357ce36bc3f6bfef7a706d89b331"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-034.bin",
+        "size": 10485760,
+        "sha256": "1c55af1d39cc285fe3f861f74c3887995bd6e39aa3264a2e9048c06ed4a9b3ce"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-035.bin",
+        "size": 10485760,
+        "sha256": "2c97ec4046d4684469af723214f27924c7cf91ebaf0b1c60939cf106354abc68"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-036.bin",
+        "size": 10485760,
+        "sha256": "4f3cc6937a7a4e3647e3603221e767f947cac2641ffe0b7034887fe3cd2d51cd"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-037.bin",
+        "size": 10485760,
+        "sha256": "45deb187e1e5babac54aa0f7a712786561e5224d1b5f9fe3d1135d38362921e8"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-038.bin",
+        "size": 10485760,
+        "sha256": "fd757631c67e74f7d7ef612f22d00d4f6efe658306af19d72fd6ee99a85158e2"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-039.bin",
+        "size": 10485760,
+        "sha256": "26362b3e622bd608d389f92ba2c626298aa744337ba79e5ae31961efa496d60c"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-040.bin",
+        "size": 10485760,
+        "sha256": "d20e403b07097bf5bb6f309045ef8b16b7c14b42e05f8ed15ec008adef1f1638"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-041.bin",
+        "size": 10485760,
+        "sha256": "516d9e4402b472debe5cce5656b40df9219e7517a9d9d74bdfe8b43b1a52f80e"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-042.bin",
+        "size": 10485760,
+        "sha256": "ec84239d4b7a2d66da7577e780f5494fef09aa391e7132735aae16923696ac14"
+      },
+      {
+        "path": ".parallax-transfer/assets/observations-043.bin",
+        "size": 9503248,
+        "sha256": "182127ecd28561ab4a40039dcc59cd51ca1c21cfc0fb91cb715b578ae68c55df"
+      }
+    ]
+  },
+  "research": {
+    "filename": "Sky-research.zip",
+    "sha256": "6ed7c5817ed911aae00f7a10b8cfc9400c1159802be7b584bc4a97254a4dbd18",
+    "size": 534415020,
+    "transport_sha256": "6ed7c5817ed911aae00f7a10b8cfc9400c1159802be7b584bc4a97254a4dbd18",
+    "encoding": "identity",
+    "parts": [
+      {
+        "path": ".parallax-transfer/assets/research-000.bin",
+        "size": 10485760,
+        "sha256": "a29e5b3e9b072e9769618c1a0e4516e653684e291437aa5dc8b8a23140798d0d"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-001.bin",
+        "size": 10485760,
+        "sha256": "2032a9b250116359ae4a2d9f9e32f7b0d5085196cc7b6ff0bbc38be14b83ffcb"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-002.bin",
+        "size": 10485760,
+        "sha256": "915eee00b724479e25a6e552821a713d75821387e142ba35e4e7d5e0201e2c18"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-003.bin",
+        "size": 10485760,
+        "sha256": "b198439f81fa5c44624bbc41123ac2c4851e245dfeb96b6f48a02620aa6103ac"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-004.bin",
+        "size": 10485760,
+        "sha256": "bbb6206c8158c43f940575c24397b5995ed80a9134c80124094d0752ebc01392"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-005.bin",
+        "size": 10485760,
+        "sha256": "069af6446c12abf2a978703eb05a4416c8ae3eb8b1cd2a57121ce9c544896c85"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-006.bin",
+        "size": 10485760,
+        "sha256": "90051ed3c846a870ce269cb5a679cb731fd513d32580fc9ccdd76b83a04d9ba4"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-007.bin",
+        "size": 10485760,
+        "sha256": "781478741f31ab942fd5a3541d530f49808e96c6bb5a7c86351c2622a7378210"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-008.bin",
+        "size": 10485760,
+        "sha256": "e63156ae77fc4f3c7fe716f5f5b5e1a86ebb8ded656852f5c1790eb0b0f445fa"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-009.bin",
+        "size": 10485760,
+        "sha256": "805428df74779c0655f7d42c1f651dde49021d6a235f99dda914db4463f20ee9"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-010.bin",
+        "size": 10485760,
+        "sha256": "8ad8db7609df7eb37be8bcde5ef5acadadb4ffd6a60922aa302496c0a5d71b8f"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-011.bin",
+        "size": 10485760,
+        "sha256": "e45aca7d07556ac5301af585d3d8d063fb53faabfa530fe8bb7b2b460e624397"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-012.bin",
+        "size": 10485760,
+        "sha256": "37b0d69437f2921fafb3a0fa402befed1c23576567ff3aa036bf10ce442e626b"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-013.bin",
+        "size": 10485760,
+        "sha256": "6c59067ef2ce33a3239e7b3f5e486f6e8a204914006dc31fb538461aea053581"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-014.bin",
+        "size": 10485760,
+        "sha256": "88f8a1e9ec142c5fba89e58a3beff72750f9c461a7608946fb5802b56579fb98"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-015.bin",
+        "size": 10485760,
+        "sha256": "3b7f7d194bf9252bb220c967d386aaa6e78da3e567f588c44a434b84256e7b3e"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-016.bin",
+        "size": 10485760,
+        "sha256": "9899f8342c55c929eb7976f3d66e0b61a8794dee78063266e7aa8f48e3e4c7ed"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-017.bin",
+        "size": 10485760,
+        "sha256": "c27a80e572c33ac680b624ecbb661bd1fdbf85a0b60e39e057cd7dcb3c1c8825"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-018.bin",
+        "size": 10485760,
+        "sha256": "69fe4321b438d29698da48d4644726a9d5a09b7fc253793d718ee0e138590310"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-019.bin",
+        "size": 10485760,
+        "sha256": "656fa4ab6a270bd0cbfdf70172c63fe77a394c66701587594f8c35f441f1bbf4"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-020.bin",
+        "size": 10485760,
+        "sha256": "0fc8abfb80c156150d5e4000d20da776141d08f12b5f47798b202c24614ab483"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-021.bin",
+        "size": 10485760,
+        "sha256": "9f4c49beb5547c78b0908c24f0ea2773fac07a1c6cdf1a7ff98efba2a24e289b"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-022.bin",
+        "size": 10485760,
+        "sha256": "9dae661ac1cde1ee79c000a15edfe90168cac9eba478e99b11a9f302f6600c96"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-023.bin",
+        "size": 10485760,
+        "sha256": "e9ee635103d43f05840919b1114b2d8faf29b06b4211f3cdb5ca3c1784eace8b"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-024.bin",
+        "size": 10485760,
+        "sha256": "96dcdcc778c73fe90dc68acb65278c1f9bb1f41f8016069284407b40d2bf278b"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-025.bin",
+        "size": 10485760,
+        "sha256": "8cf8021db647dccbea3340b73e673a85a61c560e597d87dc08572a8b7cb6451f"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-026.bin",
+        "size": 10485760,
+        "sha256": "7eea29cd46eb2134a9c45bea9c04bb5686f31330f1e989ff306d643a233b5e69"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-027.bin",
+        "size": 10485760,
+        "sha256": "73928cf48a9b20d914b4b2cdede27856601226855765a8f0e45b960241cfe79d"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-028.bin",
+        "size": 10485760,
+        "sha256": "db94a82f426cae146db4c74595f7602712bc74f634b42775494183c7fbdb60e7"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-029.bin",
+        "size": 10485760,
+        "sha256": "ad4e9ac9c011ff980d3acd86945bfe24a94f51a49dd1f513c651f163286a6013"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-030.bin",
+        "size": 10485760,
+        "sha256": "46f35ec91ebd68554e839a18589da429931174f954e1e2bb1b35a5ca815d39ba"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-031.bin",
+        "size": 10485760,
+        "sha256": "a8ab0dee9eb218d75a4e2f5322d25557e3936e02e40923028b68274d1c6c43c6"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-032.bin",
+        "size": 10485760,
+        "sha256": "e9732b33b34d553fb72f94c37b8f24921226a2f9eedb0e8da5dd5aad1f6790f7"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-033.bin",
+        "size": 10485760,
+        "sha256": "0c7b2e9f7fa9deeeb5ffaf493a33fb85264c9523404a68b1421f45c402046860"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-034.bin",
+        "size": 10485760,
+        "sha256": "9b5537f2b0e694d3957d1aa5717c31a50766d44f418291d3241e4794abddbe7b"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-035.bin",
+        "size": 10485760,
+        "sha256": "450f027f70b7e6b6417b76b7caacb27a728aa734709400d57155ccd963975ef6"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-036.bin",
+        "size": 10485760,
+        "sha256": "1f662aafe068678bfe06dae8481834f9698506db1ad7142e24c47a68df1bb5d2"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-037.bin",
+        "size": 10485760,
+        "sha256": "586cd7cd265e7589234b685baf5542b80da79cf2a492d85ddee0fb270d4da703"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-038.bin",
+        "size": 10485760,
+        "sha256": "9ff7d9c24aa198242af784d51e8653f94cb767aecca260efff7ad26935a5bb13"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-039.bin",
+        "size": 10485760,
+        "sha256": "2de9cf32d55ddcda6527fead49a574e6d1a25b894835fe1d593fd8cb93693f87"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-040.bin",
+        "size": 10485760,
+        "sha256": "965c52eb93608d3eefafb2e5a30739a97395677c258eacd1d011f0ad60b497e1"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-041.bin",
+        "size": 10485760,
+        "sha256": "98a31a0d398a44c01859b24731d9f6e3f10a1fa627ba529c269ee6cd5880941b"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-042.bin",
+        "size": 10485760,
+        "sha256": "c25ae4a6d6df63f9b3908170d1f5600f673f0f09b5f23f0621289c4aeae8115f"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-043.bin",
+        "size": 10485760,
+        "sha256": "7bb951aa1ce8ab6f459e84961f5596cf956c04746c106efda2d0ddc8b1d0b64f"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-044.bin",
+        "size": 10485760,
+        "sha256": "cdf18b6eb91246a2d48699ffeccd42d6b03547e8eb5c3856e071cd547d4d2306"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-045.bin",
+        "size": 10485760,
+        "sha256": "e438944834641301602fa25232954ff830b83f6de8eb539e4327c17bf3564928"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-046.bin",
+        "size": 10485760,
+        "sha256": "7dab228b1d926116cc667a37521d5ea40cbcc03af698df16254a63a95c4953bd"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-047.bin",
+        "size": 10485760,
+        "sha256": "38252ddd1b107928ac58b2c88f581c6637dab96a33dbc9739470d8f065e8724b"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-048.bin",
+        "size": 10485760,
+        "sha256": "6791f5f23a51eff61f1b77cc3afe7aeeec6ed77255ff478031038e2bea1965e7"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-049.bin",
+        "size": 10485760,
+        "sha256": "9d830123f0440e1311d36056dbbd4ca37703b96f65fc658f21d809b7b9fc8c78"
+      },
+      {
+        "path": ".parallax-transfer/assets/research-050.bin",
+        "size": 10127020,
+        "sha256": "0cc72af99f7022dd7a59649179a08c739340f67e2532673773f13568782c8762"
+      }
+    ]
+  }
+}

@@ -1,13 +1,35 @@
-name: Parallax v22 archive assembly
+name: Publish Parallax v22 files
 on:
   push:
     branches: [parallax-v22-bulk]
     paths: ['.parallax-transfer/READY']
 permissions:
   contents: write
+concurrency:
+  group: parallax-v22-publication
+  cancel-in-progress: false
 jobs:
-  assemble:
-    if: ${{ false }}
+  publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
-      - run: echo 'Assembly is not enabled until verified inputs are staged.'
+      - uses: actions/checkout@v4
+      - name: Check transfer and assemble publication files
+        run: python3 .parallax-transfer/materialize.py "$RUNNER_TEMP/parallax-v22"
+      - name: Publish verified files to main
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          git switch -C v22-publication FETCH_HEAD
+          cp -a "$RUNNER_TEMP/parallax-v22/tree/." .
+          python3 -m unittest discover -s parallax/tests -v
+          if test -d "$RUNNER_TEMP/parallax-v22/downloads"; then
+            git add -f -- parallax/Parallax.html research-data/v22/research research-data/v22/observation-catalogs
+            git add -- README.md parallax/README.md research-data/README.md research-data/v22/README.md
+          else
+            git add -f -- parallax/Parallax.html
+          fi
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publish verified Parallax v22 files'
+            git push origin HEAD:refs/heads/main
+          fi
