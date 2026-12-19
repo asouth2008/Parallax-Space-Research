@@ -1,0 +1,55 @@
+name: Publish verified Parallax v28
+on:
+  push:
+    branches: [parallax-v28-publish]
+permissions:
+  contents: write
+concurrency:
+  group: parallax-v28-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      BASE: 2baade9ba5395eafb8ed45f0669ec5f0df7f353b275be5892116e35361e7c29a
+      TAG: parallax-v28-data
+    steps:
+      - name: Verify, install and publish the complete research round
+        shell: bash
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/p27"
+          mkdir -p "$work"/{handoff,inputs,out}
+          cd "$work"
+          git clone --depth 1 --single-branch --branch parallax-v28-publish "https://github.com/$GH_REPO.git" transport
+          echo '3b74ad0037304875223d450dc8f08bdd318317b317a4ae308ce231ea71747e13  transport/Parallax-v28-GitHub.zip' | sha256sum -c
+          python3 -m zipfile -e transport/Parallax-v28-GitHub.zip handoff
+          git clone --depth 1 --single-branch --branch main "https://github.com/$GH_REPO.git" checkout
+          test "$(git -C checkout rev-parse HEAD)" = "$BASE"
+          gh release download parallax-v27-data -p Sky-data.zip -p Sky-research-v27.zip -D inputs
+          cd "$work"
+          python3 handoff/apply28.py checkout overlay
+          cp -R overlay/. checkout/
+          cd checkout
+          python3 parallax/tools/pack28.py ../inputs/Sky-research-v27.zip parallax/Parallax-v28.html research-data/v28/sky.sqlite ../out/Sky-research-v28.zip
+          python3 research-data/v28/verify28.py ../out/Sky-research-v28.zip parallax/Parallax-v28.html ../inputs/Sky-data.zip research-data/v28/sky.sqlite
+          python3 ../handoff/check28.py . ../out/Sky-research-v28.zip ../inputs/Sky-data.zip
+          python3 - <<'PY'
+          import hashlib, json, pathlib, subprocess
+          m=json.loads(pathlib.Path('../handoff/manifest.json').read_text())['files']
+          assert len(m)==65 and all(p in ('README.md',) or p.startswith(('parallax/','research-data/')) for p in m)
+          subprocess.run(['git','add','-f','--',*m],check=True)
+          assert set(subprocess.check_output(['git','diff','--cached','--name-only','-z']).decode().strip('\0').split('\0'))==set(m)
+          for path, meta in m.items():
+              blob=subprocess.check_output(['git','show',':'+path])
+              assert len(blob)==meta['bytes'] and hashlib.sha256(blob).hexdigest()==meta['sha256'],path
+          PY
+          gh auth setup-git
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publish Parallax v28 connected spacetime atlas and source evidence'
+          git push origin HEAD:refs/heads/main
+          release_commit="$(git rev-parse HEAD)"
+          gh release create "$TAG" parallax/Parallax-v28.html ../out/Sky-research-v28.zip ../inputs/Sky-data.zip --repo "$GH_REPO" --target "$release_commit" --draft --title "Parallax v28 | From pixels to predictions" --notes 'Parallax by Aaron South. The connected 3D atlas links observed sky, photon travel time and testable models for Orion, a Jupiter–quasar alignment and the Milky Way–Andromeda encounter. Download the HTML and open it locally. Load the unchanged Sky-data.zip in Observations for the 414 historical Roman catalogs. Sky-research-v28.zip contains the cumulative science archive, SQLite, methods and source provenance. Earlier releases remain unchanged.'
+          gh release edit "$TAG" --repo "$GH_REPO" --draft=false --latest

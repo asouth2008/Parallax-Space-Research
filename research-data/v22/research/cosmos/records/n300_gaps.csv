@@ -1,3 +1,0 @@
-product,url,sha256,valid,target
-jw09320-o009_t001_nircam_clear-f150w_i2d.fits,https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw09320-o009_t001_nircam_clear-f150w_i2d.fits,0d6d2f415eb29a7433e0871b880011ed316cd8c6c6af61e206afdbf3b1995637,0.35873697204337274,False
-jw09320-o009_t001_nircam_clear-f277w_i2d.fits,https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw09320-o009_t001_nircam_clear-f277w_i2d.fits,6145b05a78163f51494b360a0c5bf0b10a08589e1fcacd20f27d1c008a2bb9e1,0.3193386543973591,False
