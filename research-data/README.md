@@ -1,7 +1,15 @@
 # Parallax research data
 
-Research evidence, archives, databases, and their analysis scripts belong here, separate from the [viewer](../parallax/). See [Source credit and reuse](SOURCES.md) and the [Hebe wavelength check](hebe.md).
+## One field, five filters
 
-The unpacked v22 research and observation archive contents are in [v22/](v22/).
+![Five Roman cutouts centered on the same Abell 3128 galaxy, from F062 to F213](v22/research/log/images/A.png)
 
-[v22 analysis source and file inventories](v22/) are available here. The inventories and artifact checksums identify the original archive files.
+**Abell 3128, candidate A.** All five panels show the same small patch of sky. Look just above the bright central galaxy in the right-hand panels to find the northern feature recorded as A-N. The display stretch varies by panel, so compare the [measurements](v22/research/log/contrast.csv), not the apparent brightness of the thumbnails. This is a candidate, not a confirmed lens. *Roman WFI, program 1061: NASA, STScI, Caltech/IPAC, via MAST. Cutouts and labels: Parallax.*
+
+[Open the finder notes and exact coordinates](IMAGE-GUIDE.md#abell-3128-one-field-five-filters) · [Original Roman field](https://www.stsci.edu/contents/media/images/01M8PR7VW15VN734N59F9GHHET)
+
+## Explore the data
+
+- [v22 database, images, methods, and archive inputs](v22/)
+- [Roman observation catalogs](v22/observation-catalogs/) and [source credit and reuse](SOURCES.md)
+- [Hebe wavelength check](hebe.md) and [visual evidence guide](IMAGE-GUIDE.md)

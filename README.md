@@ -1,19 +1,21 @@
 # Parallax Space Research
 
-Created and maintained by **Aaron South**. Parallax is an exploratory atlas that connects observations, calculations, and interactive views across the Solar System, the Milky Way, and the wider universe.
+**One sky, many ways to see it.** Parallax is an interactive atlas that connects observations and calculations from the Solar System to the wider universe. Created and maintained by **Aaron South**.
 
-## Start here
+![Aligned views of the Orion Fingers: Webb on the left and Roman on the right](research-data/v22/research/Orion-comparison.jpg)
 
-- [Hebe: a wavelength check on early starlight](research-data/hebe.md) is the first lightweight research note in this repository. It can be checked without an astronomy data download.
-- [The v22 viewer source](parallax/cosmos/) is kept separate from the large evidence archive. Building the full offline viewer requires the v22 input archive; the source-only checkout is not a playable copy. See [Rebuild v22](parallax/REBUILD.md).
-- [Source credit and reuse](research-data/SOURCES.md) explains which material comes from which provider. Parallax is an independent project, not a NASA, ESA, or STScI product.
-- [How to cite Parallax](CITATION.cff) and [how to contribute](CONTRIBUTING.md).
+**Orion through two telescopes.** Parallax aligned this crop of the same field so you can pick out the stars and outflow structures in both images. The filters, resolution, and colors differ; the comparison alone does not measure motion. [Webb source](https://esawebb.org/images/ann2301d/) · [Roman source](https://www.stsci.edu/contents/media/images/01M8PTXZE1G93VD0VKC93WE705) · [See what to look for](research-data/IMAGE-GUIDE.md#orion-same-field-two-telescopes)
 
-The two project folders are [parallax/](parallax/) (viewer and build tools) and [research-data/](research-data/) (research methods and data). Open or download the [offline v22 atlas](parallax/Parallax.html). The unpacked research evidence, database, and observation catalogs are in [research-data/v22/](research-data/v22/). See that folder for the original archive format, checksums, and data credit. Follow the source terms before redistributing any of them. A candidate in Parallax is not a confirmed discovery.
+*Webb: NASA, ESA, CSA. Science leads and image processing: M. McCaughrean, S. Pearson. Roman: NASA, STScI, Caltech/IPAC. Parallax crop and alignment.*
 
-## License
+## Explore Parallax
 
-Parallax's original software is available under the [Apache License 2.0](LICENSE).
-See [NOTICE](NOTICE) for project and third-party software credit. Telescope
-data, images, catalogs and third-party text are not relicensed by Parallax.
-The bundled fflate code retains its own MIT license.
+- **[Download the v22 atlas and data](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v22-data)**. Open `Parallax.html` locally. For individual Roman detections, load the intact `Sky-data.zip` in **Observations**.
+- **[Find a target in the images](research-data/IMAGE-GUIDE.md)**. See one field through five filters, then follow a marked source across repeat exposures.
+- **[Viewer and build tools](parallax/)** · **[Unpacked research data and methods](research-data/)** · **[Hebe wavelength check](research-data/hebe.md)**
+
+## Reuse and credit
+
+[Rebuild instructions](parallax/REBUILD.md) · [Source credit and reuse](research-data/SOURCES.md) · [Cite Parallax](CITATION.cff) · [Contribute](CONTRIBUTING.md)
+
+Parallax is independent of NASA, ESA, and STScI. Exploratory candidates are not confirmed discoveries. Original Parallax software is [Apache 2.0](LICENSE); third-party materials retain their own terms. See [NOTICE](NOTICE).
