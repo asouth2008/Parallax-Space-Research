@@ -1,1 +1,0 @@
-https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=spkid,full_name,a,e,i,om,w,ma,epoch,diameter,H,per,q,ad,albedo&sb-kind=a&sb-cdata=%7B%22AND%22%3A%5B%22a%7CGT%7C25%22%2C%22H%7CLT%7C5%22%5D%7D&full-prec=true
