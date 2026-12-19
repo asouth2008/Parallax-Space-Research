@@ -31,11 +31,14 @@ jobs:
           git switch -C v22-publication FETCH_HEAD
           cp -a "$RUNNER_TEMP/parallax-v22/tree/." .
           python3 -m unittest discover -s parallax/tests -v
+          if test -f research-data/v22/sky-data-zip-layout.json; then
+            python3 parallax/tools/rebuild_sky_data.py "$RUNNER_TEMP/parallax-v22-zip-check/Sky-data.zip"
+          fi
+          git add -f -- parallax/Parallax.html
           if test -d "$RUNNER_TEMP/parallax-v22/downloads"; then
-            git add -f -- parallax/Parallax.html research-data/v22/research research-data/v22/observation-catalogs
-            git add -- README.md parallax/README.md research-data/README.md research-data/v22/README.md
-          else
-            git add -f -- parallax/Parallax.html
+            git add -f -- research-data/v22/observation-catalogs
+            if test -d research-data/v22/research; then git add -f -- research-data/v22/research; fi
+            git add -- README.md parallax/README.md research-data/README.md research-data/v22/README.md parallax/REBUILD.md parallax/tools/rebuild_sky_data.py parallax/tools/build_viewer.py research-data/v22/sky-data-zip-layout.json
           fi
           if ! git diff --cached --quiet; then
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publish verified Parallax v22 files'
