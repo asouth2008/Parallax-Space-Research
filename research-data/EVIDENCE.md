@@ -1,8 +1,12 @@
 # Follow the evidence
 
-## New in v28 · December 19
+## New in v29 · December 19
 
-[Orion knots](v28/FIGURES.md#orion) · [Jupiter and a quasar](v28/FIGURES.md#a-foreground-test) · [M31 motion trials](v28/gravity.csv) · [Rebuild latest](v28/REBUILD.md)
+[Velocity field](v29/figures/flow.jpg) → [tracers](v29/tracers.csv) → [matched pairs](v29/pairs.csv) → [poles](v29/poles.csv) → [satellite forces](v29/forces.csv). [M51 comparisons](v29/FIGURES.md) → [color grid](v29/lanes.csv). [Roman clock](v29/figures/phase.jpg) → [transfer test](v29/phase.csv) → [methods and sources](v29/README.md). [Rebuild latest](v29/REBUILD.md)
+
+## Earlier v28 · December 19
+
+[Orion knots](v28/FIGURES.md#orion) · [Jupiter and a quasar](v28/FIGURES.md#a-foreground-test) · [M31 motion trials](v28/gravity.csv) · [Rebuild v28](v28/REBUILD.md)
 
 Follow the [scientific argument](v28/README.md) through [motion forecasts](v28/epochs.csv), [controls](v28/registration.csv), [contact times](v28/contacts.csv), [spectral windows](v28/lines.csv) and [encounter sensitivity](v28/sensitivity.csv). Each [input record](v28/products.csv) includes a checksum. [Replay the models offline](v28/audit28.py).
 

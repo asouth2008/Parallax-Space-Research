@@ -1,6 +1,12 @@
 # Parallax atlas
 
-**[Download v28](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v28-data/Parallax-v28.html)** · [Rebuild latest](../research-data/v28/REBUILD.md) · [Source](v28/) · [Evidence](../research-data/v28/FIGURES.md)
+**[Download v29](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v29-data/Parallax-v29.html)** · [Rebuild latest](../research-data/v29/REBUILD.md) · [Source](v29/) · [Evidence](../research-data/v29/FIGURES.md)
+
+Open Explore and tap any velocity. Choose Spin and change which side is near. In Mass select a galaxy, switch profiles and compare the implied inward pull. In Orbit the same bulk motion and distance drive the earlier trajectory. Use Images to compare the two telescopes or Pulse to test the Roman cycle. Model opens controls on phones.
+
+## v28 · Light paths
+
+**[Download v28](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v28-data/Parallax-v28.html)** · [Rebuild v28](../research-data/v28/REBUILD.md) · [Source](v28/) · [Evidence](../research-data/v28/FIGURES.md)
 
 Open the local HTML and start in **Explore → Light paths**. Drag the map, select a bright label and adjust the path clock. On phones, **Model** opens the observer, distance and motion settings. Earlier topics in Field research link back to the map. Load the unchanged Sky-data.zip through **Observations**. Created by Aaron South.
 
