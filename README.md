@@ -10,10 +10,12 @@
 
 ## Start with what you want to do
 
-- **[Open the atlas](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v23-data)**. Download `Parallax-v23.html` and open it locally. Load `Sky-data.zip` in **Observations** to explore individual Roman detections.
-- **[See the new figures](research-data/v23/FIGURES.md)**. Compare three Webb filters at the same marked target, see how a Roman measurement changes with method, and follow Barnard’s star from two viewpoints.
+**[Roman, December 18](research-data/v24/FIGURES.md)** · An apparent dip survives one detector check. See the tests, compare the two sides of a galaxy, or [open the v24 atlas](parallax/Parallax-v24.html).
+
+- **[Open the atlas](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v24-data)**. Download `Parallax-v24.html` and open it locally. Load `Sky-data.zip` in **Observations** to explore individual Roman detections.
+- **[See the v23 figures](research-data/v23/FIGURES.md)**. Compare three Webb filters at the same marked target, see how a Roman measurement changes with method, and follow Barnard’s star from two viewpoints.
 - **[Trace a finding to its evidence](research-data/EVIDENCE.md)**. Follow each result back through its image, measurements, method, and source observations.
-- **[Rebuild the viewer](parallax/)** · **[Browse the data](research-data/)** · **[Earlier v22 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v22-data)**
+- **[Rebuild the viewer](parallax/)** · **[Browse the data](research-data/)** · **[Earlier v23 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v23-data)** · **[Earlier v22 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v22-data)**
 
 ## Reuse and credit
 

@@ -1,5 +1,7 @@
 # Parallax atlas
 
+[Download Parallax v24](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v24-data/Parallax-v24.html) and open it locally. Select **Field research → The Antennae** to change the smoothing scale, or **A Roman dip** for the repeat sequence. [Eight studies and rebuild instructions](../research-data/v24/) · [Source overlay](v24/) · [Earlier v23 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v23-data)
+
 [Open Parallax v23](Parallax-v23.html) locally. [See the six new studies, sources and rebuild](../research-data/v23/). The added source files are in [v23](v23/). The original Roman data ZIP still works unchanged.
 
 [Download the earlier v22 atlas and data](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v22-data) and open `Parallax.html` locally. No web server is needed. To browse individual Roman detections, open **Observations** and select the intact `Sky-data.zip`.

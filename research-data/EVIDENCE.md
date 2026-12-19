@@ -1,5 +1,9 @@
 # Follow the evidence
 
+## New in v24 · December 19
+
+[Roman F129 candidate and detector test](v24/FIGURES.md#one-dip-three-detector-frames) · [Two sides of NGC 5195](v24/FIGURES.md#opposite-sides-of-ngc-5195) · [Antennae and R136](v24/FIGURES.md#scale-and-coverage) · [Webb and Gaia](v24/FIGURES.md#webb-and-gaia) · [Access limits and null results](v24/README.md) · [Exact inputs](v24/products.csv)
+
 Start with a [figure you can inspect](v23/FIGURES.md), then follow the measurements, method, and original observations. The **published snapshots stay in their original layout** so the rebuilds and references still work.
 
 ## See the same sky in different ways

@@ -1,5 +1,9 @@
 # Parallax research data
 
+## December 2026 · v24
+
+[Start with the figures](v24/FIGURES.md) · [Research ledger and rebuild](v24/) · [69 products with exact timestamps and SHA-256](v24/products.csv) · [Database](v24/sky.sqlite) · [Checksums](v24/RELEASE.json)
+
 New here? Start with the [visual evidence guide](v23/FIGURES.md) or [follow a finding back to its data](EVIDENCE.md). The versioned folders below keep the original archive paths and methods intact.
 
 ## One field, five filters
