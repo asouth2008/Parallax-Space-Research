@@ -1,0 +1,220 @@
+"""Local no-network viewer smoke tests. Run with HTML, then original Sky-data.zip."""
+import os,sys,time
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+with sync_playwright() as pw:
+    browser=pw.chromium.launch(executable_path=os.environ.get('PARALLAX_CHROME'),headless=True,
+                               args=['--disable-dev-shm-usage'])
+    for w,h in [(1366,900),(390,844)]:
+        page=browser.new_page(viewport=dict(width=w,height=h),is_mobile=w<500,has_touch=w<500)
+        errors=[]
+        page.on('pageerror',lambda x:errors.append(str(x)))
+        page.on('request',lambda r:errors.append(r.url[:100]) if r.url.startswith('http') else None)
+        page.context.set_offline(True)
+        t=time.perf_counter()
+        page.goto(Path(sys.argv[1]).resolve().as_uri(),timeout=60000)
+        print(w,'load s',round(time.perf_counter()-t,3),flush=True)
+        assert page.evaluate('plates27===undefined && evidence27===undefined && plates26===undefined && evidence26===undefined && plates25===undefined && evidence25===undefined && evidence23===undefined && evidence24===undefined && plates24===undefined')
+        page.locator('#top button').nth(1).click()
+        page.set_default_timeout(4500)
+        assert 'Dust at different distances' in page.locator('#lhs').inner_text(),errors
+        def choose(i):
+            page.locator('#studyPick').select_option(str(i))
+        def press(side,label):
+            page.locator('#'+side).get_by_role('button',name=label,exact=True).first.click()
+        for i in range(114,120):
+            choose(i)
+            print('v27',i,flush=True)
+            assert not errors,errors
+            if i==114:
+                old=page.locator('#read27').inner_text()
+                page.locator('#map27 circle').nth(110).click()
+                assert page.locator('#read27').inner_text()!=old
+                page.locator('#xp27').select_option('6')
+                assert page.locator('#read27').inner_text() and page.locator('#xp27').input_value()=='6'
+                press('lhs','West')
+                press('lhs','Optical matches')
+                press('rhs','Omit young')
+                assert '0.328' in page.locator('#rhs').inner_text()
+                press('rhs','Audit the matches')
+                assert page.locator('#studyPick').input_value()=='115'
+                choose(114)
+            elif i==115:
+                press('lhs','19–20')
+                assert '7241' in page.locator('#lhs').inner_text()
+            elif i==116:
+                press('lhs','30')
+                press('lhs','6σ')
+                press('lhs','Red +0.6')
+                assert '228' in page.locator('#rhs').inner_text()
+            elif i==117:
+                press('lhs','Native')
+                press('rhs','1.6″')
+                press('lhs','15 µm')
+                page.wait_for_function("Array.from(document.querySelectorAll('.pair26 img')).every(el=>el.naturalWidth>0)")
+                assert page.locator('.pair26').evaluate("""root => Array.from(root.querySelectorAll('.vframe26')).every(f => {
+                    let i=f.querySelector('img').getBoundingClientRect(),s=f.querySelector('svg').getBoundingClientRect();
+                    return Math.abs(i.x+i.width/2-s.x-s.width/2)<.2 && Math.abs(i.y+i.height/2-s.y-s.height/2)<.2
+                })""")
+                assert '139.38' in page.locator('#rhs').inner_text()
+            elif i==118:
+                press('lhs','S103')
+                press('lhs','Timing residuals')
+                assert '-97.91' in page.locator('#rhs').inner_text()
+            else:
+                press('lhs','Sky 3')
+                press('lhs','Carbon redshift')
+                press('lhs','±0.008 µm')
+                press('rhs','0.52″')
+                assert '13.366175' in page.locator('#rhs').inner_text()
+            page.locator('#rhs summary').first.click()
+            assert page.locator('#rhs details a').count()>=7
+            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(w,i)
+            assert not errors,(w,i,errors)
+            if i in (117,119):
+                page.locator('#rhs button',has_text='Locate ').first.click()
+                assert page.locator('#target18').inner_text()==page.evaluate("data27().sky.find(a=>a.idx==="+str(i)+").name")
+                page.locator('#visit18').click()
+                assert page.locator('#studyPick').input_value()==str(i)
+        for i in range(108,114):
+            choose(i)
+            print('v26',i,flush=True)
+            if i in (108,110):
+                page.wait_for_function("document.querySelector('.vframe26 img').naturalWidth>0")
+                if i==108:
+                    before=page.locator('#star26').inner_text()
+                    page.locator('.vframe26').first.click(position=dict(x=55,y=90))
+                    assert page.locator('#star26').inner_text()!=before
+                    press('lhs','Western field')
+                    press('lhs','Side by side')
+                else:press('lhs','Webb F277W')
+                assert page.locator('.pair26 img').count()==2
+                press('lhs','Slide divider')
+                page.locator('#mix26').focus()
+                page.keyboard.press('ArrowRight')
+                assert '51%' in page.locator('#layer26').get_attribute('style')
+            if i==109:
+                press('lhs','Dust map')
+                press('lhs','Isolated')
+                page.locator('#fld26').select_option('6')
+                assert 'wfi05' in page.locator('#spot26').inner_text()
+            if i==111:
+                press('lhs','Annulus')
+                press('lhs','All')
+                assert '260' in page.locator('#lhs').inner_text()
+            if i==112:
+                press('lhs','Sky nod')
+                press('lhs','CO')
+                press('rhs','0.40″')
+                assert '0.400″' in page.locator('#lhs svg').last.text_content()
+                assert '0.155' in page.locator('#rhs').inner_text()
+            if i==113:
+                press('lhs','Sky A')
+                press('lhs','Stellar redshift')
+                press('rhs','0.425″')
+                assert '8.62' in page.locator('#lhs').inner_text()
+            page.locator('#rhs summary').first.click()
+            assert page.locator('#rhs details a').count()>=5
+            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(w,i)
+            assert not errors,errors
+            if i==112:
+                press('rhs','Open track at emission')
+                assert page.locator('#studyPick').input_value()=='76'
+                assert abs(float(page.locator('#vtime21').input_value())-2461350.19)<.02
+            if i==113:
+                press('rhs','Locate Pablo’s Galaxy')
+                assert page.locator('#target18').inner_text()=='Pablo’s Galaxy'
+                page.locator('#visit18').click()
+                assert page.locator('#studyPick').input_value()=='113'
+        page.locator('#top button').nth(3).click()
+        assert 'Aaron South' in page.locator('#credits').text_content()
+        page.locator('#top button').nth(1).click()
+        for i in range(102,108):
+            choose(i)
+            print('v25',i,flush=True)
+            if i in (102,103):
+                if i==102:page.locator('#lhs button',has_text='F106').click()
+                page.locator('#lhs button',has_text='Δ late').click()
+                page.locator('#rhs button',has_text='0.30').click()
+                page.locator('#play25').click()
+                page.wait_for_function("document.querySelector('#top25').style.opacity==='0' && document.querySelector('#top25').naturalWidth>0")
+                page.locator('#play25').click()
+                page.locator('#mix25').focus()
+                page.keyboard.press('ArrowLeft')
+                assert page.locator('#top25').evaluate("el=>el.style.opacity")=='0.99'
+            if i==104:
+                page.locator('#scan25').focus();page.keyboard.press('End')
+                assert page.locator('#reading25').inner_text()
+                page.locator('#lhs button',has_text='08 · F184').click()
+                assert '3.36%' in page.locator('#rhs').inner_text()
+            if i==105:
+                page.locator('#rhs button',has_text='20″').click()
+                page.locator('#rhs button',has_text='Color <').click()
+                page.locator('#lhs button',has_text='F277W').click()
+                page.wait_for_function("document.querySelector('#lhs img').naturalWidth>0")
+            if i==106:
+                page.locator('#lhs button',has_text='19346').click()
+                page.locator('#lhs button',has_text='Hα').click()
+                assert 'outside' in page.locator('#lhs').inner_text()
+                page.locator('#lhs button',has_text='533583').click()
+                assert '5.071' in page.locator('#lhs').inner_text()
+            if i==107:page.locator('#lhs button',has_text='G395M').click()
+            page.locator('#rhs summary').first.click()
+            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(w,i,errors)
+            if i in (105,106):
+                page.locator('#rhs button',has_text='Locate ').first.click()
+                assert page.locator('#target18').inner_text()==('Pegasus W' if i==105 else 'Skyfire 533583')
+                page.locator('#visit18').click()
+                assert page.locator('#studyPick').input_value()==str(i)
+                if i==106:assert '5.071' in page.locator('#lhs').inner_text()
+            assert not errors,(w,i,errors)
+        choose(95)
+        for i in (95,94,96,97,98,99,100,101):
+            page.locator('#studyPick').select_option(value=str(i))
+            print('new topic',i,flush=True)
+            if i in (94,95,96,98,99,100):
+                page.locator('#rhs button[onclick^="radii24"]').last.click()
+                if i!=100:
+                    page.locator('#lhs button[onclick^="selections24"]').nth(1).click()
+                    page.locator('#mix24').focus()
+                    page.keyboard.press('ArrowRight')
+                    assert page.evaluate("document.getElementById('back24').style.opacity==='0.01'")
+                page.wait_for_function("document.querySelector('#lhs img').naturalWidth>0")
+            if i==97:
+                page.locator('#lhs button[onclick^="selections24"]').last.click()
+                assert '1.86%' in page.locator('#lhs').inner_text()
+            page.locator('#rhs summary').first.click()
+            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(w,i,errors)
+            if i in (94,95,96,98,99):
+                page.locator('#rhs button',has_text='Locate ').first.click()
+                assert page.locator('#target18').inner_text()==page.evaluate("data24().sky.find(a=>a.idx==="+str(i)+").name")
+                page.locator('#visit18').click()
+                assert page.locator('#studyPick').input_value()==str(i)
+            assert not errors,(w,i,errors)
+        for i in (88,89,90,91,92,93,64,84,85,87,61,76,88):
+            print('visiting',i,flush=True)
+            page.locator('#studyPick').select_option(value=str(i))
+            assert page.locator('#lhs').inner_text().strip(),(i,errors)
+            if i>=88:
+                page.locator('#lhs button[onclick^="state23"]').first.click()
+                if i<91:page.locator('#rhs button[onclick^="state23"]').last.click()
+                if i>=92:
+                    page.locator('#time23').focus()
+                    page.keyboard.press('ArrowRight')
+                    assert page.locator('#read23').inner_text()
+                assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(w,i)
+            assert not errors,(i,errors)
+        page.locator('button',has_text='Locate MZS-1').click()
+        assert page.locator('#target18').inner_text()=='MZS-1'
+        page.locator('#visit18').click()
+        assert page.locator('#studyPick').input_value()=='88'
+        page.locator('#top button').nth(2).click()
+        page.locator('#file').set_input_files(sys.argv[2])
+        page.wait_for_function('chunk!==null')
+        page.evaluate("() => {let r=obs.at(-1);$('region').value=r.field;bands();$('band').value=r.band;exposures();$('exposure').value=413;readCat()}")
+        page.wait_for_function('chunk!==null && sel===413')
+        print(w,'last catalog',page.locator('#bundle').inner_text(),errors,flush=True)
+        assert not errors
+        page.close()
+    browser.close()

@@ -1,10 +1,16 @@
 # Follow the evidence
 
-## New in v26 · December 19
+## New in v27 · December 19
+
+[Cygnus depth and selection](v27/FIGURES.md#cygnus) · [Injection and transit tests](v27/FIGURES.md#pegasus-w-and-wasp-4-b) · [Infrared fluxes and line controls](v27/FIGURES.md#miri)
+
+Trace [Gaia distances](v27/stars.csv), [registered stars](v27/registered.csv), [recovery fractions](v27/recovery.csv), [transit times](v27/events.csv), [MIRI apertures](v27/photometry.csv) and [line controls](v27/windows.csv) through the [methods](v27/README.md) to [source records and hashes](v27/products.csv). [Rebuild latest](v27/REBUILD.md)
+
+## Earlier v26 · December 19
 
 [Cygnus](v26/FIGURES.md#cygnus) · [Pegasus W](v26/FIGURES.md#pegasus-w) · [3I/ATLAS](v26/FIGURES.md#3iatlas) · [Pablo’s Galaxy](v26/FIGURES.md#pablos-galaxy)
 
-Follow [Roman placements](v26/placements.csv), [repeat matches](v26/matches.csv), [Webb colors](v26/cmd.csv), [depth tests](v26/depth.csv) and [spectral apertures](v26/apertures.csv) back to the [source records](v26/products.csv). [Rebuild latest](v26/REBUILD.md)
+Follow [Roman placements](v26/placements.csv), [repeat matches](v26/matches.csv), [Webb colors](v26/cmd.csv), [depth tests](v26/depth.csv) and [spectral apertures](v26/apertures.csv) back to the [source records](v26/products.csv). [Rebuild v26](v26/REBUILD.md)
 
 ## Earlier v25 · December 19
 

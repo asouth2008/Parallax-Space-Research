@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 546" width="1080" height="546">
+<rect width="1080" height="546" rx="14" fill="#09182b"/>
+<text x="36" y="38" fill="#eaf1fa" font-family="system-ui,sans-serif" font-size="24" text-anchor="start">Two checks on selection and time</text>
+<text x="36" y="68" fill="#91bbf6" font-family="system-ui,sans-serif" font-size="16" text-anchor="start">Left   /   point-source recovery in both Webb bands      •      Right   /   WASP-4 b relative to the reference ephemeris</text>
+<text x="48" y="119" fill="#eaf1fa" font-family="system-ui,sans-serif" font-size="19" text-anchor="start">Pegasus W   ·   % recovered vs F090W AB</text>
+<text x="87.0" y="383.0" fill="#91bbf6" font-family="system-ui,sans-serif" font-size="14" text-anchor="end">0</text>
+<polyline points="95.00,378.00 475.00,378.00" fill="none" stroke="#91bbf6" stroke-width="1" opacity="0.19"/>
+<text x="87.0" y="326.5" fill="#91bbf6" font-family="system-ui,sans-serif" font-size="14" text-anchor="end">25</text>
+<polyline points="95.00,321.50 475.00,321.50" fill="none" stroke="#91bbf6" stroke-width="1" opacity="0.19"/>
+<text x="87.0" y="270.0" fill="#91bbf6" font-family="system-ui,sans-serif" font-size="14" text-anchor="end">50</text>
+<polyline points="95.00,265.00 475.00,265.00" fill="none" stroke="#91bbf6" stroke-width="1" opacity="0.19"/>
+<text x="87.0" y="213.5" fill="#91bbf6" font-family="system-ui,sans-serif" font-size="14" text-anchor="end">75</text>
+<polyline points="95.00,208.50 475.00,208.50" fill="none" stroke="#91bbf6" stroke-width="1" opacity="0.19"/>
+<text x="87.0" y="157.0" fill="#91bbf6" font-family="system-ui,sans-serif" font-size="14" text-anchor="end">100</text>
+<polyline points="95.00,152.00 475.00,152.00" fill="none" stroke="#91bbf6" stroke-width="1" opacity="0.19"/>
+<text x="95.0" y="409" fill="#91bbf6" font-family="system-ui,sans-serif" font-size="14" text-anchor="middle">25</text>
+<text x="171.0" y="409" fill="#91bbf6" font-family="system-ui,sans-serif" font-size="14" text-anchor="middle">26</text>
+<text x="247.0" y="409" fill="#91bbf6" font-family="system-ui,sans-serif" font-size="14" text-anchor="middle">27</text>
+<text x="323.0" y="409" fill="#91bbf6" font-family="system-ui,sans-serif" font-size="14" text-anchor="middle">28</text>
+<text x="399.0" y="409" fill="#91bbf6" font-family="system-ui,sans-serif" font-size="14" text-anchor="middle">29</text>
+<text x="475.0" y="409" fill="#91bbf6" font-family="system-ui,sans-serif" font-size="14" text-anchor="middle">30</text>
+<polyline points="95.00,152.28 171.00,154.26 247.00,157.93 285.00,160.19 323.00,163.30 361.00,170.93 399.00,182.23 437.00,213.87 475.00,331.95" fill="none" stroke="#71e2d1" stroke-width="2" opacity="1"/>
+<circle cx="95.00" cy="152.28" r="4" fill="#71e2d1"/>
+<circle cx="171.00" cy="154.26" r="4" fill="#71e2d1"/>
+<circle cx="247.00" cy="157.93" r="4" fill="#71e2d1"/>
+<circle cx="285.00" cy="160.19" r="4" fill="#71e2d1"/>
+<circle cx="323.00" cy="163.30" r="4" fill="#71e2d1"/>
+<circle cx="361.00" cy="170.93" r="4" fill="#71e2d1"/>
+<circle cx="399.00" cy="182.23" r="4" fill="#71e2d1"/>
+<circle cx="437.00" cy="213.87" r="4" fill="#71e2d1"/>
+<circle cx="475.00" cy="331.95" r="4" fill="#71e2d1"/>
+<text x="88" y="462" fill="#71e2d1" font-family="system-ui,sans-serif" font-size="16" text-anchor="start">Inside 30″</text>
+<polyline points="95.00,153.69 171.00,155.67 247.00,160.76 285.00,162.17 323.00,166.69 361.00,170.93 399.00,179.40 437.00,198.61 475.00,298.90" fill="none" stroke="#ffbf80" stroke-width="2" opacity="1"/>
+<circle cx="95.00" cy="153.69" r="4" fill="#ffbf80"/>
+<circle cx="171.00" cy="155.67" r="4" fill="#ffbf80"/>
+<circle cx="247.00" cy="160.76" r="4" fill="#ffbf80"/>
+<circle cx="285.00" cy="162.17" r="4" fill="#ffbf80"/>
+<circle cx="323.00" cy="166.69" r="4" fill="#ffbf80"/>
+<circle cx="361.00" cy="170.93" r="4" fill="#ffbf80"/>
+<circle cx="399.00" cy="179.40" r="4" fill="#ffbf80"/>
+<circle cx="437.00" cy="198.61" r="4" fill="#ffbf80"/>
+<circle cx="475.00" cy="298.90" r="4" fill="#ffbf80"/>
+<text x="283" y="462" fill="#ffbf80" font-family="system-ui,sans-serif" font-size="16" text-anchor="start">Outer 30–60″</text>
+<text x="565" y="119" fill="#eaf1fa" font-family="system-ui,sans-serif" font-size="19" text-anchor="start">WASP-4 b   ·   seconds vs TESS sector</text>
+<text x="604.0" y="383.0" fill="#91bbf6" font-family="system-ui,sans-serif" font-size="14" text-anchor="end">-120</text>
+<polyline points="612.00,378.00 992.00,378.00" fill="none" stroke="#91bbf6" stroke-width="1" opacity="0.19"/>
+<text x="604.0" y="326.5" fill="#91bbf6" font-family="system-ui,sans-serif" font-size="14" text-anchor="end">-90</text>
+<polyline points="612.00,321.50 992.00,321.50" fill="none" stroke="#91bbf6" stroke-width="1" opacity="0.19"/>
+<text x="604.0" y="270.0" fill="#91bbf6" font-family="system-ui,sans-serif" font-size="14" text-anchor="end">-60</text>
+<polyline points="612.00,265.00 992.00,265.00" fill="none" stroke="#91bbf6" stroke-width="1" opacity="0.19"/>
+<text x="604.0" y="213.5" fill="#91bbf6" font-family="system-ui,sans-serif" font-size="14" text-anchor="end">-30</text>
+<polyline points="612.00,208.50 992.00,208.50" fill="none" stroke="#91bbf6" stroke-width="1" opacity="0.19"/>
+<text x="604.0" y="157.0" fill="#91bbf6" font-family="system-ui,sans-serif" font-size="14" text-anchor="end">0</text>
+<polyline points="612.00,152.00 992.00,152.00" fill="none" stroke="#91bbf6" stroke-width="1" opacity="0.19"/>
+<text x="612.0" y="409" fill="#91bbf6" font-family="system-ui,sans-serif" font-size="14" text-anchor="middle">0</text>
+<text x="681.0909090909091" y="409" fill="#91bbf6" font-family="system-ui,sans-serif" font-size="14" text-anchor="middle">20</text>
+<text x="750.1818181818182" y="409" fill="#91bbf6" font-family="system-ui,sans-serif" font-size="14" text-anchor="middle">40</text>
+<text x="819.2727272727273" y="409" fill="#91bbf6" font-family="system-ui,sans-serif" font-size="14" text-anchor="middle">60</text>
+<text x="888.3636363636364" y="409" fill="#91bbf6" font-family="system-ui,sans-serif" font-size="14" text-anchor="middle">80</text>
+<text x="957.4545454545455" y="409" fill="#91bbf6" font-family="system-ui,sans-serif" font-size="14" text-anchor="middle">100</text>
+<text x="992.0" y="409" fill="#91bbf6" font-family="system-ui,sans-serif" font-size="14" text-anchor="middle">110</text>
+<polyline points="618.91,179.40 708.73,183.72 712.18,209.57 850.36,255.21 943.64,304.34 967.82,336.40 974.73,303.85 978.18,314.32" fill="none" stroke="#71e2d1" stroke-width="2" opacity="1"/>
+<circle cx="618.91" cy="179.40" r="4" fill="#71e2d1"/>
+<circle cx="708.73" cy="183.72" r="4" fill="#71e2d1"/>
+<circle cx="712.18" cy="209.57" r="4" fill="#71e2d1"/>
+<circle cx="850.36" cy="255.21" r="4" fill="#71e2d1"/>
+<circle cx="943.64" cy="304.34" r="4" fill="#71e2d1"/>
+<circle cx="967.82" cy="336.40" r="4" fill="#71e2d1"/>
+<circle cx="974.73" cy="303.85" r="4" fill="#71e2d1"/>
+<circle cx="978.18" cy="314.32" r="4" fill="#71e2d1"/>
+<text x="605" y="462" fill="#71e2d1" font-family="system-ui,sans-serif" font-size="16" text-anchor="start">Sector median</text>
+<polyline points="618.91,170.17 708.73,209.20 712.18,210.50 850.36,271.29 943.64,311.25 967.82,324.80 974.73,327.68 978.18,329.32" fill="none" stroke="#ffbf80" stroke-width="2" opacity="1"/>
+<circle cx="618.91" cy="170.17" r="4" fill="#ffbf80"/>
+<circle cx="708.73" cy="209.20" r="4" fill="#ffbf80"/>
+<circle cx="712.18" cy="210.50" r="4" fill="#ffbf80"/>
+<circle cx="850.36" cy="271.29" r="4" fill="#ffbf80"/>
+<circle cx="943.64" cy="311.25" r="4" fill="#ffbf80"/>
+<circle cx="967.82" cy="324.80" r="4" fill="#ffbf80"/>
+<circle cx="974.73" cy="327.68" r="4" fill="#ffbf80"/>
+<circle cx="978.18" cy="329.32" r="4" fill="#ffbf80"/>
+<text x="800" y="462" fill="#ffbf80" font-family="system-ui,sans-serif" font-size="16" text-anchor="start">Fit through S69</text>
+<text x="36" y="517" fill="#eaf1fa" font-family="system-ui,sans-serif" font-size="15" text-anchor="start">800 trials per region at 5σ   ·   113 transit times   ·   NASA TESS and NASA/ESA/CSA Webb via MAST</text>
+<text x="1040" y="517" fill="#91bbf6" font-family="system-ui,sans-serif" font-size="14" text-anchor="end">Parallax  /  Aaron South</text>
+</svg>

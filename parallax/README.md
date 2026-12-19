@@ -1,10 +1,14 @@
 # Parallax atlas
 
-**[Download v26](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v26-data/Parallax-v26.html)** · [Rebuild latest](../research-data/v26/REBUILD.md) · [Source](v26/) · [Figure guide](../research-data/v26/FIGURES.md)
+**[Download v27](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v27-data/Parallax-v27.html)** · [Rebuild latest](../research-data/v27/REBUILD.md) · [Source](v27/) · [Figure guide](../research-data/v27/FIGURES.md)
 
-Open the download locally, then choose **Field research**. Select a star in the Cygnus image or move the divider between filters. **Stellar colors** compares central and outer Pegasus W sources. **3I at 13 AU** connects a spectrum to the emission time on the orbit. **Pablo’s Galaxy** tests two wavelength predictions.
+Open the downloaded HTML locally and choose **Field research**. Select a Gaia star in **Cygnus depth**, then try **Missing stars**. The topic menu includes the Pegasus W recovery experiment, MIRI fluxes, a TESS transit clock and a high-redshift spectral test. The original Sky-data.zip still loads from **Observations**.
 
 ## Earlier releases and legacy methods
+
+**[Download v26](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v26-data/Parallax-v26.html)** · [Rebuild v26](../research-data/v26/REBUILD.md) · [Source](v26/) · [Figure guide](../research-data/v26/FIGURES.md)
+
+Open the download locally, then choose **Field research**. Select a star in the Cygnus image or move the divider between filters. **Stellar colors** compares central and outer Pegasus W sources. **3I at 13 AU** connects a spectrum to the emission time on the orbit. **Pablo’s Galaxy** tests two wavelength predictions.
 
 [Download Parallax v25](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v25-data/Parallax-v25.html). Open it locally and choose **Field research** to blink the Roman images, move the selection window or follow an oxygen line into the early universe. [Studies and rebuild](../research-data/v25/) · [New source files](v25/) · [Earlier v24](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v24-data)
 
