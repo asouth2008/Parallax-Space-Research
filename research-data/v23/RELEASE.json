@@ -1,0 +1,40 @@
+{
+  "baseline": "48a9c657cd7fb595c40613fbf6f04dc0daec30c6ed03c13eed4462f5bd8cbe25",
+  "release": "v23",
+  "assets": {
+    "Parallax-v23.html": {
+      "sha256": "53b0864b61eefe8cf39a4c8536709f4432d035a5e5c560e7537b367f24ce83b4",
+      "bytes": 71048154
+    },
+    "sky.sqlite": {
+      "sha256": "64e0b3f52f8113833ce07230f3340c8965c33bbd710b5296660780d31e7a8284",
+      "bytes": 99692544
+    },
+    "Sky-research-v23.zip": {
+      "sha256": "f1a9fe5ac8fcb906e59e8f78f1e9acbf782c0e300018e45483eb84035e8c1a47",
+      "bytes": 535076536
+    },
+    "Sky-data.zip": {
+      "sha256": "0d30d28771bd310da0088288b7a0bdf9febda077286838a1626e55c358c0e4c1",
+      "bytes": 460390928
+    }
+  },
+  "previous": {
+    "Sky-data.zip": "0d30d28771bd310da0088288b7a0bdf9febda077286838a1626e55c358c0e4c1",
+    "Parallax.html": "a81346ff591fa7b00b80906dc77846deebe1a5a449c172dc1e1476726dc48fc7",
+    "Sky-research.zip": "6ed7c5817ed911aae00f7a10b8cfc9400c1159802be7b584bc4a97254a4dbd18"
+  },
+  "tests": [
+    "414 catalog offsets and lengths",
+    "10845215 detection rows",
+    "all archive manifest hashes",
+    "SQLite integrity_check ok",
+    "10844 time_atlas23 rows",
+    "96 Webb trials",
+    "36 second-moment trials",
+    "6785 complete light curves",
+    "13 Webb images and four Roman catalogs",
+    "Chromium 143 offline 1366x900 and 390x844",
+    "fresh ZIP and unpacked builds byte-identical"
+  ]
+}

@@ -10,6 +10,7 @@
 
 ## Explore the data
 
+- [v23 research ledger, database and measurements](v23/) · [Offline atlas](../parallax/Parallax-v23.html)
 - [v22 database, images, methods, and archive inputs](v22/)
 - [Roman observation catalogs](v22/observation-catalogs/) and [source credit and reuse](SOURCES.md)
 - [Hebe wavelength check](hebe.md) and [visual evidence guide](IMAGE-GUIDE.md)

@@ -1,0 +1,47 @@
+"""Local no-network viewer smoke tests. Run with HTML, then original Sky-data.zip."""
+import os,sys,time
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+with sync_playwright() as pw:
+    browser=pw.chromium.launch(executable_path=os.environ.get('PARALLAX_CHROME'),headless=True,
+                               args=['--disable-dev-shm-usage'])
+    for w,h in [(1366,900),(390,844)]:
+        page=browser.new_page(viewport=dict(width=w,height=h),is_mobile=w<500,has_touch=w<500)
+        errors=[]
+        page.on('pageerror',lambda x:errors.append(str(x)))
+        page.on('request',lambda r:errors.append(r.url[:100]) if r.url.startswith('http') else None)
+        page.context.set_offline(True)
+        t=time.perf_counter()
+        page.goto(Path(sys.argv[1]).resolve().as_uri(),timeout=60000)
+        print(w,'load s',round(time.perf_counter()-t,3),flush=True)
+        assert page.evaluate('evidence23===undefined')
+        page.locator('#top button').nth(1).click()
+        page.set_default_timeout(4500)
+        assert page.locator('#lhs').inner_text().find('6,785')>=0 or '6,785' in page.locator('#rhs').inner_text()
+        for i in (88,89,90,91,92,93,64,84,85,87,61,76,88):
+            print('visiting',i,flush=True)
+            page.locator('#studyPick').select_option(value=str(i))
+            assert page.locator('#lhs').inner_text().strip(),(i,errors)
+            if i>=88:
+                page.locator('#lhs button[onclick^="state23"]').first.click()
+                if i<91:page.locator('#rhs button[onclick^="state23"]').last.click()
+                if i>=92:
+                    page.locator('#time23').focus()
+                    page.keyboard.press('ArrowRight')
+                    assert page.locator('#read23').inner_text()
+                assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(w,i)
+            assert not errors,(i,errors)
+        page.locator('button',has_text='Locate MZS-1').click()
+        assert page.locator('#target18').inner_text()=='MZS-1'
+        page.locator('#visit18').click()
+        assert page.locator('#studyPick').input_value()=='88'
+        page.locator('#top button').nth(2).click()
+        page.locator('#file').set_input_files(sys.argv[2])
+        page.wait_for_function('chunk!==null')
+        page.evaluate("() => {let r=obs.at(-1);$('region').value=r.field;bands();$('band').value=r.band;exposures();$('exposure').value=413;readCat()}")
+        page.wait_for_function('chunk!==null && sel===413')
+        print(w,'last catalog',page.locator('#bundle').inner_text(),errors,flush=True)
+        assert not errors
+        page.close()
+    browser.close()

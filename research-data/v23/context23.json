@@ -1,0 +1,227 @@
+{
+  "sources": [
+    {
+      "name": "Gaia DR3 · ESA / DPAC · ICRS 2016.0 · 0.070° · G mag, mas, mas/yr, km/s",
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT%20source_id%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmra_error%2Cpmdec%2Cpmdec_error%2Cradial_velocity%2Cradial_velocity_error%2Cphot_g_mean_mag%2Cruwe%20FROM%20gaiadr3.gaia_source%20WHERE%201%3DCONTAINS(POINT(%27ICRS%27%2Cra%2Cdec)%2CCIRCLE(%27ICRS%27%2C269.4485%2C4.73942%2C0.070))"
+    },
+    {
+      "name": "Gaia data credits",
+      "url": "https://www.cosmos.esa.int/web/gaia/data-release-3"
+    },
+    {
+      "name": "JPL DE441 · Earth TDB AU-D",
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27399%27&CENTER=%27500%4010%27&EPHEM_TYPE=%27VECTORS%27&START_TIME=%272027-01-01%27&STOP_TIME=%272027-01-08%27&STEP_SIZE=%271%20h%27&VEC_TABLE=%272%27&OUT_UNITS=%27AU-D%27&CSV_FORMAT=%27YES%27&OBJ_DATA=%27NO%27&REF_PLANE=%27FRAME%27"
+    },
+    {
+      "name": "JPL DE441 · Earth-Moon barycenter TDB AU-D",
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%273%27&CENTER=%27500%4010%27&EPHEM_TYPE=%27VECTORS%27&START_TIME=%272027-01-01%27&STOP_TIME=%272027-01-08%27&STEP_SIZE=%271%20h%27&VEC_TABLE=%272%27&OUT_UNITS=%27AU-D%27&CSV_FORMAT=%27YES%27&OBJ_DATA=%27NO%27&REF_PLANE=%27FRAME%27"
+    },
+    {
+      "name": "ERFA epv00",
+      "url": "https://github.com/liberfa/erfa/blob/master/src/epv00.c"
+    },
+    {
+      "name": "Roman commissioning",
+      "url": "https://outerspace.stsci.edu/spaces/Roman/pages/473858394/Quick+Start+Guide"
+    },
+    {
+      "name": "MAST WFI",
+      "url": "https://mast.stsci.edu/search/docs/?urls.primaryName=roman_wfi_api"
+    },
+    {
+      "name": "September association",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:ROMAN/product/r01054_p_v01002001003006_267m27x50y33_f213_asn.json"
+    },
+    {
+      "name": "NGC 602 · ESA/Webb",
+      "url": "https://esawebb.org/images/comparisons/potm2612/"
+    },
+    {
+      "name": "MZS-1 · Meena et al.",
+      "url": "https://arxiv.org/abs/2509.09617"
+    },
+    {
+      "name": "NGC 602 · Meena et al.",
+      "url": "https://arxiv.org/abs/2612.26743"
+    },
+    {
+      "name": "J0100 redshift · Wang et al.",
+      "url": "https://arxiv.org/abs/1606.09634"
+    },
+    {
+      "name": "C26202 · STScI",
+      "url": "https://www.stsci.edu/jwst-program-info/download/jwst/pdf/12537/"
+    },
+    {
+      "name": "J0100 · STScI",
+      "url": "https://www.stsci.edu/jwst-program-info/download/jwst/pdf/6827/"
+    },
+    {
+      "name": "MAST mission acknowledgements",
+      "url": "https://archive.stsci.edu/publishing/mission-acknowledgements"
+    },
+    {
+      "name": "Planck 2018",
+      "url": "https://arxiv.org/abs/1807.06209"
+    }
+  ],
+  "positions": [
+    [
+      266.532881,
+      -28.703762
+    ],
+    [
+      266.534282,
+      -28.702446
+    ],
+    [
+      266.8358,
+      -28.37667
+    ]
+  ],
+  "nearSeptember": [
+    {
+      "fileSetName": "r0105401002001003006_0002_wfi15_f213",
+      "program": 1054,
+      "productLevel": "1, 2, 4",
+      "exposure_start_time": "2026-09-16T00:25:39.3960000",
+      "exposure_end_time": "2026-09-16T00:26:48.9700000",
+      "effective_exposure_time": 66.41188,
+      "exposure_time": 66.41188,
+      "optical_element": "F213",
+      "detector": "WFI15",
+      "s_region": "POLYGON ICRS  266.506222397 -28.724992725 266.434573158 -28.824274070 266.555727317 -28.886932087 266.626493242 -28.786884998",
+      "filedate": "2026-12-04T16:02:21.1520000",
+      "crds_context": "roman_0104.pmap",
+      "calibration_software_version": "1.2.0",
+      "exposure_data_problem": "?",
+      "exposure_truncated": "F",
+      "data_release_id": null,
+      "time_mean": null,
+      "ArchiveFileID": 11091315,
+      "includedLevels": null,
+      "search_key": "11091315",
+      "ang_sep": 0.030150092222222223,
+      "search_pos": "266.53288 -28.70376"
+    },
+    {
+      "fileSetName": "r0105401002001003006_0001_wfi15_f213",
+      "program": 1054,
+      "productLevel": "1, 2, 4",
+      "exposure_start_time": "2026-09-16T00:24:17.3320000",
+      "exposure_end_time": "2026-09-16T00:25:26.9070000",
+      "effective_exposure_time": 66.41188,
+      "exposure_time": 66.41188,
+      "optical_element": "F213",
+      "detector": "WFI15",
+      "s_region": "POLYGON ICRS  266.506210928 -28.725000981 266.434561669 -28.824282317 266.555715829 -28.886940349 266.626481774 -28.786893268",
+      "filedate": "2026-12-04T13:55:07.8560000",
+      "crds_context": "roman_0104.pmap",
+      "calibration_software_version": "1.2.0",
+      "exposure_data_problem": "?",
+      "exposure_truncated": "F",
+      "data_release_id": null,
+      "time_mean": null,
+      "ArchiveFileID": 10955788,
+      "includedLevels": null,
+      "search_key": "10955788",
+      "ang_sep": 0.030162301944444445,
+      "search_pos": "266.53288 -28.70376"
+    }
+  ],
+  "queryRoman": {
+    "conditions": [
+      {
+        "filedate": ">=2026-12-13"
+      },
+      {
+        "filedate": "<2026-12-20"
+      },
+      {
+        "exposure_type": "WFI_IMAGE"
+      }
+    ],
+    "limit": 500,
+    "select_cols": [
+      "fileSetName",
+      "filedate",
+      "program",
+      "program_title",
+      "exposure_start_time",
+      "optical_element",
+      "detector",
+      "ra",
+      "dec",
+      "calibration_software_version"
+    ],
+    "skip_count": true
+  },
+  "queryBrick": {
+    "target": [
+      "266.532881 -28.703762",
+      "266.534282 -28.702446",
+      "266.83580 -28.37667"
+    ],
+    "radius": 0.1,
+    "radius_units": "arcseconds",
+    "limit": 5000,
+    "select_cols": [
+      "fileSetName",
+      "program",
+      "filename",
+      "productLevel",
+      "exposure_start_time",
+      "exposure_end_time",
+      "effective_exposure_time",
+      "exposure_time",
+      "optical_element",
+      "detector",
+      "s_region",
+      "filedate",
+      "crds_context",
+      "calibration_software_version",
+      "exposure_data_problem",
+      "exposure_truncated",
+      "data_release_id",
+      "time_mean"
+    ]
+  },
+  "cutoff": "2026-12-19",
+  "esaRGB": {
+    "xy": [
+      [
+        750,
+        302
+      ],
+      [
+        750,
+        392
+      ]
+    ],
+    "side": 51,
+    "b": [
+      [
+        213,
+        111,
+        157
+      ],
+      [
+        204,
+        108,
+        137
+      ]
+    ],
+    "c": [
+      [
+        250,
+        81,
+        1
+      ],
+      [
+        203,
+        39,
+        7
+      ]
+    ]
+  }
+}
