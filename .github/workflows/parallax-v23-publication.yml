@@ -1,0 +1,56 @@
+name: Publish verified Parallax v23
+on:
+  push:
+    branches: [parallax-v23-publish]
+    paths: ['.parallax-v23-transfer/READY']
+permissions:
+  contents: write
+concurrency:
+  group: parallax-v23-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_TERMINAL_PROMPT: '0'
+    steps:
+      - name: Clone using the repository’s native object format
+        run: |
+          git clone --single-branch --branch parallax-v23-publish --depth 1 "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" checkout
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+      - name: Assemble exact v23 files and verify
+        working-directory: checkout
+        run: |
+          set -euo pipefail
+          F="$RUNNER_TEMP/parallax-v23"
+          mkdir -p "$F/transfer" "$F/downloads"
+          printf '%s  %s\n' 'a84649db2a30dee11e38045e52c4daffedcfbe6f39273055dbc500ada7a47b68' '.parallax-v23-transfer/handoff.zip' | sha256sum -c -
+          python3 -m zipfile -e .parallax-v23-transfer/handoff.zip "$F/transfer"
+          git fetch --depth 1 origin main
+          test "$(git rev-parse FETCH_HEAD)" = '48a9c657cd7fb595c40613fbf6f04dc0daec30c6ed03c13eed4462f5bd8cbe25'
+          git switch -C v23-publication FETCH_HEAD
+          python3 "$F/transfer/apply23.py" "$PWD" "$F/overlay"
+          cp -a "$F/overlay/." .
+          python3 -m unittest discover -s parallax/tests -v
+          python3 -c 'import sqlite3; c=sqlite3.connect("file:research-data/v23/sky.sqlite?mode=ro",uri=True); assert c.execute("pragma integrity_check").fetchone()==("ok",); assert c.execute("select count(*) from time_atlas23").fetchone()==(10844,); assert c.execute("select count(*) from measurements23").fetchone()==(96,)'
+          for zip in Sky-research Sky-data; do curl --fail --silent --show-error --location --retry 2 --max-time 500 "https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v22-data/$zip.zip" -o "$F/downloads/$zip.zip"; done
+          printf '%s  %s\n' '0d30d28771bd310da0088288b7a0bdf9febda077286838a1626e55c358c0e4c1' "$F/downloads/Sky-data.zip" | sha256sum -c -
+          python3 parallax/tools/pack23.py "$F/downloads/Sky-research.zip" parallax/Parallax-v23.html research-data/v23/sky.sqlite "$F/downloads/Sky-research-v23.zip"
+          printf '%s  %s\n' 'f1a9fe5ac8fcb906e59e8f78f1e9acbf782c0e300018e45483eb84035e8c1a47' "$F/downloads/Sky-research-v23.zip" | sha256sum -c -
+          python3 -c 'import json,subprocess,sys; m=json.load(open(sys.argv[1])); assert not m["deletions"]; subprocess.run(["git","add","-f","--",*m["files"]],check=True)' "$F/transfer/manifest.json"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publish Parallax v23 atlas and six research investigations'
+          git -c credential.helper= -c 'credential.helper=!f() { if [ "$1" = get ]; then printf "username=x-access-token\npassword=%s\n" "$GH_TOKEN"; fi; }; f' push origin HEAD:refs/heads/main
+      - name: Publish and verify the exact v23 downloads
+        working-directory: checkout
+        run: |
+          set -euo pipefail
+          F="$RUNNER_TEMP/parallax-v23"
+          tag=parallax-v23-data
+          if ! gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "$(git rev-parse HEAD)" --draft --title 'Parallax v23: six investigations across the sky' --notes 'The v23 offline atlas, cumulative science archive and unchanged Roman observations. Source, methods and credit are in the repository.' parallax/Parallax-v23.html "$F/downloads/Sky-research-v23.zip" "$F/downloads/Sky-data.zip"
+          fi
+          gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets | map({name,size})' > "$F/release-assets.json"
+          python3 -c 'import json,sys; r={v["name"]:v["size"] for v in json.load(open(sys.argv[1]))}; assert r=={"Parallax-v23.html":71048154,"Sky-research-v23.zip":535076536,"Sky-data.zip":460390928},r' "$F/release-assets.json"
+          gh release edit "$tag" --repo "$GITHUB_REPOSITORY" --draft=false
