@@ -1,8 +1,14 @@
 # Parallax research data
 
+## December 2026 · v30
+
+[Research ledger](v30/README.md) · [Figures](v30/FIGURES.md) · [Full SQLite](v30/sky.sqlite) · [Products](v30/products.csv) · [Rebuild latest](v30/REBUILD.md) · [Hashes](v30/RELEASE.json)
+
+[Version 30 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v30-data) · Aaron South · Sky-data.zip remains unchanged.
+
 ## December 2026 · v29
 
-[Research ledger](v29/README.md) · [Figures](v29/FIGURES.md) · [Full SQLite](v29/sky.sqlite) · [Products](v29/products.csv) · [Rebuild latest](v29/REBUILD.md) · [Hashes](v29/RELEASE.json)
+[Research ledger](v29/README.md) · [Figures](v29/FIGURES.md) · [Full SQLite](v29/sky.sqlite) · [Products](v29/products.csv) · [Rebuild v29](v29/REBUILD.md) · [Hashes](v29/RELEASE.json)
 
 [Version 29 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v29-data) · Aaron South · The original Sky-data.zip is unchanged.
 

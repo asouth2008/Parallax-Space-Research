@@ -1,6 +1,12 @@
 # Parallax atlas
 
-**[Download v29](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v29-data/Parallax-v29.html)** · [Rebuild latest](../research-data/v29/REBUILD.md) · [Source](v29/) · [Evidence](../research-data/v29/FIGURES.md)
+**[Download v30](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v30-data/Parallax-v30.html)** · [Rebuild latest](../research-data/v30/REBUILD.md) · [Source](v30/) · [Evidence](../research-data/v30/FIGURES.md)
+
+Start in Gas. Switch between the registered images and a CO prediction. Choose Lens for the Hubble residual and two distinct emission times. Model opens the controls on narrow screens.
+
+## v29 · Andromeda and the Roman clock
+
+**[Download v29](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v29-data/Parallax-v29.html)** · [Rebuild v29](../research-data/v29/REBUILD.md) · [Source](v29/) · [Evidence](../research-data/v29/FIGURES.md)
 
 Open Explore and tap any velocity. Choose Spin and change which side is near. In Mass select a galaxy, switch profiles and compare the implied inward pull. In Orbit the same bulk motion and distance drive the earlier trajectory. Use Images to compare the two telescopes or Pulse to test the Roman cycle. Model opens controls on phones.
 

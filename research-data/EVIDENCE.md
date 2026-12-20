@@ -1,8 +1,16 @@
 # Follow the evidence
 
-## New in v29 · December 19
+## New in v30 · December 20
 
-[Velocity field](v29/figures/flow.jpg) → [tracers](v29/tracers.csv) → [matched pairs](v29/pairs.csv) → [poles](v29/poles.csv) → [satellite forces](v29/forces.csv). [M51 comparisons](v29/FIGURES.md) → [color grid](v29/lanes.csv). [Roman clock](v29/figures/phase.jpg) → [transfer test](v29/phase.csv) → [methods and sources](v29/README.md). [Rebuild latest](v29/REBUILD.md)
+[Visual guide](v30/FIGURES.md) · [Rebuild latest](v30/REBUILD.md)
+
+- [M51 field](v30/figures/m51.jpg) → [withheld predictions](v30/sightlines.csv) → [spatial controls](v30/robustness.csv) → [method](v30/gas30.py) → [products](v30/products.csv).
+- [J1331](v30/figures/j1331.jpg) → [images](v30/apertures.csv) → [light paths](v30/rays.csv) and [stellar motions](v30/slit.csv) → [method](v30/lens30.py) → [source paper](https://arxiv.org/pdf/1609.05477).
+- [Webb return](v30/repeat.csv) · [Roman coverage](v30/coverage.csv) · [Full record and limitations](v30/README.md).
+
+## Earlier v29 · December 19
+
+[Velocity field](v29/figures/flow.jpg) → [tracers](v29/tracers.csv) → [matched pairs](v29/pairs.csv) → [poles](v29/poles.csv) → [satellite forces](v29/forces.csv). [M51 comparisons](v29/FIGURES.md) → [color grid](v29/lanes.csv). [Roman clock](v29/figures/phase.jpg) → [transfer test](v29/phase.csv) → [methods and sources](v29/README.md). [Rebuild v29](v29/REBUILD.md)
 
 ## Earlier v28 · December 19
 

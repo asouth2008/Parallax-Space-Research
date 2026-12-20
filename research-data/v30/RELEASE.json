@@ -1,0 +1,48 @@
+{
+  "baseline": "48e8970d4b0052768a4440a4a2573cb36257532f9fd484089892309b4be02341",
+  "release": "v30",
+  "assets": {
+    "Parallax-v30.html": {
+      "bytes": 78133658,
+      "sha256": "3152c2de7b2dcc1da82b39483735be221b38880ff79fc21872b7e6620d1dd8e8"
+    },
+    "sky.sqlite": {
+      "bytes": 104275968,
+      "sha256": "bee97bc38865ae8fb51254c798a9c843662941aeba0865c7bab7ba3e070e2ea0"
+    },
+    "Sky-research-v30.zip": {
+      "bytes": 536276676,
+      "sha256": "cd9e58c89f40bcda0acebc30c87939ffeea55b8822a8a431d0b3f60df0ddc8da"
+    },
+    "Sky-data.zip": {
+      "bytes": 460390928,
+      "sha256": "0d30d28771bd310da0088288b7a0bdf9febda077286838a1626e55c358c0e4c1"
+    }
+  },
+  "previous": {
+    "Parallax-v29.html": {
+      "bytes": 77579911,
+      "sha256": "314d4d73bc29b8308a31fe98f9aeb0455e2fba5c3976abbcbb47be5febc7908d"
+    },
+    "sky.sqlite": {
+      "bytes": 104079360,
+      "sha256": "a771a742661c3e43a92c30e761820dff1789e46192a4e6a08e22e3b54a64caef"
+    },
+    "Sky-research-v29.zip": {
+      "bytes": 536424879,
+      "sha256": "c0506e309a3da542b8d80206f5dc274aa562f2d980962a06b05f499cc1462a60"
+    },
+    "Sky-data.zip": {
+      "bytes": 460390928,
+      "sha256": "0d30d28771bd310da0088288b7a0bdf9febda077286838a1626e55c358c0e4c1"
+    }
+  },
+  "tests": [
+    "Original 414 offsets and 10,845,215 record lengths",
+    "NumPy independent gas and lens replay",
+    "Chromium offline 1366x900 and 390x844",
+    "Hebe regressions",
+    "SQLite integrity and 10,864 time_atlas30 rows",
+    "Pinned v29 ZIP build"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "retrievedUTC": "2026-12-20",
+  "extra": [
+    {
+      "url": "https://arxiv.org/pdf/1304.1801",
+      "section": "3.1",
+      "sha256": "2effede84c13944dcab05581550087015915b8bad69a8b0e2a5580018ae190d7"
+    }
+  ],
+  "archiveQueries": [
+    "https://mast.stsci.edu/search/roman/api/v0.1/search",
+    "https://mast.stsci.edu/api/v0/invoke"
+  ],
+  "rights": "See README.md and research-data/SOURCES.md"
+}
