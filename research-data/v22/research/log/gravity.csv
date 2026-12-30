@@ -1,4 +1,0 @@
-region,quantity,value,minus,plus,unit,method,caveat,source
-Abell 3128,total mass,1.1e15,2e14,2e14,solar masses,weak lensing NFW,Includes baryons and dark matter. Cluster scale only.,https://doi.org/10.1088/0004-637X/805/1/40
-SUMSS J033057-522811,arc radius,6.17,,,arcsec,imaging,Known lens in a background cluster,https://www.aanda.org/articles/aa/pdf/2007/42/aa7990-07.pdf
-SUMSS J033057-522811,enclosed mass scale,5e12,,,solar masses,arc model,Published upper limit for assumed effective distance of 1 Gpc. Conditional on geometry.,https://www.aanda.org/articles/aa/pdf/2007/42/aa7990-07.pdf

@@ -1,5 +1,0 @@
-id,revision,status,mass_solar,dark_matter_fraction,redshift,velocity_kms,element_abundances,missing_reason
-A,2026-12-11,unequal colors weaken simple double,,,,,,"No assigned spectra, model or proper motion. Null means unmeasured."
-B,2026-12-11,blended,,,,,,"No assigned spectra, model or proper motion. Null means unmeasured."
-C,2026-12-11,arc morphology warrants study,,,,,,"No assigned spectra, model or proper motion. Null means unmeasured."
-D,2026-12-11,possible interaction or projection,,,,,,"No assigned spectra, model or proper motion. Null means unmeasured."

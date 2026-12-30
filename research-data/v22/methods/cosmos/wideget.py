@@ -1,2 +1,0 @@
-from unionfetch import *
-run({'catread':'https://raw.githubusercontent.com/cosmosastro/speczcompilation/main/README.md','ctree':'https://api.github.com/repos/cosmosastro/speczcompilation/git/trees/main?recursive=1','catpage':'https://cosmos.astro.caltech.edu/page/cosmosweb-dr','irsa':'https://irsa.ipac.caltech.edu/data/COSMOS/overview.html','cosapi':'https://cosmos2025.iap.fr/catalog.html','cosmirror':'https://cosmos-web.astro.rit.edu/','cf':'https://arxiv.org/pdf/2503.00120'})

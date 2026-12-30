@@ -1,8 +1,0 @@
-cff-version: 1.2.0
-message: "If you use Parallax, please cite the project and the underlying data or papers."
-title: "Parallax Space Research"
-type: software
-authors:
-  - family-names: South
-    given-names: Aaron
-repository-code: "https://github.com/asouth2008/Parallax-Space-Research"

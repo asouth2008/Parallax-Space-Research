@@ -1,4 +1,0 @@
-from pathlib import Path
-import fetchmotion as fm
-fm.root=Path('continuum')
-if __name__=='__main__':fm.run({'cowls':'https://academic.oup.com/mnras/article/543/1/203/8220897','cowlsviz':'https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=J/MNRAS/543/203&-out.all&-out.max=1000','gcos.csv':Path('union/trapez.csv.url').read_text().split('CIRCLE')[0]+'CIRCLE%28%27ICRS%27%2C150.09344%2C2.20572%2C0.08%29%29','cwsite':'https://cosmos2025.iap.fr/mosaics.html','cosirsa':'https://irsa.ipac.caltech.edu/data/COSMOS-Web/','lsite':'https://github.com/cosmosastro','cosmosgaia':'https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cpmra%2Cpmdec%2Cpmra_error%2Cpmdec_error%2Cparallax%2Cparallax_error%2Cruwe%2Cphot_g_mean_mag%2Cbp_rp+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C150.09344%2C2.20572%2C0.08%29%29'})
