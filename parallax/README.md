@@ -1,6 +1,12 @@
 # Parallax atlas
 
-**[Download v31](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v31-data/Parallax-v31.html)** · [Rebuild latest](../research-data/v31/REBUILD.md) · [Visual guide](../research-data/v31/FIGURES.md)
+**[Download v32](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v32-data/Parallax-v32.html)** · [Rebuild latest](../research-data/v32/REBUILD.md) · [Visual guide](../research-data/v32/FIGURES.md)
+
+Open Waves, blink October and rotate the proposed sheet. Layers follows each UDS position into the time map. Spin CO uses the M51 lane from earlier rounds. Fields tests an apparent M33 rim. On a phone tap Model. Choose v31 for older routes.
+
+## v31 · Earlier echo model
+
+**[Download v31](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v31-data/Parallax-v31.html)** · [Rebuild v31](../research-data/v31/REBUILD.md) · [Visual guide](../research-data/v31/FIGURES.md)
 
 Open Echo. Select **3D** and change the flash year. Compare the inferred dust position with Cas A on the light map. On phones tap **Model**. Choose **Earlier** for Gas, Lens, M31 and all prior routes.
 

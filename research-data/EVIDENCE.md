@@ -1,8 +1,19 @@
 # Follow the evidence
 
+## December 30, 2026 · v32
+
+[Illustrated paths](v32/FIGURES.md) · [Research ledger](v32/README.md) · [Rebuild latest](v32/REBUILD.md) · [Full database](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v32-data/Parallax-v32.sqlite) · [Release pins](v32/RELEASE.json)
+
+- [Illumination](v32/figures/wave22.webp) → [registration](v32/plates.json) → [tile scores](v32/tiles32.csv) → [model](v32/angles32.py)
+- [Curved group](v32/figures/long.webp) → [redshifts](v32/counterparts.csv) → [apertures](v32/colors32.csv) → [distance test](v32/depth32.py)
+- [M51 spectrum and folds](v32/flow.json) → [positions](v32/gas32.csv) → [disk control](v32/flow32.py)
+- [M33](v32/figures/tri.webp) → [sector check](v32/shell.csv) · [Roman outlier](v32/checksouth.csv) · [Original products](v32/products.csv)
+
+The complete SQLite database is also included in the research ZIP. To use the tracked parts run `python3 research-data/v32/join32.py sky.sqlite` from the repository root. Parallax by Aaron South.
+
 ## December 29, 2026 · v31
 
-[Visual guide](v31/FIGURES.md) · [Research ledger](v31/README.md) · [Rebuild latest](v31/REBUILD.md) · [SQLite](v31/sky.sqlite) · [Release pins](v31/RELEASE.json)
+[Visual guide](v31/FIGURES.md) · [Research ledger](v31/README.md) · [Rebuild v31](v31/REBUILD.md) · [SQLite](v31/sky.sqlite) · [Release pins](v31/RELEASE.json)
 
 From light to distance and motion. Five Webb epochs, the M51 hydrogen excess and its northern control, a two-band return to a reported transient and a curved group in UDS. Follow each observation back to [its source](v31/products.csv).
 
