@@ -1,2 +1,0 @@
-from fetchmotion import *
-run({'moonpage':'https://ssd.jpl.nasa.gov/sats/elem/','physmoonpage':'https://ssd.jpl.nasa.gov/sats/phys_par/','satindex':'https://ssd.jpl.nasa.gov/sats/','gaiaabout':'https://www.cosmos.esa.int/web/gaia/dr4-exoplanets','gaianear.csv':__import__('gaiaquery').tap("SELECT TOP 5000 g.source_id, g.ra, g.dec, g.parallax, g.parallax_error, g.pmra, g.pmdec, g.phot_g_mean_mag, g.bp_rp FROM gaiadr4.gaia_source AS g WHERE g.parallax>100")})

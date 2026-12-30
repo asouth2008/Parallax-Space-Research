@@ -1,1 +1,0 @@
-https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name,pl_orbper,pl_orbsmax,pl_bmasse,pl_bmassprov,pl_rade,pl_orbeccen,sy_dist,st_mass,ra,dec,hostname+from+pscomppars+where+sy_dist+%3C+100&format=csv

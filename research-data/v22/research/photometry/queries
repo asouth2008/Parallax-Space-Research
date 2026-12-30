@@ -1,8 +1,0 @@
-gaia.tsv https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I/355/gaiadr3&-c=80.4%20-69.57&-c.rm=6&-out.max=100000&-out=Source,RA_ICRS,DE_ICRS,Gmag,BPmag,RPmag,VarFlag,Plx,pmRA,pmDE
-allvs.tsv https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B/vsx/vsx&-c=80.4%20-69.57&-c.rm=6&-out.max=100000&-out=Name,RAJ2000,DEJ2000
-eros.tsv https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/A+A/566/A43&-c=80.4%20-69.57&-c.rm=6&-out.max=100000&-out=**
-tm.tsv https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II/246/out&-c=80.4%20-69.57&-c.rm=6&-out.max=100000&-out=RAJ2000,DEJ2000,2MASS,Jmag,Hmag,Kmag
-20186.txt https://simbad.cds.unistra.fr/simbad/sim-coo?Coord=80.45842052965955%20-69.62125087635158&Radius=3&Radius.unit=arcsec&output.format=ASCII
-20186.tsv https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=80.45842052965955%20-69.62125087635158&-c.rs=1&-out.max=10
-11969.txt https://simbad.cds.unistra.fr/simbad/sim-coo?Coord=80.40939615203995%20-69.60753673460569&Radius=3&Radius.unit=arcsec&output.format=ASCII
-11969.tsv https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=80.40939615203995%20-69.60753673460569&-c.rs=1&-out.max=10

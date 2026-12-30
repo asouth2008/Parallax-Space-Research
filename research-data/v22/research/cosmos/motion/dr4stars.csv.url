@@ -1,1 +1,0 @@
-https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+20000+c.gaia_candidate_id%2C+g.source_id%2C+g.ra%2C+g.dec%2C+g.parallax%2C+g.parallax_error%2C+g.pmra%2C+g.pmdec%2C+g.phot_g_mean_mag%2C+g.bp_rp+FROM+gaiadr4.gaia_exoplanet_candidates+AS+c+JOIN+gaiadr4.gaia_source+AS+g+ON+g.source_id%3Dc.source_id
