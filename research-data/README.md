@@ -1,8 +1,14 @@
 # Parallax research data
 
+## December 29, 2026 · v31
+
+[Visual guide](v31/FIGURES.md) · [Research ledger](v31/README.md) · [Rebuild latest](v31/REBUILD.md) · [SQLite](v31/sky.sqlite) · [Release pins](v31/RELEASE.json)
+
+From light to distance and motion. Five Webb epochs, the M51 hydrogen excess and its northern control, a two-band return to a reported transient and a curved group in UDS. Follow each observation back to [its source](v31/products.csv).
+
 ## December 2026 · v30
 
-[Research ledger](v30/README.md) · [Figures](v30/FIGURES.md) · [Full SQLite](v30/sky.sqlite) · [Products](v30/products.csv) · [Rebuild latest](v30/REBUILD.md) · [Hashes](v30/RELEASE.json)
+[Research ledger](v30/README.md) · [Figures](v30/FIGURES.md) · [Full SQLite](v30/sky.sqlite) · [Products](v30/products.csv) · [Rebuild v30](v30/REBUILD.md) · [Hashes](v30/RELEASE.json)
 
 [Version 30 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v30-data) · Aaron South · Sky-data.zip remains unchanged.
 

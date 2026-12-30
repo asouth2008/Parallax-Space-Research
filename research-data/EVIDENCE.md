@@ -1,8 +1,14 @@
 # Follow the evidence
 
+## December 29, 2026 · v31
+
+[Visual guide](v31/FIGURES.md) · [Research ledger](v31/README.md) · [Rebuild latest](v31/REBUILD.md) · [SQLite](v31/sky.sqlite) · [Release pins](v31/RELEASE.json)
+
+From light to distance and motion. Five Webb epochs, the M51 hydrogen excess and its northern control, a two-band return to a reported transient and a curved group in UDS. Follow each observation back to [its source](v31/products.csv).
+
 ## New in v30 · December 20
 
-[Visual guide](v30/FIGURES.md) · [Rebuild latest](v30/REBUILD.md)
+[Visual guide](v30/FIGURES.md) · [Rebuild v30](v30/REBUILD.md)
 
 - [M51 field](v30/figures/m51.jpg) → [withheld predictions](v30/sightlines.csv) → [spatial controls](v30/robustness.csv) → [method](v30/gas30.py) → [products](v30/products.csv).
 - [J1331](v30/figures/j1331.jpg) → [images](v30/apertures.csv) → [light paths](v30/rays.csv) and [stellar motions](v30/slit.csv) → [method](v30/lens30.py) → [source paper](https://arxiv.org/pdf/1609.05477).

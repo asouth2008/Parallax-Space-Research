@@ -1,6 +1,12 @@
 # Parallax atlas
 
-**[Download v30](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v30-data/Parallax-v30.html)** · [Rebuild latest](../research-data/v30/REBUILD.md) · [Source](v30/) · [Evidence](../research-data/v30/FIGURES.md)
+**[Download v31](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v31-data/Parallax-v31.html)** · [Rebuild latest](../research-data/v31/REBUILD.md) · [Visual guide](../research-data/v31/FIGURES.md)
+
+Open Echo. Select **3D** and change the flash year. Compare the inferred dust position with Cas A on the light map. On phones tap **Model**. Choose **Earlier** for Gas, Lens, M31 and all prior routes.
+
+## v30 · Gas and lensing
+
+**[Download v30](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v30-data/Parallax-v30.html)** · [Rebuild v30](../research-data/v30/REBUILD.md) · [Source](v30/) · [Evidence](../research-data/v30/FIGURES.md)
 
 Start in Gas. Switch between the registered images and a CO prediction. Choose Lens for the Hubble residual and two distinct emission times. Model opens the controls on narrow screens.
 
