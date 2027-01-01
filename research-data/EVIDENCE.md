@@ -1,8 +1,19 @@
 # Follow the evidence
 
+## January 1, 2027 · v33
+
+[Illustrated paths](v33/FIGURES.md) · [Research ledger](v33/README.md) · [Rebuild latest](v33/REBUILD.md) · [Full database](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v33-data/Parallax-v33.sqlite) · [Release pins](v33/RELEASE.json)
+
+- [Four images](v33/figures/rays.webp) → [positions](v33/sight.csv) → [delay model](v33/rays33.py) → [M31 foreground](v33/screen.csv)
+- [Abell 370](v33/figures/wing.webp) → [residuals](v33/peaks.csv) → [controls](v33/knots.csv)
+- [M33](v33/figures/shocks.webp) → [X-ray, optical and radio comparison](v33/rim.csv) · [M51 mask test](v33/stress.csv)
+- [Roman correction](v33/swap.json) → [coordinate audit](v33/swap33.py) · [separate forecast](v33/series.csv) · [Source IDs](v33/products.csv)
+
+Join the two v33 parts in a fresh location using `python3 research-data/v33/join33.py ../Parallax-v33.sqlite`. Keep all earlier versions. The v32 Roman small aperture and comparison star differ by 32.13″. The same-object conclusion is withdrawn.
+
 ## December 30, 2026 · v32
 
-[Illustrated paths](v32/FIGURES.md) · [Research ledger](v32/README.md) · [Rebuild latest](v32/REBUILD.md) · [Full database](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v32-data/Parallax-v32.sqlite) · [Release pins](v32/RELEASE.json)
+[Illustrated paths](v32/FIGURES.md) · [Research ledger](v32/README.md) · [Rebuild v32](v32/REBUILD.md) · [Full database](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v32-data/Parallax-v32.sqlite) · [Release pins](v32/RELEASE.json)
 
 - [Illumination](v32/figures/wave22.webp) → [registration](v32/plates.json) → [tile scores](v32/tiles32.csv) → [model](v32/angles32.py)
 - [Curved group](v32/figures/long.webp) → [redshifts](v32/counterparts.csv) → [apertures](v32/colors32.csv) → [distance test](v32/depth32.py)

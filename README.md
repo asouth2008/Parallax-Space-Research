@@ -10,7 +10,13 @@
 
 ## Start with what you want to do
 
-**[New in v32](research-data/v32/FIGURES.md)** · Follow a moving front of light in two directions. Trace a Roman arc through Hubble redshifts. Use a gas spectrum to test M51’s spin. Look for a rim in M33.
+**[New in v33](research-data/v33/FIGURES.md)** · Follow a quasar through a galaxy. Compare a predicted delay with five years of monitoring, then test whether Andromeda’s halo matters. Compare M33 in X-rays, Hα, radio and infrared. The earlier Roman follow-up matched the wrong position. [See the correction](research-data/v33/README.md#a-forecast-that-fails).
+
+![Webb NIRCam, PS J0147+4630](research-data/v33/figures/rays.webp) ![Webb NIRCam, the Dragon arc](research-data/v33/figures/wing.webp)
+
+*Webb GO 9637 and 7345, NASA/ESA/CSA, STScI and the observing teams. Parallax by Aaron South. [Source products](research-data/v33/products.csv) · [Measurements and tests](research-data/v33/README.md) · [Release assets](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v33-data).*
+
+**[Earlier v32](research-data/v32/FIGURES.md)** · Follow a moving front of light in two directions. Trace a Roman arc through Hubble redshifts. Use a gas spectrum to test M51’s spin. Look for a rim in M33.
 
 ![Cas A illumination in October](research-data/v32/figures/wave22.webp) ![The curved group through Webb](research-data/v32/figures/long.webp)
 
@@ -40,10 +46,10 @@
 
 **[Roman, December 18](research-data/v24/FIGURES.md)** · An apparent dip survives one detector check. See the tests, compare the two sides of a galaxy, or [open the v24 atlas](parallax/Parallax-v24.html).
 
-- **[Open the atlas](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v32-data)**. Download `Parallax-v32.html` and open it locally. Load `Sky-data.zip` in **Observations** to explore individual Roman detections.
+- **[Open the atlas](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v33-data)**. Download `Parallax-v33.html` and open it locally. Load `Sky-data.zip` in **Observations** to explore individual Roman detections.
 - **[See the v23 figures](research-data/v23/FIGURES.md)**. Compare three Webb filters at the same marked target, see how a Roman measurement changes with method, and follow Barnard’s star from two viewpoints.
 - **[Trace a finding to its evidence](research-data/EVIDENCE.md)**. Follow each result back through its image, measurements, method, and source observations.
-- **[Rebuild latest](research-data/v32/REBUILD.md)** · **[Browse the data](research-data/)** · **[Earlier v28 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v28-data)** · **[Earlier v27 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v27-data)** · **[Earlier v26 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v26-data)** · **[Earlier v25 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v25-data)** · **[Earlier v24 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v24-data)** · **[Earlier v23 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v23-data)** · **[Earlier v22 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v22-data)**
+- **[Rebuild latest](research-data/v33/REBUILD.md)** · **[Browse the data](research-data/)** · **[Earlier v28 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v28-data)** · **[Earlier v27 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v27-data)** · **[Earlier v26 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v26-data)** · **[Earlier v25 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v25-data)** · **[Earlier v24 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v24-data)** · **[Earlier v23 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v23-data)** · **[Earlier v22 release](https://github.com/asouth2008/Parallax-Space-Research/releases/tag/parallax-v22-data)**
 
 ## Reuse and credit
 

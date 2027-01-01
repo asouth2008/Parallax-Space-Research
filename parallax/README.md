@@ -1,6 +1,12 @@
 # Parallax atlas
 
-**[Download v32](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v32-data/Parallax-v32.html)** · [Rebuild latest](../research-data/v32/REBUILD.md) · [Visual guide](../research-data/v32/FIGURES.md)
+**[Download v33](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v33-data/Parallax-v33.html)** · [Rebuild latest](../research-data/v33/REBUILD.md) · [Visual guide](../research-data/v33/FIGURES.md)
+
+Choose Paths to change the quasar mass profile and test the measured lag. Use Dragon for the cluster, Rim for M33 and M51, Pulse for the F129 forecast and coordinate correction. Open Model on phones. Tap v32 for prior work.
+
+## v32 · Earlier echo model
+
+**[Download v32](https://github.com/asouth2008/Parallax-Space-Research/releases/download/parallax-v32-data/Parallax-v32.html)** · [Rebuild v32](../research-data/v32/REBUILD.md) · [Visual guide](../research-data/v32/FIGURES.md)
 
 Open Waves, blink October and rotate the proposed sheet. Layers follows each UDS position into the time map. Spin CO uses the M51 lane from earlier rounds. Fields tests an apparent M33 rim. On a phone tap Model. Choose v31 for older routes.
 
