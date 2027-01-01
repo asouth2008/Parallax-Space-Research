@@ -1,11 +1,11 @@
-name: Publish verified Parallax v32
+name: Publish verified Parallax v33
 on:
   push:
-    branches: [parallax-v32-publish]
+    branches: [parallax-v33-publish]
 permissions:
   contents: write
 concurrency:
-  group: parallax-v32-publication
+  group: parallax-v33-publication
   cancel-in-progress: false
 jobs:
   publish:
@@ -14,30 +14,32 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
-      BASE: e4a0715fba7e4e2cc1caad450cd5454c62a6c218560653156205fad09a9ed908
-      TAG: parallax-v32-data
+      BASE: 7111759552a9bd9cfd19013e6ff58404c72c15b241385deb6984bc2998cc883e
+      TAG: parallax-v33-data
     steps:
       - name: Verify, install and publish the complete research round
         shell: bash
         run: |
           set -euo pipefail
-          work="$RUNNER_TEMP/p32"
+          work="$RUNNER_TEMP/p33"
           mkdir -p "$work"/{handoff,inputs,out}
           cd "$work"
-          git clone --depth 1 --single-branch --branch parallax-v32-publish "https://github.com/$GH_REPO.git" transport
-          echo '5d987685a09fc3e6b3dfbb7c9868935695387bff9d01c79a8636221582806e27  transport/Parallax-v32-GitHub.zip' | sha256sum -c
-          python3 -m zipfile -e transport/Parallax-v32-GitHub.zip handoff
+          git clone --depth 1 --single-branch --branch parallax-v33-publish "https://github.com/$GH_REPO.git" transport
+          echo 'a395b96002042a9b1218ef88fffa4a703a619d068f2a9c8977952efc576810d0  transport/Parallax-v33-GitHub.zip' | sha256sum -c
+          python3 -m zipfile -e transport/Parallax-v33-GitHub.zip handoff
           git clone --depth 1 --single-branch --branch main "https://github.com/$GH_REPO.git" checkout
           test "$(git -C checkout rev-parse HEAD)" = "$BASE"
-          gh release download parallax-v31-data -p Sky-data.zip -p Sky-research-v31.zip -D inputs
+          if gh release view "$TAG" --repo "$GH_REPO" >/dev/null 2>&1; then echo "Release already exists; refusing duplicate"; exit 1; fi
+          test -z "$(git ls-remote --tags https://github.com/$GH_REPO.git refs/tags/$TAG)"
+          gh release download parallax-v32-data -p Sky-data.zip -p Sky-research-v32.zip -D inputs
           cd "$work"
-          python3 handoff/apply32.py checkout overlay
+          python3 handoff/apply33.py checkout overlay
           cp -R overlay/. checkout/
           cd checkout
-          python3 research-data/v32/join32.py ../out/Parallax-v32.sqlite
-          python3 parallax/tools/pack32.py ../inputs/Sky-research-v31.zip parallax/Parallax-v32.html ../out/Parallax-v32.sqlite ../out/Sky-research-v32.zip
-          python3 research-data/v32/verify32.py ../out/Sky-research-v32.zip parallax/Parallax-v32.html ../inputs/Sky-data.zip ../out/Parallax-v32.sqlite
-          python3 ../handoff/check32.py . ../out/Sky-research-v32.zip ../inputs/Sky-data.zip
+          python3 research-data/v33/join33.py ../out/Parallax-v33.sqlite
+          python3 parallax/tools/pack33.py ../inputs/Sky-research-v32.zip parallax/Parallax-v33.html ../out/Parallax-v33.sqlite ../out/Sky-research-v33.zip
+          python3 research-data/v33/verify33.py ../out/Sky-research-v33.zip parallax/Parallax-v33.html ../inputs/Sky-data.zip ../out/Parallax-v33.sqlite
+          python3 ../handoff/check33.py . ../out/Sky-research-v33.zip ../inputs/Sky-data.zip
           python3 - <<'PY'
           import hashlib, json, pathlib, subprocess
           m=json.loads(pathlib.Path('../handoff/manifest.json').read_text())['files']
@@ -49,9 +51,9 @@ jobs:
               assert len(blob)==meta['bytes'] and hashlib.sha256(blob).hexdigest()==meta['sha256'],path
           PY
           gh auth setup-git
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publish Parallax v32 echo geometry, UDS redshifts and M51 kinematics'
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publish Parallax v33 quasar light paths, Roman corrections and linked evidence'
           git push origin HEAD:refs/heads/main
           release_commit="$(git rev-parse HEAD)"
-          (cd "$work"; sha256sum checkout/parallax/Parallax-v32.html out/Parallax-v32.sqlite out/Sky-research-v32.zip inputs/Sky-data.zip | sed 's|  [^ ]*/|  |' > out/Parallax-v32-SHA256SUMS.txt)
-          gh release create "$TAG" parallax/Parallax-v32.html ../out/Sky-research-v32.zip ../inputs/Sky-data.zip ../out/Parallax-v32.sqlite ../out/Parallax-v32-SHA256SUMS.txt --repo "$GH_REPO" --target "$release_commit" --draft --title "Parallax v32 | Where the light went" --notes 'Parallax by Aaron South. Explore Cassiopeia A echo geometry, UDS redshift layers, M51 molecular gas kinematics and new Roman and Webb fields. The complete SQLite is downloadable separately; two verified tracked parts reconstruct it exactly. Download the HTML and open it locally. Load the unchanged Sky-data.zip in Observations for the 414 historical Roman catalogs. Sky-research-v32.zip contains the cumulative science archive, SQLite, methods and source provenance. Earlier releases remain unchanged.'
+          (cd "$work"; sha256sum checkout/parallax/Parallax-v33.html out/Parallax-v33.sqlite out/Sky-research-v33.zip inputs/Sky-data.zip | sed 's|  [^ ]*/|  |' > out/Parallax-v33-SHA256SUMS.txt)
+          gh release create "$TAG" parallax/Parallax-v33.html ../out/Sky-research-v33.zip ../inputs/Sky-data.zip ../out/Parallax-v33.sqlite ../out/Parallax-v33-SHA256SUMS.txt --repo "$GH_REPO" --target "$release_commit" --draft --title "Parallax v33 | Four paths, one quasar" --notes 'Parallax by Aaron South. Explore quasar lens time delays, Abell 370 variability controls, M33 remnant and infrared structure, M51 robustness and corrected Roman coordinates. The complete SQLite is downloadable separately; two verified tracked parts reconstruct it exactly. Download the HTML and open it locally. Load the unchanged Sky-data.zip in Observations for the 414 historical Roman catalogs. Sky-research-v33.zip contains the cumulative science archive, SQLite, methods and source provenance. Earlier releases remain unchanged.'
           gh release edit "$TAG" --repo "$GH_REPO" --draft=false --latest
